@@ -1,28 +1,18 @@
-// On-demand French TTS for the Compréhension de l'oral (Listening) skill.
-// Generates the audio server-side from the item's `audioScript` so the script
-// (which would give away the answers) never reaches the client. Any signed-in
-// user may fetch practice audio. Two-or-more-speaker scripts alternate voices.
+// Compréhension-orale audio. RR-423 (G5): every clip is PRE-RENDERED with free Edge voices (fr-CA for TCF/TEF Canada, fr-FR for
+// DELF/DALF and the shared items) and listen-checked offline; this route makes NO paid call and generates nothing. It finds the
+// clip for the item's own script (for a whole test: ?teil=N&text=I) and redirects to the static file only when that clip passed
+// its listen check; otherwise "Audio unavailable". The script itself (which would give the answers away) never reaches the client.
 //
-// RR-397: free part kept — Listening was free practice before RR-397 and stays exactly as it was. This route does no AI
-// scoring (it only reads the item aloud), so it does not pass through the free-48-hours AI door.
+// RR-397: free part kept — listening is free practice; this route does no AI scoring.
 
 import { NextResponse } from "next/server";
-import { z } from "zod";
 import { getCurrentUser } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
-import { synthesizeSpeech, synthesizeDialogue } from "@/lib/ai/openai";
+import { clipFor, servedUrl } from "@/lib/rr423/clip-for-item";
 
 export const runtime = "nodejs";
 
-const audioPayloadSchema = z.object({
-  audioScript: z.string().min(1),
-  speakers: z.array(z.object({ role: z.string(), voice: z.string() })).optional(),
-});
-
-export async function GET(
-  _req: Request,
-  ctx: { params: Promise<{ itemId: string }> },
-): Promise<Response> {
+export async function GET(req: Request, ctx: { params: Promise<{ itemId: string }> }): Promise<Response> {
   const user = await getCurrentUser();
   if (!user) {
     return NextResponse.json({ ok: false, error: "Not authenticated" }, { status: 401 });
@@ -36,22 +26,12 @@ export async function GET(
     return NextResponse.json({ ok: false, error: "Not found" }, { status: 404 });
   }
 
-  const parsed = audioPayloadSchema.safeParse(item.payload);
-  if (!parsed.success) {
-    return NextResponse.json({ ok: false, error: "Bad item" }, { status: 500 });
+  const q = new URL(req.url).searchParams;
+  const teil = q.has("teil") ? Number(q.get("teil")) : undefined;
+  const text = q.has("text") ? Number(q.get("text")) : undefined;
+  const url = servedUrl(clipFor(item, teil, text));
+  if (!url) {
+    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 404 });
   }
-
-  try {
-    const speakers = parsed.data.speakers ?? [];
-    const audio =
-      speakers.length >= 2
-        ? await synthesizeDialogue(parsed.data.audioScript, speakers, user.id)
-        : await synthesizeSpeech(parsed.data.audioScript, user.id, speakers[0]?.voice ?? "alloy");
-    return new Response(audio, {
-      headers: { "Content-Type": "audio/mpeg", "Cache-Control": "private, no-store" },
-    });
-  } catch (err) {
-    console.error("[french.audio] tts failed:", err);
-    return NextResponse.json({ ok: false, error: "Audio unavailable" }, { status: 500 });
-  }
+  return NextResponse.redirect(new URL(url, req.url), { status: 302, headers: { "Cache-Control": "private, no-store" } });
 }

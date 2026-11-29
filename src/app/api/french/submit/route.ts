@@ -14,6 +14,7 @@ import { isObjective } from "@/lib/french/types";
 import { markObjective, estimateSkill, toCefrSkill, type ObjectiveResponse } from "@/lib/french/scoring";
 import { answerKey } from "@/lib/french/session";
 import { gradeProductive } from "@/lib/french/grader";
+import { isFrTest } from "@/lib/rr423/format";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -34,6 +35,8 @@ export async function POST(req: Request): Promise<NextResponse> {
 
   const item = await prisma.frenchItem.findUnique({ where: { id: body.itemId } });
   if (!item || !item.active) return NextResponse.json({ error: "Item not found" }, { status: 404 });
+  // RR-423: a whole test is scored only by /api/french/test/submit (every part, every item); this per-item route never scores it.
+  if (isFrTest(item.payload)) return NextResponse.json({ error: "This is a whole test: submit it from its test page." }, { status: 400 });
 
   const cefrSkill = toCefrSkill(item.skill);
   let fraction: number;

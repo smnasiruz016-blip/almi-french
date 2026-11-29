@@ -30,6 +30,7 @@ import type { CefrLevel, ExamFamily, FrenchItem, FrenchSkill } from "@prisma/cli
 import { findExam, type Exam } from "./exams";
 import { isObjective } from "./types";
 import { inFamilyPool, plannedSteps } from "./pool";
+import { TEST_TOPIC } from "@/lib/rr423/format";
 
 // exams.ts family ("DELF-DALF") → prisma ExamFamily enum ("DELF_DALF").
 export function toExamFamilyEnum(family: Exam["family"]): ExamFamily {
@@ -48,6 +49,7 @@ export async function pickItems(args: {
       level: args.level,
       skill: args.skill,
       active: true,
+      topicTag: { not: TEST_TOPIC },
       OR: [{ examFamily: null }, { examFamily: fam }],
     },
     orderBy: { createdAt: "asc" },
@@ -59,7 +61,9 @@ export async function pickItems(args: {
  *  decision is made by inFamilyPool() in pool.ts — one definition, used here in
  *  production and by the reachability proof. See pool.ts for why. */
 function candidateWhere(level: CefrLevel, skill: FrenchSkill) {
-  return { level, skill, active: true };
+  // RR-423: a whole test (39–40 items, or a full DELF/DALF module) is never drawn into a short practice run; it is opened on its
+  // own from /practice/tests.
+  return { level, skill, active: true, topicTag: { not: TEST_TOPIC } };
 }
 
 /** Ids a door may serve for a cell, minus anything already served this run. */
