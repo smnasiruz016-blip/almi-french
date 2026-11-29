@@ -35,6 +35,8 @@ export function listenWords(s: string): string[] {
     .replace(/%/g, " pour cent ")
     .replace(/(\d)[:.,](\d)/g, "$1 $2")
     .replace(/(\d)\s?h\s?(\d)/g, "$1 heures $2")
+    .replace(/(\d)\s?h\b/g, "$1 heures") // "à 11h" = "à onze heures"
+    .replace(/(\d)\s?kg\b/g, "$1 kilo") // "1 kg" = "un kilo"
     .replace(/([a-zà-ÿœ])(\d)/g, "$1 $2")
     .replace(/(\d)([a-zà-ÿœ])/g, "$1 $2")
     .replace(/[^a-z0-9à-ÿœ\s]/g, " ")

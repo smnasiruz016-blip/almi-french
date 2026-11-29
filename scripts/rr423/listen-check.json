@@ -1,0 +1,3988 @@
+{
+ "ears": [
+  "faster-whisper small",
+  "faster-whisper medium (condition_on_previous_text=False)"
+ ],
+ "minRecall": 0.85,
+ "maxGap": 6,
+ "passed": 568,
+ "failed": 0,
+ "clips": {
+  "000e4dab5db54c31f926a403": {
+   "key": "tcf-canada-t3-co-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "01288156e990f0760864b495": {
+   "key": "tcf-canada-t1-co-teil1-text34",
+   "ok": true,
+   "recall": 0.931,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "01a4341c7c34878dd3d72dff": {
+   "key": "live:B1:Répondeur d'une entreprise",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "0247a843c2c786c3df98b06a": {
+   "key": "live:B2:Podcast : mieux s'organiser",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "028784bc74de0c3fc7cb4e69": {
+   "key": "live:B1:Interview d'un sportif",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "02f54df2c31cdb1a176129af": {
+   "key": "tcf-canada-t3-co-teil1-text18",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0366f3db8a7a63b37080673a": {
+   "key": "tcf-canada-t5-co-teil1-text32",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0369a8447822da69f87e2c2d": {
+   "key": "tef-canada-t5-co-teil1-text14",
+   "ok": true,
+   "recall": 0.907,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "036ad1a753e7d853d635fe10": {
+   "key": "tcf-canada-t4-co-teil1-text25",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "03b633401f702be9cb7ad5d0": {
+   "key": "tcf-canada-t5-co-teil1-text18",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "043fb604581c82ffeea48493": {
+   "key": "tef-canada-t2-co-teil1-text6",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "049b3de683d480200e56b1db": {
+   "key": "live:C2:Entretien : enseigner à l'ère des moteurs de recherche",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "049f0fc890c00cb23d1d77a5": {
+   "key": "tcf-canada-t4-co-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "04ab5e24137911b96dcbc413": {
+   "key": "dalf-c1-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "07666d7b4cd21f9a5d297605": {
+   "key": "tcf-canada-t3-co-teil1-text36",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0815c27e515a9450b03cdd84": {
+   "key": "tcf-canada-t5-co-teil1-text29",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "082f9f4a7eb052a57f5ac258": {
+   "key": "delf-a1-t3-co-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "087842700a6c19cff044a156": {
+   "key": "tef-canada-t3-co-teil1-text15",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "088ca65c59ba3ef327fdc52d": {
+   "key": "tcf-canada-t4-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "08d6e5add3d67d3449a17b92": {
+   "key": "tcf-canada-t4-co-teil1-text17",
+   "ok": true,
+   "recall": 0.889,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "09509276b41d49c001d43a95": {
+   "key": "dalf-c1-t5-co-teil2-text3",
+   "ok": true,
+   "recall": 0.954,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "09665437cf3a4b6a3dee3392": {
+   "key": "live:B2:Annonce d'entreprise : réorganisation",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "09952226311469057f6fb00c": {
+   "key": "tef-canada-t5-co-teil1-text16",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0b3ee8da461b3c03b21a8868": {
+   "key": "tcf-canada-t1-co-teil1-text26",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0bcd15cdad3b9a80a2e7abce": {
+   "key": "live:A2:Inviter un ami à faire du sport",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0cdef7ce9feb26922da4eba4": {
+   "key": "tef-canada-t3-co-teil1-text3",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "0cf326b17b2baf8d80ec7f19": {
+   "key": "tcf-canada-t3-co-teil1-text35",
+   "ok": true,
+   "recall": 0.917,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0d6186ec82166f8bbd5544a1": {
+   "key": "tef-canada-t5-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0e6a338478aa624e6affed1d": {
+   "key": "tcf-canada-t2-co-teil1-text16",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0e7c2f638794549945243b6e": {
+   "key": "delf-a1-t4-co-teil2-text1",
+   "ok": true,
+   "recall": 0.914,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0e870937ec7b0bee18d31d29": {
+   "key": "dalf-c1-t1-co-teil2-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "0f09d0e635d0218f56667a95": {
+   "key": "tcf-canada-t4-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f0f25ae947c391c8104b25b": {
+   "key": "tcf-canada-t1-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "0f78be59a88de238e35321bc": {
+   "key": "delf-b2-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "1122a8d01d0d3303bfe15e6b": {
+   "key": "tef-canada-t4-co-teil1-text25",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "113a798d7b252fbb27f36833": {
+   "key": "tef-canada-t5-co-teil1-text19",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "115547fe034960678c371ce5": {
+   "key": "tcf-canada-t4-co-teil1-text33",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "116aa8dcf017f6471e12453c": {
+   "key": "tef-canada-t5-co-teil1-text36",
+   "ok": true,
+   "recall": 0.932,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "13156ed8ec31291543c1a50d": {
+   "key": "live:A1:Le temps qu'il fait",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "13459304d72857beca52b167": {
+   "key": "delf-a2-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.904,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "1355b5f1f4620a3485ed5006": {
+   "key": "live:B1:Chez le coiffeur",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "139f35b6f9ddfe7d164a38a7": {
+   "key": "tcf-canada-t1-co-teil1-text35",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "13a430e6d31521dc257805dc": {
+   "key": "tcf-canada-t4-co-teil1-text19",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "13fcedeef7d1ff309dcc8306": {
+   "key": "tcf-canada-t5-co-teil1-text2",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "143eb46b27a4d381e9bef01d": {
+   "key": "tef-canada-t3-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "14da97ba98bbb266fc9b136d": {
+   "key": "tef-canada-t4-co-teil1-text31",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1567d884dac57c6b21b66db0": {
+   "key": "delf-a2-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "17071221d2d543b013b101b8": {
+   "key": "tef-canada-t5-co-teil1-text34",
+   "ok": true,
+   "recall": 0.918,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1773fc10ac2ab59446ba41b4": {
+   "key": "tef-canada-t4-co-teil1-text16",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "183b5bff39581b1f2092247b": {
+   "key": "tef-canada-t2-co-teil1-text29",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "18965ff48aa1d76f618f7d86": {
+   "key": "tef-canada-t4-co-teil1-text9",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "19077b02160d81aec2bcb773": {
+   "key": "tef-canada-t1-co-teil1-text11",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1929773b93b199c708045735": {
+   "key": "tcf-canada-t4-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1a02643d4cef8535167232b6": {
+   "key": "tcf-canada-t4-co-teil1-text12",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1a7856459a8d5626cda086ac": {
+   "key": "tef-canada-t5-co-teil1-text29",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1ab1197cb63ff78de96fbb89": {
+   "key": "live:A2:Au guichet de la gare",
+   "ok": true,
+   "recall": 0.903,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1bba6dcf88455473c9243413": {
+   "key": "delf-a2-t2-co-teil2-text1",
+   "ok": true,
+   "recall": 0.965,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "1c1346b913bec5db09fa4326": {
+   "key": "tcf-canada-t1-co-teil1-text12",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1c93b1a08ac2106670de30b7": {
+   "key": "tcf-canada-t3-co-teil1-text21",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "1cc7b7ceebdad09b428f8d2f": {
+   "key": "tef-canada-t4-co-teil1-text22",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1cd9d315e0c282e16b3a354e": {
+   "key": "delf-b2-t1-co-teil2-text1",
+   "ok": true,
+   "recall": 0.92,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "1d93a125b8b55b4239097bdf": {
+   "key": "live:B2:Reportage : le tourisme durable",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1e4fb2009555eb8a105a1601": {
+   "key": "tcf-canada-t3-co-teil1-text5",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "1ef72282d066c9ad60604d1e": {
+   "key": "delf-b1-t1-co-teil2-text1",
+   "ok": true,
+   "recall": 0.924,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "1f1eb0890e7470b532ba1046": {
+   "key": "live:B2:Conférence : l'histoire du café",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2044d2817748ba4107244f3d": {
+   "key": "tef-canada-t3-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2084b2dd32addab5601919f0": {
+   "key": "live:C2:Entretien : l'ironie et le sérieux",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2252564c4e5b349e7cb62533": {
+   "key": "live:C1:Entretien : une historienne de l'alimentation",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "22705c6020dd890223931071": {
+   "key": "tcf-canada-t4-co-teil1-text26",
+   "ok": true,
+   "recall": 0.909,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "22b0c43d91d01fa69e352b47": {
+   "key": "tcf-canada-t1-co-teil1-text28",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "22e7f77838936c1533732da2": {
+   "key": "tef-canada-t3-co-teil1-text13",
+   "ok": true,
+   "recall": 0.912,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "235a92c2357f21596da7a1a9": {
+   "key": "tcf-canada-t2-co-teil1-text13",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "235d068cfd468057cda9a3d7": {
+   "key": "tef-canada-t3-co-teil1-text20",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "237bc97a28fe7d1d4eb59b48": {
+   "key": "tcf-canada-t1-co-teil1-text24",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "23a2760efaa48bdd2201026b": {
+   "key": "tcf-canada-t3-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "241372d47b7e939b04e19ef1": {
+   "key": "tef-canada-t1-co-teil1-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "24367c08a123e1f541dfe2d6": {
+   "key": "live:C2:Conférence : le hasard en science",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "248eccb30ae3bbe9085694c5": {
+   "key": "tef-canada-t4-co-teil1-text36",
+   "ok": true,
+   "recall": 0.93,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "24ca562394f28127969d5cc2": {
+   "key": "delf-a2-t5-co-teil2-text1",
+   "ok": true,
+   "recall": 0.99,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2506577eb3bac2e715d3057e": {
+   "key": "tcf-canada-t5-co-teil1-text31",
+   "ok": true,
+   "recall": 0.93,
+   "longestGap": 1,
+   "ear": "medium"
+  },
+  "250e6ae8526fcd12cb705e7d": {
+   "key": "delf-a1-t1-co-teil2-text1",
+   "ok": true,
+   "recall": 0.906,
+   "longestGap": 1,
+   "ear": "medium"
+  },
+  "2543b773444c46986298a5a7": {
+   "key": "live:B2:Journal : actualité économique",
+   "ok": true,
+   "recall": 0.9,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "255cab0f6ef14f7ece20924e": {
+   "key": "tef-canada-t3-co-teil1-text16",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "25a6086d4067e83ee89f8c70": {
+   "key": "tef-canada-t5-co-teil1-text21",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "25e51687d10c230c9be3b4f2": {
+   "key": "live:C2:Conférence : langue et pensée",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "25f75c89d9fab61443472faf": {
+   "key": "tcf-canada-t2-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "25f9492799771df981bc581a": {
+   "key": "live:A2:Au marché",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "274f21ffbcf0677e737387e1": {
+   "key": "tef-canada-t4-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "27ae6d2936d2e9d6d07e22f8": {
+   "key": "tef-canada-t4-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "27f70cb36a0aa943660812d6": {
+   "key": "tef-canada-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "287def0dbed2d64d0b40e267": {
+   "key": "dalf-c1-t3-co-teil2-text3",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2883621667449eb2bf6721aa": {
+   "key": "tef-canada-t5-co-teil1-text24",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "28b5ee3dfa80e56bbc86f8f8": {
+   "key": "tcf-canada-t5-co-teil1-text27",
+   "ok": true,
+   "recall": 0.922,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "28b678533364b08fc347c728": {
+   "key": "delf-a1-t1-co-teil3-text1",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "28f09216d2310000aff9e549": {
+   "key": "tcf-canada-t5-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "290b29a85b92cee638c70716": {
+   "key": "live:C2:Débat : voyager change-t-il vraiment ?",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "299d4e78fd00ea445436944a": {
+   "key": "live:C1:Conférence : à quoi sert l'art ?",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "29d85a563a60c32810428c3c": {
+   "key": "dalf-c1-t2-co-teil2-text2",
+   "ok": true,
+   "recall": 0.896,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "2a1b4c971b4d8f54b757cc13": {
+   "key": "tef-canada-t5-co-teil1-text7",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2a91e34ce1e6454d0ba04fc5": {
+   "key": "delf-a1-t5-co-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2af95511a2b03cc1321f3267": {
+   "key": "tcf-canada-t2-co-teil1-text12",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2b139834181a5f781770b4e1": {
+   "key": "live:C2:Débat : le mérite est-il juste ?",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2c939f2368bf46d590d83850": {
+   "key": "tcf-canada-t3-co-teil1-text13",
+   "ok": true,
+   "recall": 0.871,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2ca74ee9167879f0f4d11b02": {
+   "key": "tcf-canada-t5-co-teil1-text19",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2cc8a1cad6c3420a45493ce2": {
+   "key": "live:C1:Table ronde : l'avenir de la presse",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2ea93c13d577d56e72a2f7e7": {
+   "key": "tef-canada-t1-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2ebe00140bc855b633cd43da": {
+   "key": "tef-canada-t2-co-teil1-text31",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2efc6304d2ca5d224c1017ae": {
+   "key": "tcf-canada-t3-co-teil1-text23",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "2f12556fdad79805718e020d": {
+   "key": "tef-canada-t1-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2f35008abbba333625910745": {
+   "key": "tef-canada-t1-co-teil1-text9",
+   "ok": true,
+   "recall": 0.919,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "2f8a4b09a424125b908b3782": {
+   "key": "tcf-canada-t1-co-teil1-text13",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "2f9b8222300d24a5d9a5c216": {
+   "key": "dalf-c1-t2-co-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "306c2a1174a2ba48b4dc2017": {
+   "key": "tcf-canada-t3-co-teil1-text27",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "31184c7ee90771cb9ed1f8b8": {
+   "key": "tef-canada-t1-co-teil1-text21",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "31e39903766c270470711614": {
+   "key": "live:B1:Message du cabinet médical",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "31ee8e2edc059878ecdc8fa2": {
+   "key": "delf-b2-t4-co-teil3-text2",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "327cd034446bd89f44273da1": {
+   "key": "delf-a1-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.921,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "32f23bec2e84c0e8fb581414": {
+   "key": "tef-canada-t4-co-teil1-text7",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "33a4976cd6c958eeeebbd428": {
+   "key": "tcf-canada-t4-co-teil1-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "33c3ec9e4171ba5d65cbe591": {
+   "key": "dalf-c1-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "34bfc7c90c508c70da4ba401": {
+   "key": "live:C1:Conférence : apprendre une langue adulte",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "352d883a0270b48723a49b0b": {
+   "key": "tef-canada-t1-co-teil1-text16",
+   "ok": true,
+   "recall": 0.909,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "35d8d86a0e5b3377ef8c457e": {
+   "key": "live:A1:À la boulangerie",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "35ecc375d64ebdec5f3672cc": {
+   "key": "tef-canada-t3-co-teil1-text35",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "371919c7d6d2a494cf3faf2a": {
+   "key": "tef-canada-t1-co-teil1-text13",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "37226637c1cc2cc2c377bca4": {
+   "key": "tcf-canada-t5-co-teil1-text23",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "37d196e2624d741ca5940fb9": {
+   "key": "tcf-canada-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "37f501027862dd2233c8b139": {
+   "key": "live:B1:Annonce d'embarquement",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "37f5a9403b2e823352df0f37": {
+   "key": "tcf-canada-t5-co-teil1-text21",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3829c70da72da3fe0416eb72": {
+   "key": "tcf-canada-t5-co-teil1-text37",
+   "ok": true,
+   "recall": 0.956,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "38365f2128c4e155948eb242": {
+   "key": "tcf-canada-t5-co-teil1-text15",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3895ba2c84f16e1293409f98": {
+   "key": "delf-b1-t4-co-teil3-text1",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "38b9e7d57ce2698f45c3f943": {
+   "key": "tef-canada-t3-co-teil1-text12",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "39293c064c8b56fea4b21d0c": {
+   "key": "live:C1:Débat : le revenu et l'automatisation",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "39875567ec6655eeaf1b84d1": {
+   "key": "live:A1:Au téléphone",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "39a1a31760703241ea77972e": {
+   "key": "tef-canada-t2-co-teil1-text16",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3a2b90f2b6d92e7a3aaf2ff3": {
+   "key": "tcf-canada-t3-co-teil1-text32",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3a9cfb66d9e2a2155efea269": {
+   "key": "tcf-canada-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3aee031a7722c485f65dcab9": {
+   "key": "live:C1:Chronique radio : l'éloge de l'ennui",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3c3248d0c379fb22f2566033": {
+   "key": "tcf-canada-t5-co-teil1-text36",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "3c5f14031432a20c7be6309b": {
+   "key": "delf-a1-t3-co-teil4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3c83ae8fe07a2e95ff1a04f4": {
+   "key": "tcf-canada-t4-co-teil1-text23",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3ca1fba3d22cf23a538d1866": {
+   "key": "live:A1:Se présenter",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3cda9448d305c43184e4d602": {
+   "key": "live:C1:Entretien : une cinéaste",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3dd5157a4332c0ff96c94d00": {
+   "key": "tcf-canada-t1-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "3deb3e0ddcbba969aac9cbf5": {
+   "key": "tcf-canada-t5-co-teil1-text34",
+   "ok": true,
+   "recall": 0.907,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "3df5571e1fe9f19e75cbbe0d": {
+   "key": "tcf-canada-t2-co-teil1-text6",
+   "ok": true,
+   "recall": 0.886,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3e1dc49fa009b1469f447a60": {
+   "key": "tef-canada-t3-co-teil1-text36",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3f0607c114f1cea63e1e49fb": {
+   "key": "tcf-canada-t1-co-teil1-text22",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "3f24d27ea6fd1cb6f3c72fdd": {
+   "key": "tcf-canada-t2-co-teil1-text22",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3f779481cc92dc1190eb543b": {
+   "key": "tcf-canada-t4-co-teil1-text36",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "3fc3af3f2451da0e465a7b36": {
+   "key": "delf-a1-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4027b4afeb8ac6f1ac6e1b95": {
+   "key": "delf-b1-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "40cdffbba7159cc7adecbbdd": {
+   "key": "tef-canada-t1-co-teil1-text2",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "40d63263aa6587b475773b9d": {
+   "key": "tef-canada-t4-co-teil1-text35",
+   "ok": true,
+   "recall": 0.867,
+   "longestGap": 5,
+   "ear": "small"
+  },
+  "41aca078b29e2d8f728a545d": {
+   "key": "tef-canada-t1-co-teil1-text37",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "42755e3184b6fb91e3d8de81": {
+   "key": "tef-canada-t2-co-teil1-text33",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4293325b9df0dae155b70a26": {
+   "key": "tef-canada-t2-co-teil1-text2",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "42a021229bb8620cb94322d9": {
+   "key": "tef-canada-t1-co-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "42e80f3d780afc6455c0de6a": {
+   "key": "tcf-canada-t2-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "432e8674ead86a291d3cf30b": {
+   "key": "tef-canada-t4-co-teil1-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "454790b162bf55b6eb4f32f2": {
+   "key": "tef-canada-t2-co-teil1-text10",
+   "ok": true,
+   "recall": 0.889,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "45b58da699bd71578fed9207": {
+   "key": "tef-canada-t3-co-teil1-text32",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "45e61800c36a443e1392b2e3": {
+   "key": "tef-canada-t5-co-teil1-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "45f1a3dedac5e016039bc3e6": {
+   "key": "delf-b1-t3-co-teil2-text1",
+   "ok": true,
+   "recall": 0.934,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "46aee7ba55984fcc3ca9d858": {
+   "key": "delf-a2-t3-co-teil2-text1",
+   "ok": true,
+   "recall": 0.927,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "4706db0ce6ed591bb46b5f1b": {
+   "key": "tcf-canada-t1-co-teil1-text10",
+   "ok": true,
+   "recall": 0.949,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "484bf695fd45b38570be1d45": {
+   "key": "tef-canada-t2-co-teil1-text32",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "48bcadd07162527e7c902ba3": {
+   "key": "tcf-canada-t1-co-teil1-text32",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "48dbbaf5b1aef43c23ef8a5c": {
+   "key": "live:B1:La météo de demain",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "48ffebf30b8d142caaa6a08c": {
+   "key": "tcf-canada-t1-co-teil1-text19",
+   "ok": true,
+   "recall": 0.965,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "493b1d285768f0c3e9dcc2a7": {
+   "key": "tef-canada-t1-co-teil1-text12",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "495702e280fb18e4927dcab1": {
+   "key": "live:B1:Promotion au supermarché",
+   "ok": true,
+   "recall": 0.892,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "499c4a4df4d0b4fab91b2c1b": {
+   "key": "tcf-canada-t1-co-teil1-text25",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "49f0236c072fc7a4197b3670": {
+   "key": "live:A1:Au café",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4a650631159b96d0a1c03188": {
+   "key": "tef-canada-t5-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4a7317d3e7c5f0b87e041451": {
+   "key": "live:B1:À la boulangerie",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4aa7c2aff9f51ac32e699c66": {
+   "key": "tcf-canada-t5-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4bcebc4e5b39be6eb3f22c0a": {
+   "key": "tef-canada-t5-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4bd56e3db2807cb969e1174c": {
+   "key": "tcf-canada-t2-co-teil1-text21",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4c88d7299c8741dab19587fb": {
+   "key": "tcf-canada-t3-co-teil1-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4cecdf056c97b3ef5f237cfe": {
+   "key": "tcf-canada-t3-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "4d3352f792487620b1873146": {
+   "key": "tcf-canada-t5-co-teil1-text6",
+   "ok": true,
+   "recall": 0.852,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4dd24a2279139631ea8b9168": {
+   "key": "tcf-canada-t5-co-teil1-text26",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4e314a4db015dc9cc5d2cbe9": {
+   "key": "tcf-canada-t2-co-teil1-text30",
+   "ok": true,
+   "recall": 0.921,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "4ef2b5ae72d8e582b4a4dbc6": {
+   "key": "delf-a1-t1-co-teil4-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4f172c4017ab28f40b6aba23": {
+   "key": "delf-a1-t4-co-teil4-text1",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "4faf0ed7b642595488f92674": {
+   "key": "live:C1:Débat : faut-il un service civique obligatoire ?",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "50c27ebae16a1ebfb85b5b59": {
+   "key": "tef-canada-t2-co-teil1-text37",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "50c46c00c994b4aae0814101": {
+   "key": "tcf-canada-t1-co-teil1-text23",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "512ef53073eae04db0ed1dc5": {
+   "key": "live:A1:À la gare",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "51c279c4bfa6f8a850e86f20": {
+   "key": "delf-b2-t5-co-teil3-text1",
+   "ok": true,
+   "recall": 0.911,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "51ee1a05885a0b1872068bdc": {
+   "key": "tef-canada-t5-co-teil1-text28",
+   "ok": true,
+   "recall": 0.922,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5206d74be9df9d94181da666": {
+   "key": "tcf-canada-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "52134f2280eee6e10ccd6eb7": {
+   "key": "delf-b2-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5235b08bb5b4806b13a7b5f1": {
+   "key": "tef-canada-t2-co-teil1-text30",
+   "ok": true,
+   "recall": 0.864,
+   "longestGap": 6,
+   "ear": "small"
+  },
+  "544f47efcf6aa3742651fafb": {
+   "key": "live:A1:Dans le métro",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "55330b2161dc19ecd9484f76": {
+   "key": "tef-canada-t5-co-teil1-text22",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "565f92be91297942d7c8d8ea": {
+   "key": "live:A2:Au téléphone : un rendez-vous chez le coiffeur",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "575ae488356d198b053ca300": {
+   "key": "delf-a2-t5-co-teil4-text1",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "57c0885d7ba7545e44917e6c": {
+   "key": "tcf-canada-t1-co-teil1-text6",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "57e6deffc253093a54900974": {
+   "key": "delf-b2-t3-co-teil2-text1",
+   "ok": true,
+   "recall": 0.989,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "580cb326c3fcd6840819da4f": {
+   "key": "tef-canada-t5-co-teil1-text37",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "58e96c687d0e660c8c0369dd": {
+   "key": "tef-canada-t3-co-teil1-text17",
+   "ok": true,
+   "recall": 0.902,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "58fbf68ff1f4b61aa07812d8": {
+   "key": "delf-b2-t3-co-teil3-text3",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5952c4a659d02f07c3144645": {
+   "key": "tef-canada-t3-co-teil1-text27",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5959d4ddfde6deef7dcf1c5d": {
+   "key": "tcf-canada-t3-co-teil1-text19",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "59fb42d2bbde4cebfae2c54c": {
+   "key": "tcf-canada-t4-co-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "5bdd58c28040c97c1583b630": {
+   "key": "delf-b2-t1-co-teil3-text1",
+   "ok": true,
+   "recall": 0.931,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5ca977da3fe2b80fb7678065": {
+   "key": "delf-b2-t3-co-teil3-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5caaf1a9daf0d40e6ab65827": {
+   "key": "tcf-canada-t3-co-teil1-text20",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5cad063da4f881264cea9b40": {
+   "key": "tcf-canada-t3-co-teil1-text14",
+   "ok": true,
+   "recall": 0.857,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "5cc56b4926b14b15421be603": {
+   "key": "tef-canada-t5-co-teil1-text25",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5d102eed01bbbb994964c95f": {
+   "key": "tcf-canada-t4-co-teil1-text21",
+   "ok": true,
+   "recall": 0.932,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5d171dfc815ff85d4c3d65ca": {
+   "key": "live:C1:Entretien : une chercheuse en santé publique",
+   "ok": true,
+   "recall": 0.919,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "5defd947e6f121095a116dff": {
+   "key": "tef-canada-t2-co-teil1-text22",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5e62fa10cf275f816d0628c2": {
+   "key": "tef-canada-t3-co-teil1-text37",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "5e6a2d1725a8230b558426c7": {
+   "key": "tcf-canada-t5-co-teil1-text9",
+   "ok": true,
+   "recall": 0.87,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "5f1f6ed991e3b0c940cd9d90": {
+   "key": "tcf-canada-t5-co-teil1-text4",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "5f273e186c9c5ea9bc640443": {
+   "key": "tcf-canada-t1-co-teil1-text37",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "6064f6eb63fa083ef1638a57": {
+   "key": "tef-canada-t1-co-teil1-text23",
+   "ok": true,
+   "recall": 0.878,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "607db2568b9d9de4162a2c52": {
+   "key": "tef-canada-t5-co-teil1-text30",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "619762588b2abae419180505": {
+   "key": "tef-canada-t2-co-teil1-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "62ba2ff3a956e5c40a0c19c4": {
+   "key": "live:C2:Cours : l'origine des malentendus",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6322097675526a96eef30d21": {
+   "key": "tcf-canada-t2-co-teil1-text26",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "63427e042ff2dbd30640d03c": {
+   "key": "delf-b1-t2-co-teil3-text1",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "63bc7e45df655b65cf950514": {
+   "key": "tef-canada-t3-co-teil1-text21",
+   "ok": true,
+   "recall": 0.931,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6405c347669652073a91f5b2": {
+   "key": "tef-canada-t5-co-teil1-text35",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "64f90c1fe0a5c0c31060d9de": {
+   "key": "live:A1:Présenter sa famille",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "65ece30a56981c2baca123c0": {
+   "key": "tcf-canada-t1-co-teil1-text30",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "66b07903fa05630b903bafcf": {
+   "key": "tef-canada-t2-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "671e4cc9b083d1e20a055a44": {
+   "key": "delf-a2-t2-co-teil4-text1",
+   "ok": true,
+   "recall": 0.988,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "67fe0f1c24a25093d1f6b8ba": {
+   "key": "tef-canada-t3-co-teil1-text26",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6840805786ede449c7c59e5b": {
+   "key": "tef-canada-t2-co-teil1-text14",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "684a097fd7b2ce72c7387b4a": {
+   "key": "tcf-canada-t2-co-teil1-text14",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6939c40cee541d2a6a669c2d": {
+   "key": "tcf-canada-t1-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "693c0d80b54893cb802896ea": {
+   "key": "tef-canada-t1-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69828b33091124f99fcfe6ff": {
+   "key": "tcf-canada-t2-co-teil1-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69a133244a42ee0bcc5c1507": {
+   "key": "tef-canada-t5-co-teil1-text12",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "69affb9798f6fd409f1cca01": {
+   "key": "tef-canada-t3-co-teil1-text4",
+   "ok": true,
+   "recall": 0.903,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "69c087fb8fee2cae95cc4276": {
+   "key": "tef-canada-t1-co-teil1-text19",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "69e870ca90f3cbdcc4c53287": {
+   "key": "tcf-canada-t5-co-teil1-text12",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6a65fe29d75ce81147f053ea": {
+   "key": "tcf-canada-t2-co-teil1-text20",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6a71e73c3b5935403850831d": {
+   "key": "tcf-canada-t1-co-teil1-text18",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6a953f2d1e37b35b26f3d188": {
+   "key": "tcf-canada-t4-co-teil1-text13",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6ab298d4c798de8add5e4c8b": {
+   "key": "tcf-canada-t1-co-teil1-text15",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6ab4a186836e2a7844a338d2": {
+   "key": "delf-a2-t3-co-teil3-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6ac4f32ace6587e5fdc7673b": {
+   "key": "tcf-canada-t1-co-teil1-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6c1396c2df9a438ea4c51e28": {
+   "key": "live:A2:Demander son chemin",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6d4a77e35de7f5ef7f8d8b2f": {
+   "key": "delf-a1-t2-co-teil3-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6d69fe2537d2ccc13b0834f9": {
+   "key": "tcf-canada-t3-co-teil1-text37",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6dac48187a24c25728141abd": {
+   "key": "live:B1:Réserver une table",
+   "ok": true,
+   "recall": 0.949,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6db19c204ed36ccdad3a9642": {
+   "key": "live:B2:Au travail : un entretien annuel",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6dee68fd8c46326dda6e3533": {
+   "key": "tef-canada-t2-co-teil1-text35",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "6e192deb8ee75c65a41c032a": {
+   "key": "tcf-canada-t3-co-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6e1d0ffec5622e580c5335df": {
+   "key": "live:B1:Organiser un week-end",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "6f05e0ce28915c9f598ddf4f": {
+   "key": "delf-a1-t2-co-teil4-text1",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6fb8127f74a9ca4459b53447": {
+   "key": "delf-a2-t4-co-teil3-text1",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "6ff0b5ef02e9618577ba9814": {
+   "key": "tef-canada-t1-co-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7009502ef84bcf8776c3c20c": {
+   "key": "delf-a1-t4-co-teil3-text1",
+   "ok": true,
+   "recall": 0.953,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "709c58db4b9c5c29f723c5a8": {
+   "key": "tef-canada-t2-co-teil1-text5",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "716b08a10a61c42357315156": {
+   "key": "tcf-canada-t5-co-teil1-text33",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "71a4df86b301101942732ece": {
+   "key": "tcf-canada-t4-co-teil1-text16",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "72451a7c3406f910f251f33e": {
+   "key": "tef-canada-t3-co-teil1-text23",
+   "ok": true,
+   "recall": 0.965,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "73184989e2c92fdc995daa3a": {
+   "key": "delf-b2-t5-co-teil3-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7338942b4491a5b52a897468": {
+   "key": "dalf-c1-t1-co-teil2-text3",
+   "ok": true,
+   "recall": 0.965,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7355cdc4e532c4fe562a84a8": {
+   "key": "delf-b2-t5-co-teil2-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "73fc7f85553ee9e79a0d25f3": {
+   "key": "delf-a1-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "755c6ddebb880bf5f473be62": {
+   "key": "tef-canada-t2-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "759c17fc4d7e5c9884acb195": {
+   "key": "tcf-canada-t2-co-teil1-text27",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "75c9faf4d1f75a55e36433cf": {
+   "key": "live:C2:Cours : le vivant et la machine",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "75db387807e29619ece83c10": {
+   "key": "tcf-canada-t4-co-teil1-text18",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "76136a0821748f39fa815033": {
+   "key": "tcf-canada-t2-co-teil1-text23",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "770e01474284b7a4dd9f51a9": {
+   "key": "live:A2:Message sur le répondeur",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "778872cc059f99869737e2fb": {
+   "key": "delf-a1-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7810c95b6faf597cc39b5a19": {
+   "key": "tcf-canada-t1-co-teil1-text27",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "78a29175c25d96f858651b1e": {
+   "key": "dalf-c1-t5-co-teil2-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "78bddb6325937104bda3a3a1": {
+   "key": "live:B2:Chronique : un festival de quartier",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "79040b0369e088c8ff826542": {
+   "key": "tef-canada-t3-co-teil1-text18",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "797230999fc1aaf0b2e00345": {
+   "key": "dalf-c1-t4-co-teil2-text2",
+   "ok": true,
+   "recall": 0.93,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "798b71cfa9e4ad1643221636": {
+   "key": "live:B1:Annonce en gare",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7a05e83fe9bee463c988ffe6": {
+   "key": "dalf-c1-t3-co-teil2-text2",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7a15f973b7858557e7ac9236": {
+   "key": "delf-b2-t4-co-teil2-text1",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "7a3de2c251f6e9572fc16fbe": {
+   "key": "tef-canada-t4-co-teil1-text14",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7a850382bf70a6da838ac4ba": {
+   "key": "tef-canada-t1-co-teil1-text27",
+   "ok": true,
+   "recall": 0.942,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7b5ad4f352a1dce3503e9d87": {
+   "key": "tcf-canada-t3-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7c2db039de127a4e0eaf656d": {
+   "key": "tcf-canada-t3-co-teil1-text17",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7d27d2b984c01d6b89514ac0": {
+   "key": "tef-canada-t1-co-teil1-text28",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7d603f2e14758e3bf8b42df5": {
+   "key": "live:C1:Conférence : statistiques et intuition",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7d6180aa1a7b473a68869833": {
+   "key": "live:B2:Interview : un artiste de rue",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7d8c453fcea63e6cf55cf811": {
+   "key": "tcf-canada-t5-co-teil1-text28",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7e181dd4c00324ae42193d68": {
+   "key": "tef-canada-t3-co-teil1-text31",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "7e647b98a5fae42ad89136be": {
+   "key": "tef-canada-t1-co-teil1-text14",
+   "ok": true,
+   "recall": 0.943,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "7e9a3b07492bf754702be277": {
+   "key": "tef-canada-t3-co-teil1-text8",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7efe47bf2db0ee52a0a641f0": {
+   "key": "tcf-canada-t5-co-teil1-text22",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "7fd67b5c2e09010c492ec4b6": {
+   "key": "tef-canada-t4-co-teil1-text5",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "809c359d1457c8309f867659": {
+   "key": "tef-canada-t5-co-teil1-text27",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "81722b2913fe106a67a3e51d": {
+   "key": "live:A1:Annonce à l'école",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "818b48a09a849752d27c835e": {
+   "key": "tcf-canada-t2-co-teil1-text28",
+   "ok": true,
+   "recall": 0.926,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "82b4a6b68742a43570dc7256": {
+   "key": "tef-canada-t4-co-teil1-text3",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "82ebc010186f2a4fa61febd8": {
+   "key": "tef-canada-t5-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "83233ce78137224ba617227f": {
+   "key": "live:C2:Conférence : la confiance et le contrôle",
+   "ok": true,
+   "recall": 0.88,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "83e111cc9c951e349a1bc3b1": {
+   "key": "live:B1:À la pharmacie",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8466fcd2004a6697795a6722": {
+   "key": "tef-canada-t4-co-teil1-text27",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "851c91104c176df4dfbe42f4": {
+   "key": "tef-canada-t4-co-teil1-text6",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "856b6c8e7d5c8774218be533": {
+   "key": "tcf-canada-t5-co-teil1-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "85f4c6576a7123b03ec9a40d": {
+   "key": "tef-canada-t4-co-teil1-text12",
+   "ok": true,
+   "recall": 0.974,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "868afdafe4fc9de30d79e371": {
+   "key": "tcf-canada-t3-co-teil1-text22",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "87e5b83960b80d609c3c8014": {
+   "key": "tcf-canada-t3-co-teil1-text25",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "88527f9d0fd58d7ccd96e972": {
+   "key": "live:B2:Interview : un climatologue",
+   "ok": true,
+   "recall": 0.985,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8856c91fbdd5f6c1af70b4e5": {
+   "key": "tcf-canada-t2-co-teil1-text2",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8882050e52c45e2bf0a76298": {
+   "key": "tcf-canada-t4-co-teil1-text14",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8886c6e54adc4b4c3962341e": {
+   "key": "live:A2:À la banque",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "893a07b8d63b161619c43a0f": {
+   "key": "tcf-canada-t4-co-teil1-text30",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "89ae88104a1be6a941a5091b": {
+   "key": "tef-canada-t1-co-teil1-text26",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8ac35284a8a52b7212727335": {
+   "key": "delf-a2-t1-co-teil3-text1",
+   "ok": true,
+   "recall": 0.924,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8b409f1f078a57a4b523a574": {
+   "key": "live:A2:Chez le médecin",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8bea1983dcd6ce58dd8657a1": {
+   "key": "tef-canada-t3-co-teil1-text29",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8c0f883907623a30c56fe0e6": {
+   "key": "tef-canada-t3-co-teil1-text24",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8c5aa5c42386931f3b29954b": {
+   "key": "tcf-canada-t1-co-teil1-text31",
+   "ok": true,
+   "recall": 0.932,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "8c914d8ae6074a2b2b9fcb39": {
+   "key": "tef-canada-t2-co-teil1-text19",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8da5b404affc4986940c5948": {
+   "key": "tef-canada-t1-co-teil1-text36",
+   "ok": true,
+   "recall": 0.897,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "8e61d8797edb9ba571140b84": {
+   "key": "tcf-canada-t5-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "8ee2a4bbf547592de704488b": {
+   "key": "live:A2:Message d'un collègue",
+   "ok": true,
+   "recall": 0.927,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "8fee67d580a092ae2ed73211": {
+   "key": "tcf-canada-t4-co-teil1-text24",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "911e8512243c895b150fe1b2": {
+   "key": "tef-canada-t4-co-teil1-text28",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "917f9a9b0dfc64e3262b2ae9": {
+   "key": "tef-canada-t2-co-teil1-text24",
+   "ok": true,
+   "recall": 0.882,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "918b2af85357c8df091d9dd3": {
+   "key": "delf-b1-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "91b395065d6228e8ef45f6a0": {
+   "key": "live:A2:Annonce dans le métro",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "92be2567a007ec4bdc124dd5": {
+   "key": "live:B2:Table ronde : l'école et le numérique",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "93731a478247e925df4ec94c": {
+   "key": "tcf-canada-t1-co-teil1-text14",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "93c2b111239751b3a1600a5c": {
+   "key": "tef-canada-t5-co-teil1-text23",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "945283e650d033a369877d9e": {
+   "key": "tef-canada-t3-co-teil1-text25",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9521691a2c53e984fdf5fcb4": {
+   "key": "tef-canada-t4-co-teil1-text19",
+   "ok": true,
+   "recall": 0.956,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9530379265e9378d9d013bb9": {
+   "key": "tcf-canada-t1-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "959118059b400f0007a965e9": {
+   "key": "dalf-c2-enregistrement2",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "95e5ce9c9f824a2efb160985": {
+   "key": "delf-b2-t2-co-teil2-text1",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "972eab85534887cb47a93207": {
+   "key": "tcf-canada-t2-co-teil1-text7",
+   "ok": true,
+   "recall": 0.907,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "999e3f96e0657be4fd47a936": {
+   "key": "tcf-canada-t4-co-teil1-text32",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "99abbc7d51294d483371cd09": {
+   "key": "delf-b2-t3-co-teil3-text2",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "99c61994306420bd896f972e": {
+   "key": "live:B2:Émission santé : bien dormir",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9ac125bce78a4178fb205478": {
+   "key": "tef-canada-t2-co-teil1-text28",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9ae9a3b6efee9e5c20f73a67": {
+   "key": "dalf-c1-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.954,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9ae9facd7a290a387dd53465": {
+   "key": "delf-a2-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.935,
+   "longestGap": 2,
+   "ear": "medium"
+  },
+  "9b597369931f5ca6c58adca9": {
+   "key": "tcf-canada-t1-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9b92fae1c4ec15e51ddb3afb": {
+   "key": "delf-b1-t5-co-teil3-text1",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9bcdceeb7efe7b4d4b9e03a8": {
+   "key": "tef-canada-t3-co-teil1-text28",
+   "ok": true,
+   "recall": 0.865,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9c14db7eef10d81e3ad03c61": {
+   "key": "tcf-canada-t2-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9cc355bfa8bccc623af7653f": {
+   "key": "tef-canada-t2-co-teil1-text36",
+   "ok": true,
+   "recall": 0.96,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9ce2060712d5ae1124a2c0cf": {
+   "key": "tef-canada-t4-co-teil1-text26",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9d01e7ce9d0a823d9bbfeb6d": {
+   "key": "tef-canada-t5-co-teil1-text18",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "9d021593f4a7194e3d2258ab": {
+   "key": "tef-canada-t5-co-teil1-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "9dbcbfeef6597fb754878bec": {
+   "key": "tef-canada-t1-co-teil1-text20",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "9fc5558a6fd861cebd7b56aa": {
+   "key": "tcf-canada-t2-co-teil1-text31",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a02ff5eb859f319e5033cd4f": {
+   "key": "live:C2:Entretien : l'écriture d'un romancier",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a0428e385708b4d7911c3d65": {
+   "key": "tef-canada-t1-co-teil1-text33",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a0f836df5d584ea3462f0c00": {
+   "key": "live:B1:À l'agence de location de voitures",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a176f8c54035ae0c31a38e0f": {
+   "key": "tef-canada-t4-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a18e8db5ecf9a03224426973": {
+   "key": "tcf-canada-t4-co-teil1-text28",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a2580358696bc36d32d2a732": {
+   "key": "delf-b2-t1-co-teil3-text2",
+   "ok": true,
+   "recall": 0.907,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "a30138131cb382b7d433bba3": {
+   "key": "delf-b1-t2-co-teil2-text1",
+   "ok": true,
+   "recall": 0.914,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "a303e2408b6de188731f45df": {
+   "key": "tef-canada-t1-co-teil1-text31",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a36483b6edcba655e70203a6": {
+   "key": "tcf-canada-t4-co-teil1-text4",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a430a4d2580432d7222138ec": {
+   "key": "delf-b2-t1-co-teil3-text3",
+   "ok": true,
+   "recall": 0.889,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a51daafc3eef8051006f2120": {
+   "key": "dalf-c2-enregistrement1",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "a594388985cb3b08127e8035": {
+   "key": "tcf-canada-t4-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a596e85dd0999dc519623193": {
+   "key": "tcf-canada-t4-co-teil1-text27",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a5976132a0d7caf133782f61": {
+   "key": "live:B2:Débat : la voiture en ville",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a5a91b43c1f01489881d96a9": {
+   "key": "delf-a2-t3-co-teil4-text1",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a5d72c1c5fad2f532b7dfb6f": {
+   "key": "tef-canada-t3-co-teil1-text7",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a6510672bddfb86310c9409c": {
+   "key": "tcf-canada-t5-co-teil1-text13",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a7000523f5c3d0e96e40b084": {
+   "key": "tcf-canada-t3-co-teil1-text28",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a7c7096c40c68404161a2289": {
+   "key": "live:A2:La météo du week-end",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a8b57d210137906c6ff39242": {
+   "key": "tcf-canada-t4-co-teil1-text31",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "a8ec242a43fbbb45c1879f14": {
+   "key": "tcf-canada-t5-co-teil1-text25",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "a9be375fa2c79c15ca526bea": {
+   "key": "live:C1:Cours : l'économie comportementale",
+   "ok": true,
+   "recall": 0.949,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "aa6f6213187daf144117c455": {
+   "key": "live:B1:Au téléphone : prendre rendez-vous",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "acaaa83986b72bb8789433e7": {
+   "key": "tef-canada-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "acc685cd39eea519cf7bc290": {
+   "key": "tef-canada-t2-co-teil1-text21",
+   "ok": true,
+   "recall": 0.921,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ace386aef8228a0a9e65c297": {
+   "key": "tef-canada-t3-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ad95592ce82aa507a09d3996": {
+   "key": "dalf-c1-t5-co-teil2-text1",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "adc118c164735c0f51a87875": {
+   "key": "tef-canada-t4-co-teil1-text23",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "addc30fcf3dbf5fd18f51571": {
+   "key": "tef-canada-t4-co-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ae4b6e6fcf5fd436e01bf411": {
+   "key": "tef-canada-t4-co-teil1-text30",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "af1372316089ed6a9123479c": {
+   "key": "tef-canada-t4-co-teil1-text24",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "af5c43bcc01d1fa3eeb0d225": {
+   "key": "live:A2:À l'hôtel",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b018c3ec6016f9df107fad05": {
+   "key": "tcf-canada-t5-co-teil1-text20",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b1163a33dbb5c97f9b268981": {
+   "key": "tcf-canada-t2-co-teil1-text36",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b1b78565c6f2fa6565dc38cd": {
+   "key": "tcf-canada-t2-co-teil1-text18",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b222e9c7d20d373d1739d9a2": {
+   "key": "delf-a2-t4-co-teil4-text1",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b26400cb26171f61cd6d3bbc": {
+   "key": "delf-b1-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.994,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b26d767b12d731e179a95102": {
+   "key": "tef-canada-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.909,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b2a728b26e85d1927eb9528d": {
+   "key": "tcf-canada-t1-co-teil1-text20",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b2b0eb345f10b846271dd1ea": {
+   "key": "tcf-canada-t1-co-teil1-text36",
+   "ok": true,
+   "recall": 0.983,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b2f432ff15b31bfe7d7062f4": {
+   "key": "tcf-canada-t3-co-teil1-text30",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b32a4828886840b95eee45cc": {
+   "key": "tef-canada-t2-co-teil1-text20",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b35f1a8feefadf17a24d7bb1": {
+   "key": "tcf-canada-t2-co-teil1-text33",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b38651d9136a3203a0d18b87": {
+   "key": "tef-canada-t5-co-teil1-text13",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b3a568cb1bae3efa6f5dd2aa": {
+   "key": "tcf-canada-t3-co-teil1-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b3c79630c7de7e1c8f6d9787": {
+   "key": "delf-a1-t5-co-teil4-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b474a94c58b25e442b4d16f1": {
+   "key": "delf-b1-t3-co-teil3-text1",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b576334e74d9419c427aebea": {
+   "key": "live:C2:Entretien : l'incertitude économique",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b5b043238bd2afccb48a9c3f": {
+   "key": "delf-b1-t5-co-teil2-text1",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b5b7489d5f6a7f5082a26540": {
+   "key": "tef-canada-t5-co-teil1-text31",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b5f923687aec842fcd1aa3a7": {
+   "key": "tef-canada-t3-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b6cbe59dffc4935fa5919c03": {
+   "key": "tef-canada-t3-co-teil1-text9",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b6d925d5db9dcd423e081f7c": {
+   "key": "tcf-canada-t3-co-teil1-text12",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b73a6a5c84e622877d9397bd": {
+   "key": "delf-a1-t5-co-teil2-text1",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b7a638330699b14382070e54": {
+   "key": "tcf-canada-t5-co-teil1-text14",
+   "ok": true,
+   "recall": 0.906,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b7ca8ed525067ea3f8803ecb": {
+   "key": "tef-canada-t4-co-teil1-text15",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b7d045048d0685ed1e82f96f": {
+   "key": "delf-a2-t2-co-teil3-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b88b4e911ca7b70231e1ae59": {
+   "key": "delf-a2-t1-co-teil2-text1",
+   "ok": true,
+   "recall": 0.987,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b8920ba28a9066f4075fd27d": {
+   "key": "delf-a1-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b8a9c2c84cbbbb481aef8e0d": {
+   "key": "tcf-canada-t1-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b902ecd44ad0b8ebd5bbd4f0": {
+   "key": "tef-canada-t2-co-teil1-text25",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "b9d3f44caa5cac9dcfceadc1": {
+   "key": "tef-canada-t4-co-teil1-text11",
+   "ok": true,
+   "recall": 0.927,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "b9e308dd36a2513b4112a1a1": {
+   "key": "live:B2:Reportage : le bénévolat",
+   "ok": true,
+   "recall": 0.986,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "b9e83b7eede2842f43ba2895": {
+   "key": "tef-canada-t4-co-teil1-text13",
+   "ok": true,
+   "recall": 0.955,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bba733448430dfc4764f63b2": {
+   "key": "delf-b2-t4-co-teil3-text3",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bbb4cf8a41a3fbdeeb144e6b": {
+   "key": "live:B2:Reportage : la mode de seconde main",
+   "ok": true,
+   "recall": 0.919,
+   "longestGap": 5,
+   "ear": "small"
+  },
+  "bc6020041ee5cc88234cbe5f": {
+   "key": "tcf-canada-t2-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bce7dca8c84c0de9d028fead": {
+   "key": "live:B1:À l'office de tourisme",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bd936ab723d89ea5e223aafb": {
+   "key": "live:C1:Débat : faut-il réguler les algorithmes ?",
+   "ok": true,
+   "recall": 0.959,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "bdc74b541b0f8e91a9ed781e": {
+   "key": "tef-canada-t1-co-teil1-text24",
+   "ok": true,
+   "recall": 0.965,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "be5edf6502d1041721f37bbd": {
+   "key": "dalf-c1-t4-co-teil2-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bef098e22095f6220b0807ed": {
+   "key": "tcf-canada-t1-co-teil1-text16",
+   "ok": true,
+   "recall": 0.93,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "befe88ab4931ecee788fd990": {
+   "key": "delf-a2-t4-co-teil2-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "medium"
+  },
+  "bf0957032723d8aa7a8d14bd": {
+   "key": "live:B1:Message vocal d'un ami",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bf1e5a94abbe9279ec4f4065": {
+   "key": "tef-canada-t4-co-teil1-text18",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bf3022f8a355bf7208d0b844": {
+   "key": "tcf-canada-t4-co-teil1-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bf7d032f921392927bc7a704": {
+   "key": "tef-canada-t5-co-teil1-text6",
+   "ok": true,
+   "recall": 0.973,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "bfeb40528f0c5e361f94d346": {
+   "key": "tcf-canada-t3-co-teil1-text24",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bfed4ffbc79361ef344a4a51": {
+   "key": "delf-b2-t2-co-teil3-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "bffc03ec1f160082899c9b9c": {
+   "key": "delf-b2-t5-co-teil3-text2",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c009f09bc15a57bcbce5e8c9": {
+   "key": "delf-a2-t5-co-teil3-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c036c7b7e2c9828dae2f96e8": {
+   "key": "tef-canada-t5-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c03cc59cc7cc1b2d58fc9825": {
+   "key": "dalf-c1-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.976,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c0d7a2247f47b09baedf6cee": {
+   "key": "tef-canada-t2-co-teil1-text8",
+   "ok": true,
+   "recall": 0.977,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c1360ecc9624466bb2671f8e": {
+   "key": "tcf-canada-t2-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c1c7f71deb09469433026878": {
+   "key": "tcf-canada-t4-co-teil1-text10",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c267e88c484d366293f46037": {
+   "key": "tef-canada-t3-co-teil1-text6",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c310304aec7f9a25ca81ab29": {
+   "key": "tef-canada-t4-co-teil1-text32",
+   "ok": true,
+   "recall": 0.934,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "c3a75684281f4a2900ca906e": {
+   "key": "tcf-canada-t5-co-teil1-text24",
+   "ok": true,
+   "recall": 0.957,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c42fdbd09190ed90466c3a98": {
+   "key": "delf-a2-t1-co-teil4-text1",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c461f64b3f3fb07a1d8cadf4": {
+   "key": "live:C1:Conférence : le cerveau et l'habitude",
+   "ok": true,
+   "recall": 0.953,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c52009387f67998645e3d32b": {
+   "key": "tcf-canada-t5-co-teil1-text16",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "c61cc60e97a5e4705598c35e": {
+   "key": "tcf-canada-t3-co-teil1-text16",
+   "ok": true,
+   "recall": 0.907,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "c6570ba1a03e2014189e0db0": {
+   "key": "delf-b2-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c6718587b16403b5f6c31a22": {
+   "key": "live:A2:Invitation au téléphone",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c744645c33b6d20d627b6ce1": {
+   "key": "live:A1:Demander un prix",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c7904994cdf1a23d69a22929": {
+   "key": "tcf-canada-t3-co-teil1-text15",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c7ae7d8d0906760a41a214be": {
+   "key": "delf-b1-t4-co-teil2-text1",
+   "ok": true,
+   "recall": 0.925,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "c7b4346b0bf3fcdc32a4547a": {
+   "key": "delf-a1-t2-co-teil2-text1",
+   "ok": true,
+   "recall": 0.933,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "c843202719775f95978837b2": {
+   "key": "tef-canada-t5-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "c93f0c360118b1306dcf76b2": {
+   "key": "delf-a2-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 0.946,
+   "longestGap": 2,
+   "ear": "medium"
+  },
+  "c9e571b1c8ab3ea785e4095d": {
+   "key": "tef-canada-t5-co-teil1-text2",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ca0d3c0a30fcef1598521f4e": {
+   "key": "live:C2:Conférence : la beauté du transitoire",
+   "ok": true,
+   "recall": 0.945,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ca24a0418f1c022637117993": {
+   "key": "tcf-canada-t2-co-teil1-text19",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ca8e6fb4d1502fc262e8ccc2": {
+   "key": "tef-canada-t4-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cb34c3e17a03b7f93d592b7d": {
+   "key": "live:A1:Au restaurant : l'addition",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cc3cdfa837676e8430e61e46": {
+   "key": "live:A2:Au restaurant : commander",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cc918c9b9c01288756377b65": {
+   "key": "tcf-canada-t3-co-teil1-text29",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ccdd7ca3489d6ddab6827d75": {
+   "key": "tef-canada-t2-co-teil1-text11",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ccde48cae7bbc419358a2bf9": {
+   "key": "tcf-canada-t1-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cd216ec83759ab6d133ee747": {
+   "key": "tcf-canada-t4-co-teil1-text35",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cd6a479a182646fb3f5c1b38": {
+   "key": "live:A2:Réserver une place de cinéma",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "cec8f13ae6d63a808b45d9b2": {
+   "key": "tcf-canada-t4-co-teil1-text34",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cf84b32f68cec3969be54f02": {
+   "key": "tef-canada-t1-co-teil1-text15",
+   "ok": true,
+   "recall": 0.962,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "cfd2c51ce60464050605f199": {
+   "key": "delf-b1-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 0.975,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d09b05dcff3e6b31a9ec7e4e": {
+   "key": "live:A1:Les jours de la semaine",
+   "ok": true,
+   "recall": 0.913,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d1763841f1523b5dd6e6ee48": {
+   "key": "tef-canada-t5-co-teil1-text15",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d1ad3ced3743bd7dc24bda55": {
+   "key": "tef-canada-t2-co-teil1-text12",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d2576b325f766fc4d057c6f0": {
+   "key": "live:C2:Chronique radio : l'éloge de la lenteur",
+   "ok": true,
+   "recall": 0.936,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d2a7a3c66134bbedd2f9e8bc": {
+   "key": "tcf-canada-t5-co-teil1-text5",
+   "ok": true,
+   "recall": 0.92,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d2cfac20e123b723a67e6601": {
+   "key": "tcf-canada-t1-co-teil1-text2",
+   "ok": true,
+   "recall": 0.967,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d308793ff94d3703f232a1bf": {
+   "key": "tef-canada-t5-co-teil1-text26",
+   "ok": true,
+   "recall": 0.959,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d3235d88bb6b4b5c5f433df9": {
+   "key": "live:A1:Au marché",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d36620041a82ae71d64cf75d": {
+   "key": "tef-canada-t1-co-teil1-text5",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d3f384cb5c80278f34f0b129": {
+   "key": "tef-canada-t1-co-teil1-text18",
+   "ok": true,
+   "recall": 0.918,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d3f6298078fe942310c7ae71": {
+   "key": "tef-canada-t4-co-teil1-text21",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d43a27a886d5778be57ec7e3": {
+   "key": "delf-a2-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.942,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d5511f197c6f0f9e653ff337": {
+   "key": "tcf-canada-t3-co-teil1-text6",
+   "ok": true,
+   "recall": 0.968,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d58d65132fb4dad9a5f31f07": {
+   "key": "tef-canada-t1-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d59392c95abe157f1ab10f1d": {
+   "key": "tcf-canada-t1-co-teil1-text4",
+   "ok": true,
+   "recall": 0.969,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d6261e7c7e5edc7c99a7baa6": {
+   "key": "tcf-canada-t3-co-teil1-text26",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d6a4f999ac386d4271b5ee51": {
+   "key": "tcf-canada-t2-co-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "d6dbccc2e60a55109fa12b31": {
+   "key": "live:C2:Chronique : l'unanimité suspecte",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d72f827173fbda6eea894f66": {
+   "key": "tcf-canada-t5-co-teil1-text10",
+   "ok": true,
+   "recall": 0.919,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "d75b0ab06286480dbe3b6218": {
+   "key": "tcf-canada-t2-co-teil1-text11",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d8a381a022e518b8be8e17f0": {
+   "key": "delf-b2-t2-co-teil3-text1",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d998a599eee58ac19885e739": {
+   "key": "tef-canada-t2-co-teil1-text7",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "d9c9c63b266c3909c6eb7b96": {
+   "key": "tef-canada-t3-co-teil1-text30",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "da4e1a51726a8c5e00c316ce": {
+   "key": "live:A1:L'heure",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "da56aca06a3deb0841293ae2": {
+   "key": "tcf-canada-t4-co-teil1-text37",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "da601982ea8f00de8cb10a8c": {
+   "key": "tef-canada-t2-co-teil1-text13",
+   "ok": true,
+   "recall": 0.95,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "db40a276d76b977e2bc47044": {
+   "key": "tef-canada-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "db909a06b4c60cc9698c438a": {
+   "key": "live:C1:Entretien : la sobriété énergétique",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "de747c07ca46e984f9b2e2dd": {
+   "key": "tef-canada-t4-co-teil1-text4",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 1,
+   "ear": "medium"
+  },
+  "dfb6fc9c9795e405c0fd2c59": {
+   "key": "tcf-canada-t5-co-teil1-text17",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "dfbc1080871c4df84e0ac348": {
+   "key": "live:A1:Invitation simple",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e026f9d09e2ead02a969263c": {
+   "key": "tef-canada-t4-co-teil1-text37",
+   "ok": true,
+   "recall": 0.94,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e119540d275b25f9c50246d7": {
+   "key": "tcf-canada-t4-co-teil1-text20",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e12858b5e76d9b5da93ac120": {
+   "key": "tef-canada-t4-co-teil1-text20",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e12ab674a39a336ac86472ed": {
+   "key": "delf-b2-t3-co-teil1-text1",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e20d36ebd2b197f1d21999ce": {
+   "key": "tcf-canada-t1-co-teil1-text1",
+   "ok": true,
+   "recall": 0.972,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e3d81a95f8287aaa5e665295": {
+   "key": "tcf-canada-t3-co-teil1-text10",
+   "ok": true,
+   "recall": 0.939,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e40bd5bf0f428697acd12c26": {
+   "key": "live:B2:Interview : créer son entreprise",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e433584851246c876f34614d": {
+   "key": "tef-canada-t3-co-teil1-text2",
+   "ok": true,
+   "recall": 0.893,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e49ea7a6cd6bcd913d288a41": {
+   "key": "dalf-c1-t2-co-teil2-text1",
+   "ok": true,
+   "recall": 0.924,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e4e57e04234fdd0352e69208": {
+   "key": "tcf-canada-t2-co-teil1-text35",
+   "ok": true,
+   "recall": 0.908,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e556ec9e5b49e49b6e15e4a3": {
+   "key": "delf-b1-t1-co-teil3-text1",
+   "ok": true,
+   "recall": 0.971,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e5a4f1adbe1e8194e391a12f": {
+   "key": "tef-canada-t2-co-teil1-text4",
+   "ok": true,
+   "recall": 0.966,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e5fb4d8076064c22f2565ea3": {
+   "key": "tcf-canada-t1-co-teil1-text9",
+   "ok": true,
+   "recall": 0.952,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e64fec69a7745aeb62cc066d": {
+   "key": "tcf-canada-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e70e10d8bf72d5e941e2201d": {
+   "key": "delf-b2-t4-co-teil3-text1",
+   "ok": true,
+   "recall": 0.923,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "e76a1ff5b3efa3a7d866de9a": {
+   "key": "tef-canada-t5-co-teil1-text20",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "e7f77516f278935e89b1f326": {
+   "key": "tcf-canada-t2-co-teil1-text25",
+   "ok": true,
+   "recall": 0.981,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "e8b9c3db0ffa903f0fdf41e1": {
+   "key": "live:B2:Météo et conséquences",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e902b4544c55ec3bce0047cc": {
+   "key": "tcf-canada-t4-co-teil1-text15",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "e9b8732506c2b5d30b3abee8": {
+   "key": "tef-canada-t2-co-teil1-text15",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "eb6c5847f6d295ee58e5c69e": {
+   "key": "tef-canada-t2-co-teil1-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ebeb452a07f24e54c7137f5c": {
+   "key": "live:C2:Débat : faut-il tout archiver ?",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "ebf067a6e8e78a1016c6e1f2": {
+   "key": "tcf-canada-t1-co-teil1-text21",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "ec070920064104cc493361ea": {
+   "key": "tcf-canada-t2-co-teil1-text32",
+   "ok": true,
+   "recall": 0.947,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "ed8b0cb4db4edbf4fb151e23": {
+   "key": "dalf-c1-t3-co-teil2-text1",
+   "ok": true,
+   "recall": 0.929,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "edaa1ab57ab3e4703e1b2087": {
+   "key": "tcf-canada-t2-co-teil1-text9",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "edf360c1e78835473e735596": {
+   "key": "delf-b2-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 0.963,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "ee8e5d4bcff6805d6fe1dfd6": {
+   "key": "tcf-canada-t5-co-teil1-text35",
+   "ok": true,
+   "recall": 0.978,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "eeea22cd911f62e756f82a32": {
+   "key": "tef-canada-t2-co-teil1-text27",
+   "ok": true,
+   "recall": 0.984,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "efa305367fa596b592188d75": {
+   "key": "tef-canada-t3-co-teil1-text14",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f0445d53b6440b5a2dabf28b": {
+   "key": "tef-canada-t1-co-teil1-text32",
+   "ok": true,
+   "recall": 0.958,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f0c4c91c00094d7700b6a12b": {
+   "key": "tef-canada-t1-co-teil1-text30",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f0d844357024aac18ac32488": {
+   "key": "live:C2:Table ronde : mécénat et liberté de l'artiste",
+   "ok": true,
+   "recall": 0.97,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f0e653e2bc0e0ddee79f3df6": {
+   "key": "tef-canada-t1-co-teil1-text22",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f0ff8884da81f4fc0f8b6b2a": {
+   "key": "tef-canada-t1-co-teil1-text35",
+   "ok": true,
+   "recall": 0.941,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f1ad725a55a35c01420b1750": {
+   "key": "dalf-c1-t4-co-teil1-text1",
+   "ok": true,
+   "recall": 0.98,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f2ceb4024decbc21919e9ed4": {
+   "key": "tcf-canada-t4-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f2ff723031feaf045950c3d1": {
+   "key": "tef-canada-t2-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f35c4e650b8343ac6d8f2e46": {
+   "key": "tef-canada-t3-co-teil1-text19",
+   "ok": true,
+   "recall": 0.938,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f4505babe7803fc6dd9c24e4": {
+   "key": "tcf-canada-t2-co-teil1-text37",
+   "ok": true,
+   "recall": 0.956,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f53f0f05c3659bed917cf35b": {
+   "key": "tcf-canada-t2-co-teil1-text24",
+   "ok": true,
+   "recall": 0.902,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f544dd12370f0d93afab16e6": {
+   "key": "live:A1:Message court",
+   "ok": true,
+   "recall": 0.938,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f54d74058958172501197447": {
+   "key": "delf-a1-t3-co-teil2-text1",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f5e3a1686c96625463025912": {
+   "key": "tcf-canada-t3-co-teil1-text31",
+   "ok": true,
+   "recall": 0.959,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f6a8c2943ae4a0bdf19a743b": {
+   "key": "tef-canada-t1-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f6c9ffa5573a36b5d7d21b8e": {
+   "key": "tcf-canada-t2-co-teil1-text17",
+   "ok": true,
+   "recall": 0.944,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "f6f20ca4485ad702fac0b549": {
+   "key": "dalf-c1-t1-co-teil2-text2",
+   "ok": true,
+   "recall": 0.924,
+   "longestGap": 3,
+   "ear": "small"
+  },
+  "f6f68916eb2680c63451b21e": {
+   "key": "tcf-canada-t3-co-teil1-text8",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f7cbae12131190c341c028c9": {
+   "key": "tef-canada-t5-co-teil1-text4",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f7cf2c6f2d02483da82f7bd5": {
+   "key": "delf-b1-t5-co-teil1-text1",
+   "ok": true,
+   "recall": 0.942,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "f84e558c57e04da132bf8501": {
+   "key": "dalf-c1-t4-co-teil2-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f8ccb5f4fab1840a910911b6": {
+   "key": "tef-canada-t2-co-teil1-text23",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f9367adcc62406606d2aee5b": {
+   "key": "tcf-canada-t5-co-teil1-text30",
+   "ok": true,
+   "recall": 0.979,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "f99487635ab2365bb7e95715": {
+   "key": "tef-canada-t4-co-teil1-text34",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "f9f0c8db9767dbb4e1489d98": {
+   "key": "live:A2:Annonce à la piscine",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fafe5eb7fa80bdd2b10e6ead": {
+   "key": "live:C1:Cours : la notion de patrimoine",
+   "ok": true,
+   "recall": 0.951,
+   "longestGap": 4,
+   "ear": "small"
+  },
+  "fb56136a92cf6a22cdd82c7f": {
+   "key": "tcf-canada-t4-co-teil1-text22",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fce31a20a0ae600c1026a2ce": {
+   "key": "tcf-canada-t2-co-teil1-text15",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fd74c1d8bc7a35c10ae35cd8": {
+   "key": "tef-canada-t5-co-teil1-text32",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fd91342571ac35498aecd57a": {
+   "key": "tcf-canada-t3-co-teil1-text3",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "fda6dbdfae4aef1aee0efd3b": {
+   "key": "tef-canada-t3-co-teil1-text10",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "medium"
+  },
+  "fe4456b9e2b96395482d7b19": {
+   "key": "tef-canada-t3-co-teil1-text22",
+   "ok": true,
+   "recall": 0.982,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "fea3e43b5c1a0dea72ba7920": {
+   "key": "tef-canada-t2-co-teil1-text18",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "feb8db6df0e3f1f9fe95e670": {
+   "key": "tef-canada-t1-co-teil1-text7",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "febf08a4c8c1e8d8f8f1e7bf": {
+   "key": "tef-canada-t2-co-teil1-text26",
+   "ok": true,
+   "recall": 1,
+   "longestGap": 0,
+   "ear": "small"
+  },
+  "ff07bff3729a29ecd5669bba": {
+   "key": "live:C1:Entretien : un architecte et la ville",
+   "ok": true,
+   "recall": 0.961,
+   "longestGap": 1,
+   "ear": "small"
+  },
+  "ff341822084b5339405842e1": {
+   "key": "tef-canada-t1-co-teil1-text25",
+   "ok": true,
+   "recall": 0.964,
+   "longestGap": 2,
+   "ear": "small"
+  },
+  "ffe1b9474cd4b6ab046d4cc4": {
+   "key": "delf-b2-t2-co-teil3-text2",
+   "ok": true,
+   "recall": 0.953,
+   "longestGap": 2,
+   "ear": "small"
+  }
+ }
+}
