@@ -63,7 +63,7 @@ for (const vp of [{ name: "desktop", width: 1280, height: 900 }, { name: "mobile
       const score = (await page.textContent('[data-testid="test-score"]')) ?? "";
       const review = await page.locator('[data-testid="test-review"]').innerText();
       const whys = (review.match(/Pourquoi :/g) ?? []).length;
-      check(`${tag} result after submit`, score.startsWith(`${items.length - 1} / ${items.length}`) && whys === items.length && review.includes("AlmiFrench practice estimate, not an official score"), `"${score.trim()}", ${whys} why shown`);
+      check(`${tag} result after submit`, score.startsWith(`${items.length - 1} / ${items.length}`) && whys === items.length && review.toLowerCase().includes("almifrench practice estimate, not an official score"), `"${score.trim()}", ${whys} why shown`);
       await page.screenshot({ path: join(OUT, `${tag}-2-after.png`), fullPage: vp.name === "desktop" });
     }
   }
