@@ -1,0 +1,17 @@
+baseline gate: exit 0
+  PASS  a test with one item missing in one part (DELF B1 Test 1, Compréhension écrite part 1): planted → RED; restored (sha256 same) → GREEN · delf-b1 T1 ce: shape 15/7/7 differs from the official 16/7/7
+  PASS  an MC item with two keys (TCF Canada Test 2 CO, item 4: key 'a,b'): planted → RED; restored (sha256 same) → GREEN · tcf-canada T2 co part 1 t1-4: MC key "a,b" is not exactly one of the options a,b,c,d
+  PASS  a matching answer outside its letters (DELF A2 Test 3 CE part 1, item 2: 'z'): planted → RED; restored (sha256 same) → GREEN · delf-a2 T3 ce part 1 t1-2: matching key "z" is not in the part's letters a,b,c,d,e,f,g,h
+  PASS  a missing why (DALF C1 Test 4 CE, item 1): planted → RED; restored (sha256 same) → GREEN · dalf-c1 T4 ce part 1 t1-1: no why
+  PASS  a key leaked into the client payload (sanitizeTest keeps `answer`): planted → RED; restored (sha256 same) → GREEN · tcf-canada T1 co: a key ("answer") is in the client payload
+  PASS  an input md5 changed (one byte added to the pack .md copy): planted → RED; restored (sha256 same) → GREEN · AlmiFrench_Pack_v1.md: md5 2880b26269962a630703754f36572c01, pinned 495eba169d2b3a3b32d6ba8edf0d9e1e
+  PASS  a clip rendered from a different script (tcf-canada-t1-co-teil1-text1 replaced by the clip of tcf-canada-t1-co-teil1-text2): planted → RED; restored (sha256 same) → GREEN · tcf-canada-t1-co-teil1-text1: the clip file is not the one that was listen-checked (different bytes)
+  PASS  listen check on a clip of a different script: the transcript of tcf-canada-t1-co-teil1-text2 against the script of tcf-canada-t1-co-teil1-text1 → recall 0.111, gap 28 (RED); its own clip → recall 0.972 (GREEN)
+  PASS  a paid TTS call on the learner path (the audio route calls OpenAI /v1/audio/speech): planted → RED; restored (sha256 same) → GREEN · src/app/api/french/audio/[itemId]/route.ts: calls the paid OpenAI speech (TTS) endpoint
+  PASS  "score officiel" on a page (the whole-tests page): planted → RED; restored (sha256 same) → GREEN · src/app/(app)/practice/tests/page.tsx: "score officiel" (no negation before it)
+  PASS  "your official NCLC" on a page (the test runner): planted → RED; restored (sha256 same) → GREEN · src/components/french/TestRunner.tsx: "official NCLC" (no negation before it)
+  PASS  a trademark line removed (TEF / Le français des affaires): planted → RED; restored (sha256 same) → GREEN · labels.ts lost the line "TEF is a test of Le français des affaires (CCI Paris Île-de-France)"
+  PASS  a model answer on a pack page before submit (the page renders u.model): planted → RED; restored (sha256 same) → GREEN · the pack page shows more than the task before submit
+  PASS  the build's reconcile no longer keeps the owner's 70 rows (append.ts back to FACTORY_KEYS only): planted → RED; restored (sha256 same) → GREEN · append.ts's reconcile would DEACTIVATE the owner's RR-423 rows (their keys are not kept)
+after all restores: gate exit 0
+sabotage: 14 PASS, 0 FAIL
