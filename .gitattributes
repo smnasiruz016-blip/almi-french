@@ -1,0 +1,3 @@
+# RR-423: the shipped content inputs are byte copies of the factory files (md5 pinned in scripts/rr423/inputs.ts).
+src/content/rr423/** -text
+public/audio/french/** -text binary

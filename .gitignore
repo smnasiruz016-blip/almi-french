@@ -16,3 +16,6 @@ dist/
 
 .vercel
 .env*
+
+# RR-423: audio work folder (jobs, rendered list, transcript parts)
+scripts/rr423/_work/

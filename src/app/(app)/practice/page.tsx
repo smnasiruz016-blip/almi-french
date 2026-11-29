@@ -49,6 +49,12 @@ export default async function PracticePage({
         <FreeTimeBanner user={user} />
       </div>
 
+      {/* RR-423: whole practice tests (TCF/TEF Canada, DELF A1–B2, DALF C1) and the Expression packs */}
+      <Link href="/practice/tests" data-testid="link-tests" className="mt-6 block rounded-2xl border border-almi-accent/40 bg-almi-accent/10 p-5 hover:border-almi-accent">
+        <span className="font-display text-lg font-semibold text-almi-ink">Whole practice tests</span>
+        <span className="mt-1 block text-sm text-almi-text">Five full listening and reading tests each for TCF Canada, TEF Canada, DELF A1–B2 and DALF C1, timed like the exam, then every answer explained. Plus writing and speaking tasks with model answers.</span>
+      </Link>
+
       {/* Step 1 — exam */}
       <section className="mt-8">
         <h2 className="font-display text-lg font-semibold text-almi-ink">1. Exam</h2>

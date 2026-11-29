@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && node scripts/seo/uniqueness-gate.mjs && prisma generate && next build && npm run seed:prod",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && npm run gate:rr423 && node scripts/seo/uniqueness-gate.mjs && prisma generate && next build && npm run seed:prod",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx scripts/seed/a1.ts",
@@ -24,7 +24,12 @@
     "gate:conformance": "tsx scripts/items/conformance-gate.mts",
     "proof:reachability": "tsx scripts/reachability-proof.ts",
     "gate:seed-keys": "tsx scripts/seed-key-check.ts",
-    "seed:prod": "tsx scripts/seed/append.ts"
+    "seed:prod": "tsx scripts/seed/append.ts",
+    "gate:rr423": "tsx scripts/rr423/rr423-gate.mts",
+    "gate:rr423:proof": "tsx scripts/rr423/rr423.test.mts",
+    "rr423:sabotage": "tsx scripts/rr423/sabotage-rr423.mts",
+    "rr423:local-pg": "tsx scripts/rr423/rr423-local-pg.test.ts",
+    "rr423:apply": "tsx scripts/rr423/apply-rr423.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.91.1",
@@ -41,12 +46,16 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@prisma/adapter-neon": "^6.19.3",
     "@tailwindcss/postcss": "^4",
     "@types/bcryptjs": "^2.4.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/ws": "^8.18.2",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "ws": "^8.23.1"
   }
 }
