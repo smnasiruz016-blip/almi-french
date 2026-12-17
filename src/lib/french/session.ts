@@ -8,7 +8,8 @@
 // (src/lib/celpip/session.ts): a session owns `currentStep`, each served item is
 // recorded, and the next pick EXCLUDES everything already served so a run never
 // repeats itself. Selection is random over the remaining pool, so across repeated
-// sessions the whole bank is reachable.
+// sessions the whole bank is reachable. RR-450: the pick is now the learner's own seeded sweep (pool.ts), so "Next
+// set" continues with unseen items instead of drawing at random again.
 //
 // WHY THIS EXISTS. Before it, `/practice/run` called pickItems({limit: 1}) and
 // rendered items[0] with `orderBy: createdAt asc` — no rotation of any kind. Every
@@ -27,9 +28,9 @@
 import { prisma } from "@/lib/prisma";
 import { Prisma } from "@prisma/client";
 import type { CefrLevel, ExamFamily, FrenchItem, FrenchSkill } from "@prisma/client";
-import { findExam, type Exam } from "./exams";
+import { EXAMS, findExam, type Exam } from "./exams";
 import { isObjective } from "./types";
-import { inFamilyPool, plannedSteps } from "./pool";
+import { inFamilyPool, learnerOrder, nextPick, plannedSteps, seenThisRound, sweepKey } from "./pool";
 import { TEST_TOPIC } from "@/lib/rr423/format";
 
 // exams.ts family ("DELF-DALF") → prisma ExamFamily enum ("DELF_DALF").
@@ -89,22 +90,29 @@ export async function poolSize(level: CefrLevel, skill: FrenchSkill, exam: Exam)
   return (await poolIds(level, skill, toExamFamilyEnum(exam.family), [])).length;
 }
 
-/** Pick one item at random from the cell, excluding everything already served in
- *  this session. Returns null when the pool is exhausted — the caller ends the run
- *  rather than repeating an item.
- *
- *  Exported so the reachability proof (scripts/reachability-proof.ts) can exercise
- *  THIS function rather than a re-implementation of it — a proof that tests a copy
- *  of the logic proves nothing about the logic that ships. */
-export async function pickUnservedItemId(
-  level: CefrLevel,
-  skill: FrenchSkill,
-  fam: ExamFamily,
-  excludeIds: string[],
-): Promise<string | null> {
-  const pool = await poolIds(level, skill, fam, excludeIds);
+/** RR-450 · the learner's next item for a cell: their own seeded order, continuing their sweep across runs ("Next
+ *  set"), never repeating within this run. The decision is made by the pure functions in pool.ts (learnerOrder,
+ *  seenThisRound, nextPick), which gate rr450-french proves; this function only gathers the pool and the history. */
+export async function pickNextItemId(args: {
+  userId: string;
+  level: CefrLevel;
+  skill: FrenchSkill;
+  fam: ExamFamily;
+  servedRun: string[];
+  excludeSessionId?: string;
+}): Promise<string | null> {
+  const pool = await poolIds(args.level, args.skill, args.fam, []);
   if (pool.length === 0) return null;
-  return pool[Math.floor(Math.random() * pool.length)];
+  // Earlier runs of this learner on the same cell through a door of the same family, oldest first.
+  const doors = EXAMS.filter((e) => toExamFamilyEnum(e.family) === args.fam).map((e) => e.id);
+  const earlier = await prisma.frenchSession.findMany({
+    where: { userId: args.userId, level: args.level, skill: args.skill, examId: { in: doors }, ...(args.excludeSessionId ? { id: { not: args.excludeSessionId } } : {}) },
+    orderBy: { startedAt: "asc" },
+    select: { plan: true },
+  });
+  const history = earlier.flatMap((s) => servedIds(s.plan));
+  const order = learnerOrder(pool, sweepKey(args.userId, args.fam, args.level, args.skill));
+  return nextPick(order, seenThisRound(pool, history), args.servedRun);
 }
 
 /** Item ids already served in this session, in step order. Stored on `plan`. */
@@ -128,7 +136,7 @@ export async function startSession(input: {
   // only serve 5 would look broken and would tempt a future fix to repeat items.
   const targetCount = plannedSteps(isObjective(input.skill), available);
 
-  const firstId = await pickUnservedItemId(input.level, input.skill, fam, []);
+  const firstId = await pickNextItemId({ userId: input.userId, level: input.level, skill: input.skill, fam, servedRun: [] });
   if (!firstId) return null;
 
   const session = await prisma.frenchSession.create({
@@ -192,7 +200,7 @@ export async function advanceSession(sessionId: string, userId: string): Promise
     return;
   }
 
-  const nextId = await pickUnservedItemId(session.level, session.skill, toExamFamilyEnum(exam.family), served);
+  const nextId = await pickNextItemId({ userId, level: session.level, skill: session.skill, fam: toExamFamilyEnum(exam.family), servedRun: served, excludeSessionId: session.id });
   if (!nextId) {
     await prisma.frenchSession.update({
       where: { id: session.id },
@@ -225,6 +233,8 @@ export function stripAnswers(item: FrenchItem): FrenchItem {
   // Listening: the audioScript carries content but not answers; the audio is
   // served via the TTS route, so keep the script server-only by dropping it here.
   if (typeof clone.audioScript === "string") delete clone.audioScript;
+  // RR-450: model answers are server-only until the learner submits; /api/french/submit returns them with the result.
+  delete clone.models;
   return { ...item, payload: clone as FrenchItem["payload"] };
 }
 

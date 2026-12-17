@@ -293,7 +293,7 @@ export default function HomePage() {
               },
               {
                 q: "Can I cancel?",
-                a: "Yes, anytime, from your account. Cancel before the trial ends and you pay nothing.",
+                a: "Yes, anytime, from your account. There is no card trial: the 48 free hours need no card, and $12 is charged only when you subscribe.",
               },
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">

@@ -24,7 +24,6 @@ type Payload = {
   taskPrompt?: string;
   prepSeconds?: number;
   speakSeconds?: number;
-  models?: ModelAnswer[];
 };
 
 export type ComposerItem = Pick<FrenchItem, "id" | "skill" | "title" | "prompt"> & { payload: Payload };
@@ -34,7 +33,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [result, setResult] = useState<{ estimate: SkillEstimate; feedback: Feedback } | null>(null);
+  const [result, setResult] = useState<{ estimate: SkillEstimate; feedback: Feedback; models: ModelAnswer[] } | null>(null);
 
   const p = item.payload;
   const isReading = item.skill === "COMPREHENSION_ECRITE";
@@ -58,7 +57,8 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
       if (!res.ok) {
         setError(data.error ?? "Could not score this attempt.");
       } else {
-        setResult({ estimate: data.estimate, feedback: data.feedback ?? null });
+        // RR-450: the model answers come only with the result, never with the item.
+        setResult({ estimate: data.estimate, feedback: data.feedback ?? null, models: Array.isArray(data.models) ? data.models : [] });
       }
     } catch {
       setError("Network error — please try again.");
@@ -67,13 +67,11 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
     }
   }
 
-  const models = Array.isArray(p.models) ? p.models : [];
-
   if (result)
     return (
       <>
         <Result estimate={result.estimate} feedback={result.feedback} />
-        <ModelAnswers models={models} written={isWriting} />
+        <ModelAnswers models={result.models} written={isWriting} />
       </>
     );
 
@@ -156,7 +154,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
           />
           {isWriting && (
             <p className="mt-1 text-xs text-almi-text-muted">
-              {words} words{p.wordMin ? ` · target ${p.wordMin}–${p.wordMax ?? p.wordMin}` : ""}
+              {words} words{p.wordMin ? ` · target ${p.wordMin}–${p.wordMax ?? p.wordMin} words` : ""}
             </p>
           )}
         </div>
@@ -172,8 +170,6 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
       >
         {busy ? "Scoring…" : "Submit for an estimate"}
       </button>
-
-      <ModelAnswers models={models} written={isWriting} />
     </div>
   );
 }

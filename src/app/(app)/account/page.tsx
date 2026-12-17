@@ -54,7 +54,7 @@ export default async function AccountPage({
       )}
       {params.saved && (
         <div className="rounded-xl border border-almi-teal/30 bg-almi-teal/10 px-4 py-3 text-sm text-almi-ink">
-          Saved. Your practice and full mock now run at the CEFR level you chose.
+          Saved. Your practice now runs at the CEFR level you chose.
         </div>
       )}
       {params.needlevel && (
@@ -135,7 +135,7 @@ export default async function AccountPage({
         <h2 className="text-lg font-semibold text-almi-ink">Which level are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
           The French exam runs at six CEFR levels (A1–C2). This sets the level of your practice
-          and your full mock. You can change it any time.
+          and your practice. You can change it any time.
         </p>
         <form action={setLevel} className="mt-4 flex flex-wrap items-center gap-3">
           <select

@@ -123,5 +123,8 @@ export async function POST(req: Request): Promise<NextResponse> {
     },
   });
 
-  return NextResponse.json({ attemptId: attempt.id, estimate, feedback });
+  // RR-450: the item's model answers reach the page only here, after the learner has submitted (stripAnswers keeps them out
+  // of the served item).
+  const models = Array.isArray((item.payload as { models?: unknown } | null)?.models) ? (item.payload as { models: unknown[] }).models : [];
+  return NextResponse.json({ attemptId: attempt.id, estimate, feedback, models });
 }

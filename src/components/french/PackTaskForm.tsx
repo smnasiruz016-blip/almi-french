@@ -1,24 +1,24 @@
 "use client";
 
-// RR-423 G4 · the learner's side of a pack task: write (optional) and submit, or just reveal. Only the server action's answer holds
+// RR-423 G4 · the learner's side of a pack task: write, then submit (RR-450: an answer is required before the models show). Only the server action's answer holds
 // the model answers, so they are not in the page before.
 
 import { useActionState } from "react";
 import { revealPack, type PackResult } from "@/app/(app)/practice/packs/actions";
 import { PackMarkdown } from "@/components/french/PackMarkdown";
+import { MIN_PACK_WORDS, packWords } from "@/lib/rr423/pack-answer";
 
 export function PackTaskForm({ unitId, modelLabel, writing }: { unitId: string; modelLabel: string; writing: boolean }) {
   const [state, action, pending] = useActionState<PackResult | null, FormData>(revealPack.bind(null, unitId), null);
   const done = state?.ok ? state : null;
-  const words = (s: string) => s.split(/\s+/).filter((t) => /[\p{L}\p{N}]/u.test(t)).length;
   return (
     <div className="space-y-5">
       <form action={action} className="space-y-3" data-testid="pack-form">
         <label className="block text-sm text-almi-text">
-          {writing ? "Your text (optional)" : "Your notes (optional)"}
-          <textarea name="answer" rows={writing ? 10 : 5} lang="fr" disabled={!!done}
+          {writing ? "Your text" : "Your notes"} (at least {MIN_PACK_WORDS} words before the model answers)
+          <textarea name="answer" required rows={writing ? 10 : 5} lang="fr" disabled={!!done}
             className="mt-1 w-full rounded-lg border border-almi-bg-peach bg-almi-paper px-3 py-2 text-sm text-almi-ink"
-            onInput={(e) => { const el = e.currentTarget.parentElement?.querySelector("[data-words]"); if (el) el.textContent = `${words(e.currentTarget.value)} mots`; }} />
+            onInput={(e) => { const el = e.currentTarget.parentElement?.querySelector("[data-words]"); if (el) el.textContent = `${packWords(e.currentTarget.value)} mots`; }} />
           {writing && <span data-words className="text-xs text-almi-text-muted">0 mots</span>}
         </label>
         {!done && (
