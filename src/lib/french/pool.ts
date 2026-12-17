@@ -39,3 +39,61 @@ export const STEPS_PRODUCTIVE = 3;
 export function plannedSteps(objective: boolean, poolSize: number): number {
   return Math.min(objective ? STEPS_OBJECTIVE : STEPS_PRODUCTIVE, poolSize);
 }
+
+// ── RR-450 · THE LEARNER'S SWEEP ───────────────────────────────────────────────────────────────────────────────
+// Before: each step drew uniformly at random from the cell, excluding only this run's items, with no memory across
+// runs, so a learner could meet the same item run after run while others never came up. Now every learner has their
+// own order of the cell (a seeded shuffle keyed by learner + family + level + skill: varied between learners, stable
+// for one), and each run continues where the last one stopped: "Next set" serves the next unseen items, and only when
+// the learner has seen the whole pool does a new round start. Every item of every cell, and so every task type, is
+// reached in ceil(pool / run length) sets. Pure functions, so the gate proves the code that ships.
+
+/** FNV-1a 32-bit. */
+export function hashSeed(s: string): number {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 0x01000193);
+  }
+  return h >>> 0;
+}
+
+/** The learner's own order of a pool: sorted ids, then a seeded Fisher–Yates shuffle (mulberry32). */
+export function learnerOrder(ids: readonly string[], seedKey: string): string[] {
+  const out = [...ids].sort();
+  let a = hashSeed(seedKey);
+  const rnd = () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+/** The pool ids seen in the learner's CURRENT round, from their earlier runs (oldest first). A round ends when every
+ *  pool id has been seen; ids no longer in the pool are ignored. */
+export function seenThisRound(pool: readonly string[], history: readonly string[]): Set<string> {
+  const inPool = new Set(pool);
+  let seen = new Set<string>();
+  for (const id of history) {
+    if (!inPool.has(id)) continue;
+    seen.add(id);
+    if (seen.size === inPool.size) seen = new Set();
+  }
+  return seen;
+}
+
+/** The next item: the first in the learner's order not yet seen this round and not served in this run; when the round
+ *  is used up mid-run, the first not served in this run (a new round). null only when this run has served the pool. */
+export function nextPick(order: readonly string[], seenRound: ReadonlySet<string>, servedRun: readonly string[]): string | null {
+  const run = new Set(servedRun);
+  return order.find((id) => !seenRound.has(id) && !run.has(id)) ?? order.find((id) => !run.has(id)) ?? null;
+}
+
+export const sweepKey = (userId: string, fam: string, level: string, skill: string) => `${userId}|${fam}|${level}|${skill}`;

@@ -8,14 +8,14 @@ import { PricingCheckoutButton } from "./PricingCheckoutButton";
 export const metadata: Metadata = {
   title: "Pricing — try free for 48 hours, no card",
   description:
-    "AlmiFrench Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on expression écrite and expression orale, full-length practice, and per-skill estimates on your exam's own scale.",
+    "AlmiFrench Pro — try free for 48 hours, no card. Then $12/month. Cancel anytime. Honest AI feedback on expression écrite and expression orale, writing and speaking tasks at every level, and per-skill estimates on your exam's own scale.",
 };
 
 const FEATURES = [
   "Honest AI feedback on expression écrite and expression orale",
-  "Full-length practice across all four skills",
+  "Writing and speaking tasks for every exam and every level, A1–C2",
   "Per-skill estimates on your exam's own scale — NCLC for TEF and TCF, /25 per épreuve for DELF and DALF (never a fabricated overall)",
-  "Adaptive practice that adjusts to your level",
+  "Your own order through each level: every new set brings items you have not seen yet",
   "Original material — never copied from the test-makers",
   "Cancel anytime from your account",
 ];
@@ -35,7 +35,7 @@ export default async function PricingPage({
         <div className="text-center">
           <h1 className="text-4xl font-semibold text-almi-ink">Try free for 48 hours, no card. Then $12/month.</h1>
           <p className="mt-3 text-base text-almi-text-muted">
-            One subscription. Honest AI feedback and full-length practice. Cancel anytime.
+            One subscription. Honest AI feedback on writing and speaking. Cancel anytime.
           </p>
         </div>
 
