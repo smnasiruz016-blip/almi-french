@@ -11,6 +11,7 @@ import { useState } from "react";
 import type { FrenchItem } from "@prisma/client";
 import { Result, type SkillEstimate, type Feedback } from "./Result";
 import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
+import { packWords } from "@/lib/rr423/pack-answer";
 
 type Opt = { id: string; text: string };
 type Q = { id: string; kind?: string; stem: string; options?: Opt[] };
@@ -40,7 +41,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
   const isListening = item.skill === "COMPREHENSION_ORALE";
   const isWriting = item.skill === "EXPRESSION_ECRITE";
   const isSpeaking = item.skill === "EXPRESSION_ORALE";
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
+  const words = packWords(text); // RR-456: the pack's rule, a word must contain a letter or a digit
 
   async function submit() {
     setBusy(true);
