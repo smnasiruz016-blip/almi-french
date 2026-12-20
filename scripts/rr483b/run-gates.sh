@@ -13,4 +13,6 @@ run node scripts/seo/uniqueness-gate.mjs
 run npx tsx scripts/gates/rr456-word-rule.mts
 run npx tsx scripts/gates/rr483-french-gate.mts
 run npx tsx scripts/gates/rr483b-french-gate.mts
+run npx tsx scripts/gates/rr483c-french-gate.mts
+run npx tsx scripts/rr483c/trial-text.test.mts
 run npx tsc --noEmit

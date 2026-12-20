@@ -13,7 +13,8 @@ import { Result, type SkillEstimate, type Feedback } from "./Result";
 import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
 import { packWords } from "@/lib/rr423/pack-answer";
 import { WordCounter } from "./WordCounter";
-import { officialWritingRule } from "@/lib/rr483/official";
+import { formatFor, officialWritingRule } from "@/lib/rr483/official";
+import { officialSpeakUnstatedPrep } from "@/lib/rr483c/official-targets";
 import { Dictation } from "./Dictation";
 import { appendTranscript, dictationLang } from "@/lib/rr483b/dictation";
 import { clock } from "./useSectionClock";
@@ -104,8 +105,11 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
       )}
       {isSpeaking && p.timingKind === "practice" && typeof p.speakSeconds === "number" && (
         <p className="mt-2 text-xs text-almi-text-muted" data-testid="practice-timing">
-          AlmiFrench practice target: {p.prepSeconds ? `${clock(p.prepSeconds)} preparation, ` : "no preparation, "}
-          {clock(p.speakSeconds)} speaking (not an official timing)
+          AlmiFrench practice target: {p.prepSeconds ? `${clock(p.prepSeconds)} preparation` : "no preparation"}
+          {/* RR-483c: when the speaking time IS official for this exam (TEF), only the preparation is a practice target */}
+          {officialSpeakUnstatedPrep(examId, p.speakSeconds, formatFor)
+            ? <span data-testid="official-speak"> (the official pages do not state one) · official speaking time {clock(p.speakSeconds)}</span>
+            : <>, {clock(p.speakSeconds)} speaking (not an official timing)</>}
         </p>
       )}
 

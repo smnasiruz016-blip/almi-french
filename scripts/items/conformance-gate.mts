@@ -46,6 +46,15 @@ import { ITEMS as B2 } from "../seed/b2";
 import { ITEMS as C1 } from "../seed/c1";
 import { ITEMS as C2 } from "../seed/c2";
 import { TEF_EXPRESSION, TCF_EXPRESSION, DALF_EXPRESSION } from "../../src/lib/french/exam-structure";
+import { formatByKey } from "../../src/lib/rr483/official";
+
+// RR-483c (owner GREEN 20 Dec 2026): rows set to the OFFICIAL target. TEF Canada writing sets a minimum only ("80 mots minimum",
+// "200 mots minimum", CCI): such a row holds wordMax null. TEF Canada speaking: the official section time (5 / 10 min) with a
+// preparation the official pages do not state, so that row keeps its own preparation and must be labelled timingKind "practice".
+// DALF: the official minimum with no maximum ("250 mots minimum", "au moins 700 mots", FEI). All read from official.ts.
+const TEF_OFFICIAL = formatByKey("tef-canada")!;
+const officialMinOnly = (key: string) => (formatByKey(key)?.writing.tasks ?? []).filter((t) => t.max === null).map((t) => `${t.min}-null`);
+const tefOfficialSpeak = TEF_OFFICIAL.speaking.tasks.filter((t) => t.prepSeconds === null).map((t) => t.totalSeconds);
 
 const ALL = [...A1, ...A2, ...B1, ...B2, ...C1, ...C2].filter((i) => i.active !== false);
 
@@ -89,14 +98,15 @@ for (const raw of ALL as Row[]) {
     checked++;
     if (skill === "EXPRESSION_ECRITE") {
       const got = `${p.wordMin}-${p.wordMax}`;
-      const ok = validWritten(fam);
+      const ok = [...validWritten(fam), ...(fam === "TEF" ? officialMinOnly("tef-canada") : [])];
       if (!ok.includes(got)) {
         violations.push(`${fam.padEnd(4)} ${level} ÉCRITE  ${got.padEnd(9)} — no such task (valid: ${ok.join(" | ")})\n        ${title}`);
       }
     } else {
       const got = `${p.prepSeconds}/${p.speakSeconds}`;
       const ok = validSpoken(fam);
-      if (!ok.includes(got)) {
+      const officialSpeakPracticePrep = fam === "TEF" && p.timingKind === "practice" && typeof p.prepSeconds === "number" && tefOfficialSpeak.includes(Number(p.speakSeconds));
+      if (!ok.includes(got) && !officialSpeakPracticePrep) {
         violations.push(`${fam.padEnd(4)} ${level} ORALE   ${got.padEnd(9)} — no such task (valid: ${ok.join(" | ")})\n        ${title}`);
       }
     }
@@ -116,7 +126,7 @@ for (const raw of ALL as Row[]) {
       if (skill === "EXPRESSION_ECRITE") {
         const min = Number(p.wordMin);
         const max = Number(p.wordMax);
-        const fits = dalf.ecrite.some((t) => min >= t.wordMin! && max <= t.wordMax!);
+        const fits = p.wordMax === null ? officialMinOnly(level === "C1" ? "dalf-c1" : "dalf-c2").includes(`${min}-null`) : dalf.ecrite.some((t) => min >= t.wordMin! && max <= t.wordMax!);
         if (!fits) {
           const ok = dalf.ecrite.map((t) => `${t.label} ${t.wordMin}–${t.wordMax}`).join(" | ");
           violations.push(`DALF ${level} ÉCRITE  ${min}-${max}     — outside every DALF task (valid: ${ok})\n        ${title}`);
