@@ -11,6 +11,7 @@ import { MODELS } from "@/lib/ai/models";
 import type { Exam } from "./exams";
 import type { CefrLevel, FrenchSkill } from "@prisma/client";
 import { SKILL_LABEL } from "./types";
+import { OFFICIAL_CRITERIA, STRICTNESS } from "@/lib/rr483/rubric";
 
 // Plain-typed schema (no min/max/enum constraints — Anthropic structured output
 // rejects those; we validate ranges with Zod after parsing).
@@ -57,7 +58,12 @@ export async function gradeProductive(args: {
     isSpeaking
       ? "This is a transcript of spoken French. Judge language only (task achievement, coherence, range, accuracy). NEVER judge accent or pronunciation — they are not in the transcript."
       : "Judge task achievement, coherence/cohesion, lexical range, and grammatical accuracy as the official criteria define them for this exam and level.",
-    "Be honest and strict but fair. `fraction` is your estimate of how fully this meets the criteria at this level, 0 to 1. Do NOT invent an official score or band number. Write feedback in English.",
+    // RR-483: the official criteria of the exam family, an estimated BAND, and strict calibration (src/lib/rr483/rubric.ts
+    // also caps the result after this call, so it is never more generous than the evidence).
+    OFFICIAL_CRITERIA[exam.family],
+    exam.family === "DELF-DALF" ? "" : `${exam.name} places every candidate on one scale: estimate the CEFR band the response actually demonstrates, whatever the task level.`,
+    STRICTNESS,
+    "`fraction` is your estimate of how fully this meets the criteria, 0 to 1. Do NOT invent an official score. Write feedback in English.",
   ].join(" ");
 
   const user = [

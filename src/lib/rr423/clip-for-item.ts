@@ -4,13 +4,15 @@
  * an old one. A clip is served only when the manifest holds it AND its listen check passed; otherwise the learner sees "Audio
  * unavailable". Nothing here calls any service.
  */
-import { clipForLive, clipForScript, clipUrl, liveKey, testClipKey, c2ClipKey, type Clip } from "./audio";
+import { clipForLive, clipForScript, clipIdOf, clipUrl, liveKey, testClipKey, c2ClipKey, type Clip } from "./audio";
 import { isFrTest } from "./format";
 import { EXAMS } from "./content";
 import manifest from "@/content/rr423-audio/manifest.json";
+import manifest483 from "@/content/rr483-audio/manifest.json";
 
 export type ManifestEntry = { file: string; sha256: string; bytes: number; durationSec: number; textSha256: string; voices: string[]; listen: { ok: boolean; recall: number } };
-export const MANIFEST = manifest as unknown as Record<string, ManifestEntry>;
+// RR-483: the 2026 mocks' clips (and the EO examiner prompts) have their own manifest, merged here.
+export const MANIFEST = { ...(manifest as unknown as Record<string, ManifestEntry>), ...(manifest483 as unknown as Record<string, ManifestEntry>) };
 
 import { testTextContext } from "./context";
 export { testTextContext };
@@ -26,11 +28,19 @@ export function clipFor(item: ItemLike, teil?: number, text?: number): Clip | nu
     const x = t?.texts[text];
     const exam = EXAMS.find((e) => e.key === p.exam);
     if (!t || !x || !exam) return null;
+    // RR-483: a mock recording carries its own cast (one Edge voice per line, as the pack tags it)
+    if (x.lines?.length) return clipOfLines(x.lines);
     return clipForScript(x.body, testTextContext(t, x), exam.accent, testClipKey(p.exam, p.test, teil, text));
   }
   const q = p as { audioScript?: unknown; speakers?: { role: string; voice: string }[] };
   if (typeof q?.audioScript !== "string" || !q.audioScript.trim()) return null;
   return clipForLive(q.audioScript, q.speakers ?? [], liveKey(item.level, item.title));
+}
+
+/** RR-483 · a clip made from explicit lines (voice + text): its id is the hash of the lines, exactly like every other clip */
+export function clipOfLines(lines: { voice: string; text: string }[]): Clip {
+  const l = lines.map((x) => ({ voice: x.voice, text: x.text }));
+  return { id: clipIdOf(l), lines: l, speakers: [] };
 }
 
 /** a DALF C2 recording of the pack (its script, as the pack quotes it) */

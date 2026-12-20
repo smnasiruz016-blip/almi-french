@@ -64,8 +64,9 @@ export const rawExam = (name: string) => CONTENT.exams.find((e) => e.name === na
 // ───────────────────────── the test payload (what a FrenchItem row holds) ─────────────────────────
 
 export type TestKind = "MC" | "MATCH";
-export type TestItem = { id: string; kind: TestKind; stem: string; options?: { id: string; text: string }[]; text: number; answer: string; why: string };
-export type TestText = { id?: string; title: string; body: string };
+export type TestItem = { id: string; kind: TestKind; stem: string; options?: { id: string; text: string }[]; text: number; answer: string; why: string; /** RR-483: the item's CEFR level (mocks only) */ cefr?: string };
+/** RR-483: `lines` = the explicit cast of a mock recording (one Edge voice per line, as the pack tags it); the clip is made from it. */
+export type TestText = { id?: string; title: string; body: string; lines?: { voice: string; text: string }[] };
 export type TestTeil = {
   n: number;
   head: string;
@@ -80,7 +81,8 @@ export type TestTeil = {
   plays: number;
   items: TestItem[];
 };
-export type TestPayload = { format: typeof TEST_FORMAT; exam: ExamKey; module: ModuleKey; test: number; teile: TestTeil[] };
+/** RR-483: `mock` = the 2026 full-mock id ("TCFC-M01"); absent on the RR-423 tests. */
+export type TestPayload = { format: typeof TEST_FORMAT; exam: ExamKey; module: ModuleKey; test: number; teile: TestTeil[]; mock?: string };
 
 const LETTERS = "abcdefghij".split("");
 

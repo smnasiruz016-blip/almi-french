@@ -30,6 +30,9 @@ const pool = (await import("../../src/lib/french/pool")) as unknown as Record<st
 const { stripAnswers } = (await import("../../src/lib/french/session")) as { stripAnswers: (i: unknown) => { payload: Record<string, unknown> } };
 const { EXAMS } = (await import("../../src/lib/french/exams")) as { EXAMS: { id: string; family: string }[] };
 const { LEVELS } = (await import("../../src/lib/french/types")) as { LEVELS: string[] };
+// RR-483: "full mock" is true only while every RR-483 mock has all four sections (CO, CE, EE, EO)
+const { allRows, PACK, mockSlug } = (await import("../../src/lib/rr483/bank")) as unknown as { allRows: () => { id: string; skill: string }[]; PACK: { mocks: { mock_id: string }[] }; mockSlug: (m: { mock_id: string }) => string };
+const MOCKS_COMPLETE = PACK.mocks.length > 0 && PACK.mocks.every((m) => new Set(allRows().filter((r) => r.id.startsWith(`rr483-${mockSlug(m)}-`)).map((r) => r.skill)).size === 4);
 
 const F = {
   session: "src/lib/french/session.ts",
@@ -45,6 +48,7 @@ const F = {
   mob: "src/components/HeaderMobileMenu.tsx",
   me: "src/app/api/me/route.ts",
   testRunner: "src/components/french/TestRunner.tsx",
+  counter: "src/components/french/WordCounter.tsx",
 };
 function walk(dir: string, out: string[] = []): string[] {
   for (const n of readdirSync(join(ROOT, dir))) {
@@ -58,6 +62,7 @@ interface World {
   items: Seed[];
   strip: (i: unknown) => { payload: Record<string, unknown> };
   pick: { order: (ids: string[], k: string) => string[]; seen: (p: string[], h: string[]) => Set<string>; next: (o: string[], s: Set<string>, r: string[]) => string | null };
+  mocksComplete: boolean;
 }
 function load(): World {
   const files = new Map<string, string>();
@@ -67,6 +72,7 @@ function load(): World {
     items: seed.map((x) => ({ ...x })),
     strip: stripAnswers,
     pick: { order: pool.learnerOrder as never, seen: pool.seenThisRound as never, next: pool.nextPick as never },
+    mocksComplete: MOCKS_COMPLETE,
   };
 }
 const famOf = (f: string) => (f === "DELF-DALF" ? "DELF_DALF" : f);
@@ -155,14 +161,18 @@ function check(w: World): [string, string][] {
   for (const p of [F.desk, F.mob]) {
     const s = strip(f(p));
     if (!/=\s*useSignedIn\(\)/.test(s) || !/navFor\(signedIn\)/.test(s)) bad.push(["H1", `${p} does not take its links from navFor(useSignedIn())`]);
-    if (!/signedIn \? null : \(/.test(s)) bad.push(["H1", `${p} shows the start button to a signed-in learner`]);
+    if (!/signedIn(?: !== false)? \? null : \(/.test(s)) bad.push(["H1", `${p} shows the start button to a signed-in learner`]);
   }
   const me = strip(f(F.me));
   if (!/NextResponse\.json\(\{ loggedIn: Boolean\(user\) \}/.test(me) || /user\.(email|id|name)/.test(me)) bad.push(["H1", "/api/me must say only loggedIn"]);
 
   // W1
   if (!/const words = packWords\(text\);/.test(comp)) bad.push(["W1", "the composer does not count words"]);
-  if (!/\{words\} words\{p\.wordMin \? ` · target \$\{p\.wordMin\}–\$\{p\.wordMax \?\? p\.wordMin\} words`/.test(comp)) bad.push(["W1", "the counter and the target are not both labelled words"]);
+  // RR-483: the counter moved to <WordCounter> (official rule or a labelled practice target, both in words)
+  const counter = strip(f(F.counter));
+  const oldCounter = /\{words\} words\{p\.wordMin \? ` · target \$\{p\.wordMin\}–\$\{p\.wordMax \?\? p\.wordMin\} words`/.test(comp);
+  const newCounter = /<WordCounter text=\{text\}/.test(comp) && /\{n\}<\/span> words/.test(counter) && /\$\{rule\.min\}–\$\{rule\.max\} words`/.test(counter) && /words \(not an official limit\)/.test(counter);
+  if (!oldCounter && !newCounter) bad.push(["W1", "the counter and the target are not both labelled words"]);
   if (/characters?|caractères/i.test(comp)) bad.push(["W1", "the composer mentions characters next to a word target"]);
   for (const it of w.items) {
     if (it.skill !== "EXPRESSION_ECRITE") continue;
@@ -171,11 +181,11 @@ function check(w: World): [string, string][] {
   }
 
   // C1
-  const timedOk = /setInterval\(/.test(f(F.testRunner)) && /if \(left <= 0 && !result && !busy\) void submit\(\)/.test(f(F.testRunner));
+  const timedOk = /setInterval\(/.test(f(F.testRunner)) && /left <= 0 && !result && !busy(?: && !error)?\) void submit\(/.test(f(F.testRunner));
   for (const [p, raw] of w.files) {
     if (p.startsWith("scripts/")) continue;
     const s = strip(raw);
-    const m = s.match(/adaptive|adjusts to your level|before the trial ends|full-length practice across|full[ -]mock|full-length mock/i);
+    const m = s.match(w.mocksComplete ? /adaptive|adjusts to your level|before the trial ends|full-length practice across|full-length mock/i : /adaptive|adjusts to your level|before the trial ends|full-length practice across|full[ -]mock|full-length mock/i);
     if (m) bad.push(["C1", `${p}: "${m[0]}"`]);
     if (/\btimed\b/i.test(s.replace(/timed out/gi, "")) && !timedOk) bad.push(["C1", `${p}: says "timed" but the whole-test runner does not count down and auto-submit`]);
   }
@@ -202,14 +212,15 @@ const FAULTS: Record<string, [string, (w: World) => void]> = {
   "no-next-set": ["P1", (w) => sub(w, F.runPage, "Next set →", "Done")],
   "static-header": ["H1", (w) => sub(w, F.header, "<HeaderAuthNav />", `<a href="/login">Log in</a>`)],
   "mobile-static": ["H1", (w) => sub(w, F.mob, "navFor(signedIn)", "SIGNED_OUT_NAV")],
-  "cta-signed-in": ["H1", (w) => sub(w, F.desk, "signedIn ? null : (", "true ? (")],
+  "cta-signed-in": ["H1", (w) => sub(w, F.desk, "signedIn !== false ? null : (", "true ? (")],
   "me-leaks": ["H1", (w) => sub(w, F.me, "{ loggedIn: Boolean(user) }", "{ loggedIn: Boolean(user), email: user?.email }")],
   "count-chars": ["W1", (w) => sub(w, F.composer, "const words = packWords(text);", "const words = text.trim().length;")],
-  "target-no-unit": ["W1", (w) => sub(w, F.composer, "p.wordMax ?? p.wordMin} words`", "p.wordMax ?? p.wordMin}`")],
+  "target-no-unit": ["W1", (w) => sub(w, F.counter, "${rule.min}–${rule.max} words`", "${rule.min}–${rule.max}`")],
   "band-in-chars": ["W1", (w) => { const i = w.items.findIndex((x) => x.skill === "EXPRESSION_ECRITE"); w.items[i] = { ...w.items[i], payload: { ...w.items[i].payload, wordMin: 900, wordMax: 1400 } }; }],
   "adaptive": ["C1", (w) => sub(w, "src/app/pricing/page.tsx", "Your own order through each level", "Adaptive practice")],
   "card-trial": ["C1", (w) => sub(w, "src/app/page.tsx", "There is no card trial", "Cancel before the trial ends")],
   "timed-without-clock": ["C1", (w) => sub(w, F.testRunner, "setInterval(", "setTimeout(")],
+  "mock-incomplete": ["C1", (w) => { w.mocksComplete = false; }],
 };
 
 const red = process.argv.find((a) => a.startsWith("--red="))?.slice(6);

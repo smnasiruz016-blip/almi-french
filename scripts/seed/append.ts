@@ -37,6 +37,9 @@ import { expectedCells, keptKeys } from "../../src/lib/factory/build-seed";
 // RR-423: the 70 whole-test rows are written only by the owner block (scripts/rr423/apply-rr423.ts), never here. Their keys are
 // read for the same reason as the factory keys: reconcile must keep them and verify must count them once the owner has written them.
 import { RR423_KEYS } from "../../src/lib/rr423/bank";
+// RR-483: the 2026 mocks (36 rows) are written only by the owner (scripts/rr483/apply-rr483.ts, after "merged"), never here. Kept
+// by reconcile and counted by verify for the same reason as the RR-423 keys.
+import { RR483_KEYS } from "../../src/lib/rr483/bank";
 
 const prisma = new PrismaClient();
 
@@ -75,7 +78,7 @@ async function main() {
   // ── Phase 2: reconcile ─────────────────────────────────────────────────────
   const bankKeys = keptKeys(
     ALL.map((i) => ({ level: String(i.level), skill: String(i.skill), title: String(i.title) })),
-    new Set([...FACTORY_KEYS, ...RR423_KEYS]),
+    new Set([...FACTORY_KEYS, ...RR423_KEYS, ...RR483_KEYS]),
   );
 
   const live = await prisma.frenchItem.findMany({
@@ -136,7 +139,7 @@ async function verify() {
   // RR-401: factory rows the owner has seeded count too; before that seed there are none, and this is the old check.
   const factoryLive = (
     await prisma.frenchItem.findMany({ where: { active: true }, select: { level: true, skill: true, title: true } })
-  ).filter((r) => FACTORY_KEYS.has(key(r)) || RR423_KEYS.has(key(r)));
+  ).filter((r) => FACTORY_KEYS.has(key(r)) || RR423_KEYS.has(key(r)) || RR483_KEYS.has(key(r)));
   const expected = expectedCells(
     ALL.map((i) => ({ level: String(i.level), skill: String(i.skill) })),
     factoryLive.map((r) => ({ level: String(r.level), skill: String(r.skill) })),

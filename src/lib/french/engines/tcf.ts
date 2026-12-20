@@ -1,5 +1,5 @@
 // ENGINE B — TCF (all TCF versions; immigration mapping uses TCF Canada).
-// Listening & Reading scored 0–699; Speaking & Writing scored 0–20. Each maps to
+// Listening & Reading scored 100–699 (FEI); Speaking & Writing marked /20. Each maps to
 // NCLC/CLB + CEFR. NO single pass %. Unlike TEF, TCF has no "B2 inférieur" trap.
 
 import type { Skill, Nclc, CefrLevel } from "../cefr";

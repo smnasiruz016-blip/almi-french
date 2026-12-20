@@ -10,6 +10,7 @@ import { prisma } from "@/lib/prisma";
 import { isFrTest, TEST_TOPIC } from "@/lib/rr423/format";
 import { reviewTest, scoreTest, SCORE_LABEL } from "@/lib/rr423/test";
 import { EXAMS } from "@/lib/rr423/content";
+import { mockScale } from "@/lib/rr483/scale";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -36,7 +37,11 @@ export async function POST(req: Request): Promise<NextResponse> {
     return NextResponse.json({ error: "Malformed answers" }, { status: 400 });
   }
   const percent = score.pointsMax ? Math.round((score.pointsEarned / score.pointsMax) * 100) : 0;
-  const estimate = { kind: "rr423-points", points: score.pointsEarned, max: score.pointsMax, percent, label: SCORE_LABEL };
+  // RR-483: a 2026 mock section is also shown on the exam's official scale (TCF 100–699, TEF 0–699) with the estimated NCLC from
+  // the IRCC tables, labelled an estimate. The RR-423 tests keep their points-only result.
+  const p = item.payload as { mock?: string; module: "co" | "ce" };
+  const scale = p.mock && (exam.key === "tcf-canada" || exam.key === "tef-canada") ? mockScale(exam.key, p.module, score.pointsEarned, score.pointsMax) : undefined;
+  const estimate = { kind: scale ? "rr483-mock" : "rr423-points", points: score.pointsEarned, max: score.pointsMax, percent, label: SCORE_LABEL, ...(scale ? { scale } : {}) };
   const t = typeof body.timeSpentSeconds === "number" && Number.isFinite(body.timeSpentSeconds) && body.timeSpentSeconds >= 0 ? Math.round(body.timeSpentSeconds) : 0;
 
   const attempt = await prisma.frenchAttempt.create({

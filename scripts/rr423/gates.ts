@@ -51,7 +51,7 @@ export function gateKeysServerSide(sanitize = sanitizeTest): string[] {
     if (r.module === "co") for (const t of p.teile) for (const x of t.texts) if (json.includes(JSON.stringify(x.body.slice(0, 60)).slice(1, -1))) out.push(`${where} part ${t.n}: a CO script is in the client payload`);
   }
   const page = readFileSync(join(ROOT, "src", "app", "(app)", "practice", "tests", "[itemId]", "page.tsx"), "utf8");
-  if (!/payload=\{sanitizeTest\(p\)\}/.test(page) || /payload=\{(item\.payload|p)\}/.test(page)) out.push("the test page does not send the sanitized copy");
+  if (!/payload=\{sanitizeTest\(p(, mode)?\)\}/.test(page) || /payload=\{(item\.payload|p)\}/.test(page)) out.push("the test page does not send the sanitized copy");
   const route = readFileSync(join(ROOT, "src", "app", "api", "french", "test", "submit", "route.ts"), "utf8");
   if (!/scoreTest\(item\.payload, body\.response\)/.test(route) || !/review: reviewTest\(/.test(route)) out.push("the test submit route does not score from the server-side payload");
   return out;
@@ -145,8 +145,9 @@ export function gateSeedPath(): string[] {
   const a = readFileSync(join(ROOT, "scripts", "seed", "append.ts"), "utf8");
   if (!/const ALL: Prisma\.FrenchItemCreateManyInput\[\] = \[\.\.\.A1, \.\.\.A2, \.\.\.B1, \.\.\.B2, \.\.\.C1, \.\.\.C2\];/.test(a)) out.push("append.ts's ALL is no longer the seed bank only");
   if (/almifrench_content|buildTest|RR423_ROWS|targetRows/.test(a)) out.push("append.ts reads RR-423 content: a deploy could write it");
-  if (!/new Set\(\[\.\.\.FACTORY_KEYS, \.\.\.RR423_KEYS\]\)/.test(a)) out.push("append.ts's reconcile would DEACTIVATE the owner's RR-423 rows (their keys are not kept)");
-  if (!/FACTORY_KEYS\.has\(key\(r\)\) \|\| RR423_KEYS\.has\(key\(r\)\)/.test(a)) out.push("append.ts's verify does not count the owner's RR-423 rows (the next deploy would fail)");
+  // RR-483 keeps its own mock rows too (RR483_KEYS): allowed after RR423_KEYS
+  if (!/new Set\(\[\.\.\.FACTORY_KEYS, \.\.\.RR423_KEYS(, \.\.\.RR483_KEYS)?\]\)/.test(a)) out.push("append.ts's reconcile would DEACTIVATE the owner's RR-423 rows (their keys are not kept)");
+  if (!/FACTORY_KEYS\.has\(key\(r\)\) \|\| RR423_KEYS\.has\(key\(r\)\)( \|\| RR483_KEYS\.has\(key\(r\)\))?\)/.test(a)) out.push("append.ts's verify does not count the owner's RR-423 rows (the next deploy would fail)");
   if (RR423_KEYS.size !== 70) out.push(`RR423_KEYS has ${RR423_KEYS.size} keys, expected 70`);
   const session = readFileSync(join(ROOT, "src", "lib", "french", "session.ts"), "utf8");
   if ((session.match(/topicTag: \{ not: TEST_TOPIC \}/g) ?? []).length < 2) out.push("the practice pools do not exclude the whole tests");

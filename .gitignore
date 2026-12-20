@@ -19,3 +19,6 @@ dist/
 
 # RR-423: audio work folder (jobs, rendered list, transcript parts)
 scripts/rr423/_work/
+
+# RR-483: audio work folder
+scripts/rr483/_work/

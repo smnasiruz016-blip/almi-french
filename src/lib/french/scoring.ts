@@ -58,6 +58,8 @@ export function scaleMax(exam: Exam, skill: Skill): number {
 
 export function fractionToScore(exam: Exam, skill: Skill, fraction: number): number {
   const f = Math.max(0, Math.min(1, Number.isFinite(fraction) ? fraction : 0));
+  // RR-483: TCF Listening & Reading are scored on 100–699 (FEI), not 0–699; the estimate maps 0..1 onto that official range.
+  if (exam.family === "TCF" && (skill === "listening" || skill === "reading")) return Math.round(100 + f * (scaleMax(exam, skill) - 100));
   return Math.round(f * scaleMax(exam, skill));
 }
 

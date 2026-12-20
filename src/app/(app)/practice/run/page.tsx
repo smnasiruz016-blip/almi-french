@@ -24,7 +24,7 @@ const SLUG_TO_SKILL = Object.fromEntries(
 export default async function RunPage({
   searchParams,
 }: {
-  searchParams: Promise<{ exam?: string; level?: string; skill?: string }>;
+  searchParams: Promise<{ exam?: string; level?: string; skill?: string; norepeat?: string }>;
 }) {
   const user = await requireUser();
   const sp = await searchParams;
@@ -43,7 +43,8 @@ export default async function RunPage({
     );
   }
 
-  const sessionId = await startSession({ userId: user.id, exam, level, skill });
+  // RR-483: ?norepeat=1 = "no repeat" mode (never an item this learner has already submitted)
+  const sessionId = await startSession({ userId: user.id, exam, level, skill, noRepeat: sp.norepeat === "1" });
 
   // No content for this cell yet — say so plainly rather than rendering an empty run.
   if (!sessionId) {
