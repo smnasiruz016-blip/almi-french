@@ -7,21 +7,8 @@ import { requireUser } from "@/lib/auth";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
 import { EXAMS, EXAM_FAMILIES, examsByFamily } from "@/lib/french/exams";
 import { LEVELS, LEVEL_LABEL, SKILL_ORDER, SKILL_LABEL, SKILL_SLUG, isObjective } from "@/lib/french/types";
-import { SKILL_FR } from "@/lib/french/cefr";
-import {
-  delfStructureFor,
-  DELF_COMPREHENSION_NOTE,
-  DELF_STRUCTURE_SOURCE,
-} from "@/lib/french/delf-structure";
-
-// DELF exams are level-named (delf-b1), so the structure follows the exam id
-// rather than the picker. DALF C1/C2 have no verified structure → nothing shown.
-const DELF_LEVEL_BY_EXAM_ID: Record<string, "A1" | "A2" | "B1" | "B2"> = {
-  "delf-a1": "A1",
-  "delf-a2": "A2",
-  "delf-b1": "B1",
-  "delf-b2": "B2",
-};
+import { formatFor } from "@/lib/rr483/official";
+import { OfficialFormat } from "@/components/french/OfficialFormat";
 
 export const metadata = { title: "Practice" };
 
@@ -33,8 +20,7 @@ export default async function PracticePage({
   const user = await requireUser();
   const { exam: examId, level } = await searchParams;
   const exam = EXAMS.find((e) => e.id === examId);
-  const delfLevel = exam ? DELF_LEVEL_BY_EXAM_ID[exam.id] : undefined;
-  const structure = delfLevel ? delfStructureFor(delfLevel) : null;
+  const format = exam ? formatFor(exam.id) : null;
 
   return (
     <div className="mx-auto max-w-3xl px-6 py-12">
@@ -54,6 +40,12 @@ export default async function PracticePage({
         <span className="font-display text-lg font-semibold text-almi-ink">Whole practice tests</span>
         <span className="mt-1 block text-sm text-almi-text">Five full listening and reading tests each for TCF Canada, TEF Canada, DELF A1–B2 and DALF C1, timed like the exam, then every answer explained. Plus writing and speaking tasks with model answers.</span>
       </Link>
+      {/* RR-483 */}
+      <div className="mt-3 grid gap-3 sm:grid-cols-3">
+        <Link href="/practice/mocks" data-testid="link-mocks" className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 text-sm hover:border-almi-coral/50"><span className="font-display font-semibold text-almi-ink">Full timed mocks</span><span className="mt-1 block text-xs text-almi-text-muted">TCF Canada ×3, TEF Canada ×2, all four sections</span></Link>
+        <Link href="/practice/speaking" data-testid="link-speaking" className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 text-sm hover:border-almi-coral/50"><span className="font-display font-semibold text-almi-ink">Speaking timer</span><span className="mt-1 block text-xs text-almi-text-muted">Official per-task timers, every exam</span></Link>
+        <Link href="/practice/mistakes" data-testid="link-mistakes" className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 text-sm hover:border-almi-coral/50"><span className="font-display font-semibold text-almi-ink">Mistake book</span><span className="mt-1 block text-xs text-almi-text-muted">Your wrong answers, with spaced review</span></Link>
+      </div>
 
       {/* Step 1 — exam */}
       <section className="mt-8">
@@ -104,53 +96,10 @@ export default async function PracticePage({
         </section>
       )}
 
-      {structure && (
-        <section className="mt-8">
-          <h2 className="font-display text-lg font-semibold text-almi-ink">
-            What {exam?.name} actually looks like
-          </h2>
-          <p className="mt-1 text-xs text-almi-text-muted">{DELF_COMPREHENSION_NOTE}</p>
-          <div className="mt-3 overflow-x-auto">
-            <table className="w-full min-w-[32rem] border-collapse text-left text-sm">
-              <thead>
-                <tr className="border-b border-almi-bg-peach">
-                  <th className="py-2 pr-4 font-display font-semibold text-almi-ink">Épreuve</th>
-                  <th className="py-2 pr-4 font-display font-semibold text-almi-ink">Length</th>
-                  <th className="py-2 font-display font-semibold text-almi-ink">Duration</th>
-                </tr>
-              </thead>
-              <tbody>
-                {structure.epreuves.map((e) => (
-                  <tr key={e.skill} className="border-b border-almi-bg-peach/60 align-top">
-                    <td className="py-2 pr-4 text-almi-text">
-                      {SKILL_FR[e.skill]}
-                      {e.task && (
-                        <span className="block text-xs text-almi-text-muted">{e.task}</span>
-                      )}
-                    </td>
-                    <td className="py-2 pr-4 text-almi-text">
-                      {e.exercises !== null
-                        ? `${e.exercises} exercise${e.exercises > 1 ? "s" : ""}`
-                        : e.parts !== null
-                          ? `${e.parts} parts`
-                          : "—"}
-                    </td>
-                    <td className="py-2 text-almi-text">
-                      {e.duration}
-                      {e.prep && (
-                        <span className="block text-xs text-almi-text-muted">+ {e.prep}</span>
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="mt-2 text-xs text-almi-text-muted">
-            Scored {structure.totalNote}; pass = 50/100 with at least 5/25 in every épreuve — any
-            épreuve under 5/25 fails the whole exam (note éliminatoire). {DELF_STRUCTURE_SOURCE}
-          </p>
-        </section>
+      {/* RR-483: the OFFICIAL format of every exam version (counts, timers, word limits), from src/lib/rr483/official.ts */}
+      {format && <OfficialFormat f={format} />}
+      {!format && exam && (
+        <p className="mt-8 text-xs text-almi-text-muted">AlmiFrench has not confirmed the official format of {exam.name} from its official pages, so none is shown here.</p>
       )}
 
       {exam && level && (
@@ -170,6 +119,13 @@ export default async function PracticePage({
               </Link>
             ))}
           </div>
+          {/* RR-483 "no repeat" mode */}
+          <p className="mt-3 text-xs text-almi-text-muted" data-testid="no-repeat">
+            No-repeat mode (only items you have never submitted):{" "}
+            {SKILL_ORDER.map((s, i) => (
+              <span key={s}>{i ? " · " : ""}<Link href={`/practice/run?exam=${exam.id}&level=${level}&skill=${SKILL_SLUG[s]}&norepeat=1`} className="font-semibold text-almi-coral-text underline">{SKILL_LABEL[s]}</Link></span>
+            ))}
+          </p>
         </section>
       )}
 

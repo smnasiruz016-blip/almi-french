@@ -21,6 +21,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL } from "@/lib/site";
+import { FRANCE_2026 } from "@/lib/rr483/official";
 
 export const revalidate = false;
 
@@ -89,6 +90,21 @@ export default function CitizenshipFrenchLevelPage() {
           not a guarantee: it is one condition among several, and a language level is not the same as
           nationality.
         </p>
+
+        {/* RR-483 · the France 2026 rules, one line per rule, each with its official URL and the date it was checked */}
+        <section className="mt-6 rounded-2xl border border-almi-bg-peach bg-almi-paper p-6" data-testid="france-2026">
+          <h2 className="font-display text-lg font-semibold text-almi-ink">France 2026 at a glance: A2, B1, B2</h2>
+          <ul className="mt-3 space-y-2 text-sm text-almi-text">
+            {FRANCE_2026.map((x) => (
+              <li key={x.text}>
+                {x.text}{" "}
+                <a href={x.url} target="_blank" rel="noopener noreferrer" className="break-all text-xs font-semibold text-almi-coral-text underline">{x.url}</a>
+                <span className="text-xs text-almi-text-muted"> · checked on {x.checkedOn}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-3 text-xs text-almi-text-muted">A language level is one condition among several. Confirm your own case with the préfecture.</p>
+        </section>
 
         <Card title="What changed">
           <ul className="list-disc space-y-1.5 pl-5">

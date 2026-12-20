@@ -12,7 +12,7 @@ import { requireUser } from "@/lib/auth";
 import { findExam } from "@/lib/french/exams";
 import { SKILL_LABEL, isObjective } from "@/lib/french/types";
 import { FreeTimeBanner } from "@/components/FreeTimeBanner";
-import { advanceSession, currentItem, getSessionView, startSession, stripAnswers } from "@/lib/french/session";
+import { isNoRepeat, advanceSession, currentItem, getSessionView, startSession, stripAnswers } from "@/lib/french/session";
 import { Composer, type ComposerItem } from "@/components/french/Composer";
 
 export const metadata = { title: "Practice run" };
@@ -41,7 +41,7 @@ export default async function SessionPage({
       const s = await getSessionView(sessionId, u.id);
       const ex = s ? findExam(s.examId) : null;
       if (!s || !s.skill || !ex) redirect("/practice");
-      const id = await startSession({ userId: u.id, exam: ex, level: s.level, skill: s.skill });
+      const id = await startSession({ userId: u.id, exam: ex, level: s.level, skill: s.skill, noRepeat: isNoRepeat(s.plan) }); // RR-483
       redirect(id ? `/practice/session/${id}` : "/practice");
     }
     return (

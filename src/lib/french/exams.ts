@@ -45,7 +45,7 @@ export const EXAMS: Exam[] = [
   // TCF family — France Éducation International (same body as DELF/DALF)
   mk("tcf-canada", "TCF Canada", "France Éducation International", "TCF",
     "Canada immigration (Express Entry, PNP)",
-    "Listening & Reading 0–699, Speaking & Writing 0–20 → CEFR + NCLC. Four skills only (no 'structures de la langue' section). Valid 2 years."),
+    "Listening & Reading 100–699, Speaking & Writing /20 → CEFR + NCLC. Four skills only (no 'structures de la langue' section). Valid 2 years."),
   mk("tcf-quebec", "TCF Québec", "France Éducation International", "TCF",
     "Quebec immigration (MIFI)",
     "Quebec uses MIFI rules (PEQ/PSTQ in active reform) — verify accepted versions/levels with MIFI."),

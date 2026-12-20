@@ -12,6 +12,8 @@ import type { FrenchItem } from "@prisma/client";
 import { Result, type SkillEstimate, type Feedback } from "./Result";
 import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
 import { packWords } from "@/lib/rr423/pack-answer";
+import { WordCounter } from "./WordCounter";
+import { officialWritingRule } from "@/lib/rr483/official";
 
 type Opt = { id: string; text: string };
 type Q = { id: string; kind?: string; stem: string; options?: Opt[] };
@@ -21,7 +23,8 @@ type Payload = {
   situation?: string;
   instruction?: string;
   wordMin?: number;
-  wordMax?: number;
+  wordMax?: number | null;
+  task?: string;
   taskPrompt?: string;
   prepSeconds?: number;
   speakSeconds?: number;
@@ -153,11 +156,8 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
             placeholder={isWriting ? "Votre réponse en français…" : "Transcription de votre réponse…"}
             className="w-full rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 text-sm text-almi-text"
           />
-          {isWriting && (
-            <p className="mt-1 text-xs text-almi-text-muted">
-              {words} words{p.wordMin ? ` · target ${p.wordMin}–${p.wordMax ?? p.wordMin} words` : ""}
-            </p>
-          )}
+          {/* RR-483: the live counter with the OFFICIAL rule of this task (or a plainly labelled practice target) */}
+          {isWriting && <WordCounter text={text} rule={officialWritingRule(examId, p)} practice={{ min: p.wordMin ?? null, max: p.wordMax ?? null }} />}
         </div>
       )}
 
@@ -166,7 +166,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
       <button
         type="button"
         onClick={submit}
-        disabled={busy}
+        disabled={busy || ((isWriting || isSpeaking) && words === 0)}
         className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full bg-almi-coral px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral-deep disabled:opacity-60"
       >
         {busy ? "Scoring…" : "Submit for an estimate"}

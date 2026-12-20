@@ -9,13 +9,16 @@ import type { TestItem, TestKind, TestPayload, TestTeil } from "./content";
 export const SCORE_LABEL = "AlmiFrench practice estimate, not an official score";
 
 export type ClientItem = { id: string; kind: TestKind; stem: string; options?: { id: string; text: string }[]; text: number };
-export type ClientText = { id?: string; title: string; body?: string; audio?: true };
+export type RunMode = "exam" | "practice";
+/** RR-483: `transcript` = the CO script, sent ONLY in practice mode (replay + transcript); never in exam mode. */
+export type ClientText = { id?: string; title: string; body?: string; audio?: true; transcript?: string };
 export type ClientTeil = Omit<TestTeil, "texts" | "items"> & { texts: ClientText[]; items: ClientItem[] };
-export type ClientTest = { format: TestPayload["format"]; exam: string; module: TestPayload["module"]; test: number; teile: ClientTeil[] };
+export type ClientTest = { format: TestPayload["format"]; exam: string; module: TestPayload["module"]; test: number; teile: ClientTeil[]; mock?: string };
 
-/** the client copy: every key, every why and every CO script removed */
-export function sanitizeTest(p: TestPayload): ClientTest {
+/** the client copy: every key, every why and (in exam mode) every CO script removed. Practice mode adds the CO transcript. */
+export function sanitizeTest(p: TestPayload, mode: RunMode = "exam"): ClientTest {
   return {
+    ...(p.mock ? { mock: p.mock } : {}),
     format: p.format,
     exam: p.exam,
     module: p.module,
@@ -27,8 +30,10 @@ export function sanitizeTest(p: TestPayload): ClientTest {
         texts: texts.map((x) => {
           const o: ClientText = { title: x.title };
           if (x.id !== undefined) o.id = x.id;
-          if (p.module === "co") o.audio = true;
-          else o.body = x.body;
+          if (p.module === "co") {
+            o.audio = true;
+            if (mode === "practice") o.transcript = x.body;
+          } else o.body = x.body;
           return o;
         }),
         items: items.map((i) => {

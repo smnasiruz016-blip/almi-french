@@ -15,6 +15,9 @@ import { markObjective, estimateSkill, toCefrSkill, type ObjectiveResponse } fro
 import { answerKey } from "@/lib/french/session";
 import { gradeProductive } from "@/lib/french/grader";
 import { isFrTest } from "@/lib/rr423/format";
+import { calibrate } from "@/lib/rr483/rubric";
+import { officialWritingRule } from "@/lib/rr483/official";
+import { packWords } from "@/lib/rr423/pack-answer";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -89,9 +92,12 @@ export async function POST(req: Request): Promise<NextResponse> {
       await gate.release();
       throw err;
     }
-    fraction = grade.fraction;
+    // RR-483: never more generous than the evidence (official word rule, the band the grader named, thin answers)
+    const cal = calibrate(grade, { words: packWords(text), rule: skill === "EXPRESSION_ECRITE" ? officialWritingRule(exam.id, payload as { wordMin?: number; wordMax?: number | null; task?: string }) : null, speaking: skill === "EXPRESSION_ORALE" });
+    fraction = cal.fraction;
     feedback = {
-      levelEstimate: grade.level_estimate,
+      levelEstimate: cal.levelEstimate,
+      calibration: cal.capped,
       strengths: grade.strengths,
       improvements: grade.improvements,
       summary: grade.summary,

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { HeroAccountLine } from "@/components/HeroAccountLine";
 import { SITE_URL } from "@/lib/site";
 import { CEFR_LEVELS, CEFR_LABEL } from "@/lib/french/cefr";
 
@@ -126,12 +127,8 @@ export default function HomePage() {
               >
                 Practise free
               </Link>
-              <span className="text-sm text-almi-text-muted">
-                Already have an account?{" "}
-                <Link href="/login" className="font-semibold text-almi-ink hover:underline">
-                  Log in →
-                </Link>
-              </span>
+              {/* RR-483: a signed-in learner never sees "Log in" here either (/api/me) */}
+              <HeroAccountLine />
             </div>
             <p className="mt-5 text-xs text-almi-text-muted">
               Free for 48 hours, no card. Then $12/month · cancel anytime · Listening &amp; Reading free · Original

@@ -98,7 +98,7 @@ export default function WhichFrenchTestPage() {
           <p className="font-semibold text-almi-ink">How the scoring differs</p>
           <ul className="mt-2 list-disc space-y-1 pl-5">
             <li><strong>TEF</strong> — each skill 0–699 → CEFR + NCLC. No single pass %.</li>
-            <li><strong>TCF</strong> — Listening &amp; Reading 0–699, Speaking &amp; Writing 0–20 → CEFR + NCLC. No single pass %.</li>
+            <li><strong>TCF</strong> — Listening &amp; Reading 100–699, Speaking &amp; Writing /20 → CEFR + NCLC. No single pass %.</li>
             <li><strong>DELF / DALF</strong> — each skill /25, total /100; pass = 50/100 <em>and</em> at least 5/25 in every skill (the note éliminatoire).</li>
           </ul>
         </div>

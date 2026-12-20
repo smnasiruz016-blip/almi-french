@@ -100,8 +100,13 @@ export async function pickNextItemId(args: {
   fam: ExamFamily;
   servedRun: string[];
   excludeSessionId?: string;
+  noRepeat?: boolean;
 }): Promise<string | null> {
-  const pool = await poolIds(args.level, args.skill, args.fam, []);
+  // RR-483 "no repeat" mode: never serve an item this learner has already submitted (any run, any door)
+  const seen = args.noRepeat
+    ? (await prisma.frenchAttempt.findMany({ where: { userId: args.userId, level: args.level, skill: args.skill }, select: { itemId: true } })).map((a) => a.itemId)
+    : [];
+  const pool = await poolIds(args.level, args.skill, args.fam, seen);
   if (pool.length === 0) return null;
   // Earlier runs of this learner on the same cell through a door of the same family, oldest first.
   const doors = EXAMS.filter((e) => toExamFamilyEnum(e.family) === args.fam).map((e) => e.id);
@@ -117,7 +122,13 @@ export async function pickNextItemId(args: {
 
 /** Item ids already served in this session, in step order. Stored on `plan`. */
 function servedIds(plan: Prisma.JsonValue | null): string[] {
-  return Array.isArray(plan) ? (plan as unknown[]).filter((v): v is string => typeof v === "string") : [];
+  return Array.isArray(plan) ? (plan as unknown[]).filter((v): v is string => typeof v === "string" && !v.startsWith("!")) : [];
+}
+
+/** RR-483 · the "no repeat" choice of a run, kept on its plan as a marker ("!" never starts an item id) */
+export const NO_REPEAT_MARK = "!no-repeat";
+export function isNoRepeat(plan: Prisma.JsonValue | null): boolean {
+  return Array.isArray(plan) && (plan as unknown[]).includes(NO_REPEAT_MARK);
 }
 
 /** Start a practice run. Returns the session id, or null when the cell has no
@@ -127,16 +138,20 @@ export async function startSession(input: {
   exam: Exam;
   level: CefrLevel;
   skill: FrenchSkill;
+  noRepeat?: boolean;
 }): Promise<string | null> {
   const fam = toExamFamilyEnum(input.exam.family);
-  const available = (await poolIds(input.level, input.skill, fam, [])).length;
+  const seen = input.noRepeat
+    ? (await prisma.frenchAttempt.findMany({ where: { userId: input.userId, level: input.level, skill: input.skill }, select: { itemId: true } })).map((a) => a.itemId)
+    : [];
+  const available = (await poolIds(input.level, input.skill, fam, seen)).length;
   if (available === 0) return null;
 
   // Never target more steps than there are items: a run that promises 8 and can
   // only serve 5 would look broken and would tempt a future fix to repeat items.
   const targetCount = plannedSteps(isObjective(input.skill), available);
 
-  const firstId = await pickNextItemId({ userId: input.userId, level: input.level, skill: input.skill, fam, servedRun: [] });
+  const firstId = await pickNextItemId({ userId: input.userId, level: input.level, skill: input.skill, fam, servedRun: [], noRepeat: input.noRepeat });
   if (!firstId) return null;
 
   const session = await prisma.frenchSession.create({
@@ -148,7 +163,7 @@ export async function startSession(input: {
       skill: input.skill,
       targetCount,
       currentStep: 0,
-      plan: [firstId] as unknown as Prisma.InputJsonValue,
+      plan: (input.noRepeat ? [NO_REPEAT_MARK, firstId] : [firstId]) as unknown as Prisma.InputJsonValue,
     },
   });
   return session.id;
@@ -200,7 +215,7 @@ export async function advanceSession(sessionId: string, userId: string): Promise
     return;
   }
 
-  const nextId = await pickNextItemId({ userId, level: session.level, skill: session.skill, fam: toExamFamilyEnum(exam.family), servedRun: served, excludeSessionId: session.id });
+  const nextId = await pickNextItemId({ userId, level: session.level, skill: session.skill, fam: toExamFamilyEnum(exam.family), servedRun: served, excludeSessionId: session.id, noRepeat: isNoRepeat(session.plan) });
   if (!nextId) {
     await prisma.frenchSession.update({
       where: { id: session.id },
@@ -213,7 +228,7 @@ export async function advanceSession(sessionId: string, userId: string): Promise
     where: { id: session.id },
     data: {
       currentStep: nextStep,
-      plan: [...served, nextId] as unknown as Prisma.InputJsonValue,
+      plan: [...(isNoRepeat(session.plan) ? [NO_REPEAT_MARK] : []), ...served, nextId] as unknown as Prisma.InputJsonValue,
     },
   });
 }

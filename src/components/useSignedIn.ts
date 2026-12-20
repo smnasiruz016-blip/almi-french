@@ -15,8 +15,10 @@ function ask(): Promise<boolean> {
   return probe;
 }
 
-export function useSignedIn(): boolean {
-  const [signedIn, setSignedIn] = useState(false);
+/** RR-483: null = not known yet. Until /api/me answers, the header shows NEITHER "Log in" NOR "Account", so a signed-in
+ *  learner never sees "Log in" (RR-450 showed it for ~0.4 s before the answer came). */
+export function useSignedIn(): boolean | null {
+  const [signedIn, setSignedIn] = useState<boolean | null>(null);
   useEffect(() => {
     let alive = true;
     void ask().then((v) => {
