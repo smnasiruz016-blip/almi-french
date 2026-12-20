@@ -14,6 +14,9 @@ import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
 import { packWords } from "@/lib/rr423/pack-answer";
 import { WordCounter } from "./WordCounter";
 import { officialWritingRule } from "@/lib/rr483/official";
+import { Dictation } from "./Dictation";
+import { appendTranscript, dictationLang } from "@/lib/rr483b/dictation";
+import { clock } from "./useSectionClock";
 
 type Opt = { id: string; text: string };
 type Q = { id: string; kind?: string; stem: string; options?: Opt[] };
@@ -28,6 +31,8 @@ type Payload = {
   taskPrompt?: string;
   prepSeconds?: number;
   speakSeconds?: number;
+  targetKind?: "practice"; // RR-483b: the word range is an AlmiFrench practice target, not an official limit
+  timingKind?: "practice"; // RR-483b: the prep/speaking timing is an AlmiFrench practice target, not an official timing
 };
 
 export type ComposerItem = Pick<FrenchItem, "id" | "skill" | "title" | "prompt"> & { payload: Payload };
@@ -97,6 +102,12 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
           <p className="whitespace-pre-line">{p.taskPrompt}</p>
         </div>
       )}
+      {isSpeaking && p.timingKind === "practice" && typeof p.speakSeconds === "number" && (
+        <p className="mt-2 text-xs text-almi-text-muted" data-testid="practice-timing">
+          AlmiFrench practice target: {p.prepSeconds ? `${clock(p.prepSeconds)} preparation, ` : "no preparation, "}
+          {clock(p.speakSeconds)} speaking (not an official timing)
+        </p>
+      )}
 
       {isListening && (
         <audio controls preload="none" className="mt-4 w-full" src={`/api/french/audio/${item.id}`}>
@@ -145,10 +156,11 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
         <div className="mt-5">
           {isSpeaking && (
             <p className="mb-2 text-xs text-almi-text-muted">
-              Speak your answer aloud, then type what you said (transcript). Graded on language only — never
-              your accent. (In-browser recording is a later addition.)
+              Speak your answer aloud, then type what you said (transcript), or press Dictate where your browser offers
+              it. Graded on language only — never your accent.
             </p>
           )}
+          {isSpeaking && <Dictation lang={dictationLang(examId)} onAppend={(t) => setText((cur) => appendTranscript(cur, t))} />}
           <textarea
             value={text}
             onChange={(e) => setText(e.target.value)}
@@ -157,7 +169,7 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
             className="w-full rounded-2xl border border-almi-bg-peach bg-almi-paper p-4 text-sm text-almi-text"
           />
           {/* RR-483: the live counter with the OFFICIAL rule of this task (or a plainly labelled practice target) */}
-          {isWriting && <WordCounter text={text} rule={officialWritingRule(examId, p)} practice={{ min: p.wordMin ?? null, max: p.wordMax ?? null }} />}
+          {isWriting && <WordCounter text={text} rule={officialWritingRule(examId, p)} practice={{ min: p.wordMin ?? null, max: p.wordMax ?? null, marked: p.targetKind === "practice" }} />}
         </div>
       )}
 
