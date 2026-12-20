@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 const EXAM_FAMILIES = [
-  { tag: "TEF", line: "TEF Canada · TEFAQ / TEF Québec · TEF Naturalisation · TEF Études" },
+  { tag: "TEF", line: "TEF Canada · TEFAQ / TEF Québec · TEF IRN (naturalisation) · TEF Études" },
   { tag: "TCF", line: "TCF Canada · TCF Québec · TCF Naturalisation (IRN) · TCF DAP · TCF Tout Public" },
   { tag: "DELF / DALF", line: "DELF A1–B2 · DALF C1–C2 — lifetime diplomas" },
 ];
@@ -37,7 +37,7 @@ const VALUE_PROPS = [
   },
   {
     title: "The right test for your goal",
-    body: "Use the \"which French test do you need?\" guide: TEF/TCF for Canada (IRCC does not accept DELF), DELF B2 for French citizenship, DELF/DALF for a lifetime diploma.",
+    body: "Use the \"which French test do you need?\" guide: TEF/TCF for Canada (IRCC does not accept DELF), B2 for French citizenship (DELF B2, or TCF/TEF at B2), DELF/DALF for a lifetime diploma.",
   },
   {
     title: "Giving back with every attempt",
@@ -164,7 +164,7 @@ export default function HomePage() {
           </h2>
           <p className="mt-5 text-base text-almi-text">
             French isn&apos;t one exam. For Canada it&apos;s TEF Canada or TCF Canada (and IRCC does
-            not accept DELF). For French citizenship it&apos;s DELF B2. For a lifetime diploma it&apos;s
+            not accept DELF). For French citizenship it&apos;s B2: DELF B2, or TCF or TEF at B2. For a lifetime diploma it&apos;s
             DELF or DALF. Each is scored differently — so AlmiFrench gives you an honest estimate on
             the real scale for your exam, mapped to CEFR (and NCLC for Canada), and points you to the
             test your goal actually needs. Then confirm with the official body.

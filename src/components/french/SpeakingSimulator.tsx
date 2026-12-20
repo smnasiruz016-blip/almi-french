@@ -21,6 +21,7 @@ export type SpeakingTaskView = {
   prepSeconds: number | null; // null = not stated by the official pages
   speakSeconds: number;
   prepBefore: boolean; // DELF/DALF: preparation before the oral; TCF T2: the 2 min are inside the 5 min 30
+  slotLabel?: string | null; // RR-495: what the official time covers (DALF: the whole oral slot with the examiners)
 };
 
 type Phase = "idle" | "prep" | "speak" | "done";
@@ -90,7 +91,7 @@ function Task({ t, examId }: { t: SpeakingTaskView; examId: string | null }) {
     <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-5" data-task={t.key}>
       <h2 className="font-display text-base font-semibold text-almi-ink">{t.label}</h2>
       <p className="mt-1 text-sm text-almi-text">{t.task}</p>
-      <p className="mt-1 text-xs text-almi-text-muted" data-testid={`timers-${t.key}`}>{prepLine} Speaking {clock(t.speakSeconds)}.</p>
+      <p className="mt-1 text-xs text-almi-text-muted" data-testid={`timers-${t.key}`}>{prepLine} {t.slotLabel ? `${clock(t.speakSeconds)}: ${t.slotLabel}.` : `Speaking ${clock(t.speakSeconds)}.`}</p>
       {t.promptText && <p className="mt-3 whitespace-pre-line rounded-xl bg-almi-bg p-3 text-sm text-almi-ink" lang="fr">{t.promptText}</p>}
       {t.examinerUrl && (
         <div className="mt-3">

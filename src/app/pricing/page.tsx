@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const FEATURES = [
   "Honest AI feedback on expression écrite and expression orale",
   "Writing and speaking tasks for every exam and every level, A1–C2",
-  "Per-skill estimates on your exam's own scale — NCLC for TEF and TCF, /25 per épreuve for DELF and DALF (never a fabricated overall)",
+  "Per-skill estimates on your exam's own scale — NCLC for TEF and TCF, /25 per épreuve for DELF and DALF C1, /50 per épreuve for DALF C2 (never a fabricated overall)",
   "Your own order through each level: every new set brings items you have not seen yet",
   "Original material — never copied from the test-makers",
   "Cancel anytime from your account",
@@ -102,11 +102,7 @@ function PlanCard({
         (featured ? "border-almi-coral/40 ring-2 ring-almi-coral/20" : "border-almi-bg-peach")
       }
     >
-      {featured && (
-        <p className="mb-3 inline-block rounded-md bg-almi-coral px-2 py-0.5 text-xs font-bold uppercase tracking-wide text-almi-ink">
-          Best value
-        </p>
-      )}
+      {/* RR-495: no "Best value" badge: there is only one plan, so it compared with nothing */}
       <h2 className="text-xl font-semibold text-almi-ink">{name}</h2>
       <p className="mt-2">
         <span className="text-4xl font-bold text-almi-ink">{price}</span>

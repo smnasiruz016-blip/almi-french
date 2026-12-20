@@ -590,7 +590,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C1 — Monologue suivi : culture et accessibilité",
     prompt: "Présentez un point de vue construit, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "culture",
-    payload: { taskPrompt: "« Faut-il rendre la culture gratuite pour la rendre accessible ? » Présentez un monologue suivi et structuré : posez le problème, développez une argumentation nuancée appuyée d'exemples, et concluez.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "« Faut-il rendre la culture gratuite pour la rendre accessible ? » Présentez un monologue suivi et structuré : posez le problème, développez une argumentation nuancée appuyée d'exemples, et concluez.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C1", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
@@ -604,7 +604,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C1 — Monologue suivi : le travail et le sens",
     prompt: "Défendez un point de vue construit, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "travail",
-    payload: { taskPrompt: "« Peut-on vraiment “donner du sens” au travail par des discours ? » Présentez un monologue suivi argumenté : analysez la question, développez votre position avec des exemples, et nuancez.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "« Peut-on vraiment “donner du sens” au travail par des discours ? » Présentez un monologue suivi argumenté : analysez la question, développez votre position avec des exemples, et nuancez.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C1", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
@@ -618,7 +618,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C1 — Monologue suivi : sobriété et liberté",
     prompt: "Présentez un point de vue nuancé, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "environnement",
-    payload: { taskPrompt: "« La sobriété est-elle une contrainte ou une forme de liberté ? » Présentez un monologue suivi : posez la question, argumentez de façon nuancée avec des exemples, et concluez.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "« La sobriété est-elle une contrainte ou une forme de liberté ? » Présentez un monologue suivi : posez la question, argumentez de façon nuancée avec des exemples, et concluez.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C1", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -681,7 +681,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C1 — Monologue suivi : la transparence",
     prompt: "Présentez un point de vue nuancé, puis tapez votre transcription.",
     difficulty: "STRETCH", topicTag: "societe",
-    payload: { taskPrompt: "« Une société entièrement transparente serait-elle plus libre ? » Présentez un monologue suivi et nuancé : posez le problème, argumentez avec des exemples, et défendez une position personnelle.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "« Une société entièrement transparente serait-elle plus libre ? » Présentez un monologue suivi et nuancé : posez le problème, argumentez avec des exemples, et défendez une position personnelle.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C1", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",

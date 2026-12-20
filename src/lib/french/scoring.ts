@@ -125,6 +125,11 @@ export function estimateSkill(exam: Exam, skill: Skill, fraction: number): Skill
     return { ...base, nclc: r.nclc, cefr: r.cefr, note: `Estimated NCLC ${r.nclc} (${r.cefr}) on this skill.` };
   }
   const r = scored.result.perSkill[skill]; // /25
+  // RR-495: DALF C2 is not four épreuves /25. FEI: two combined épreuves (oral: listening + speaking; written: reading + writing), each
+  // /50, pass 50/100 with at least 10/50 in each. A single skill is half of one épreuve, so there is no per-skill 5/25 floor to flag.
+  if (exam.id === "dalf-c2") {
+    return { ...base, outOf25: r, eliminated: false, note: `Estimated ${r}/25 on this skill (half of one DALF C2 épreuve). DALF C2 has two épreuves, each /50; pass = 50/100 with at least 10/50 in each.` };
+  }
   const eliminated = r < 5;
   return {
     ...base,

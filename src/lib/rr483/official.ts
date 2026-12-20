@@ -39,7 +39,11 @@ export type SourceId = keyof typeof SOURCES;
 
 export type ObjectiveSection = { code: "CO" | "CE" | "MSL"; name: string; items: number; minutes: number; note?: string };
 export type WritingTask = { label: string; task: string; min: number; max: number | null; minutes?: number; minIsApprox?: boolean };
-export type SpeakingTask = { label: string; task: string; /** task time in seconds: INCLUDES the prep, unless prepBefore */ totalSeconds: number; /** null = UNCONFIRMED */ prepSeconds: number | null; /** DELF/DALF: the preparation comes before the timed oral */ prepBefore?: boolean };
+export type SpeakingTask = { label: string; task: string; /** task time in seconds: INCLUDES the prep, unless prepBefore */ totalSeconds: number; /** null = UNCONFIRMED */ prepSeconds: number | null; /** DELF/DALF: the preparation comes before the timed oral */ prepBefore?: boolean; /** RR-495: what the official time covers, shown next to it wherever the timer is (DALF: the whole slot with the examiners) */ slotLabel?: string };
+
+/** RR-495 · owner GREEN (20 Dec 2026): the DALF C1/C2 oral runs on the official 30-minute slot, and every page that shows its timer says
+ *  what those 30 minutes are (FEI: C1 "30 minutes"; C2 "La passation avec les examinateurs dure 30 minutes maximum"). */
+export const DALF_ORAL_SLOT_LABEL = "whole oral slot with the examiners (official)";
 export type ExamFormat = {
   key: string;
   name: string;
@@ -180,7 +184,7 @@ export const FORMATS: ExamFormat[] = [
       { label: "Synthèse", task: "Synthesis of documents", min: 220, max: 240 },
       { label: "Essai argumenté", task: "Argued essay", min: 250, max: null },
     ] },
-    speaking: { minutes: 30, tasks: [{ label: "Production orale", task: "Monologue suivi + interaction", totalSeconds: min(30), prepSeconds: min(60), prepBefore: true }] },
+    speaking: { minutes: 30, tasks: [{ label: "Production orale", task: "Monologue suivi + interaction", totalSeconds: min(30), prepSeconds: min(60), prepBefore: true, slotLabel: DALF_ORAL_SLOT_LABEL }] },
     plays: null,
     notes: ["4 épreuves /25; pass 50/100 with at least 5/25 each.", "The diploma is valid for life."],
   },
@@ -188,13 +192,22 @@ export const FORMATS: ExamFormat[] = [
     key: "dalf-c2", name: "DALF C2", examIds: ["dalf-c2"], source: "FEI-DALF",
     objective: [],
     writing: { minutes: 210, tasks: [{ label: "Production écrite", task: "Structured text from a dossier of about 2,000 words", min: 700, max: null }] },
-    speaking: { minutes: 30, tasks: [{ label: "Compréhension et production orales", task: "Report on audio (played twice) / personal development / debate", totalSeconds: min(30), prepSeconds: min(60), prepBefore: true }] },
+    speaking: { minutes: 30, tasks: [{ label: "Compréhension et production orales", task: "Report on audio (played twice) / personal development / debate", totalSeconds: min(30), prepSeconds: min(60), prepBefore: true, slotLabel: DALF_ORAL_SLOT_LABEL }] },
     plays: 2,
     notes: ["2 épreuves /50; pass 50/100 with at least 10/50 each.", "The diploma is valid for life."],
   },
 ];
 
 export const formatFor = (examId: string) => FORMATS.find((f) => f.examIds.includes(examId)) ?? null;
+
+/** RR-495: the label of the official slot a speaking row is timed on (DALF: "whole oral slot with the examiners (official)"), or null
+ *  when the row's preparation and speaking time are not exactly that official task. */
+export function officialSlotLabel(examId: string, prepSeconds: number | null | undefined, speakSeconds: number | null | undefined): string | null {
+  const f = formatFor(examId);
+  if (!f || typeof speakSeconds !== "number") return null;
+  const t = f.speaking.tasks.find((x) => x.slotLabel && (x.prepSeconds ?? 0) === (prepSeconds ?? 0) && (x.prepSeconds && !x.prepBefore ? x.totalSeconds - x.prepSeconds : x.totalSeconds) === speakSeconds);
+  return t?.slotLabel ?? null;
+}
 export const formatByKey = (key: string) => FORMATS.find((f) => f.key === key) ?? null;
 
 // ───────────────────────── writing: the official rule for a task, and the word counts ─────────────────────────

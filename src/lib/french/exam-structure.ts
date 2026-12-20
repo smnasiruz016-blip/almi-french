@@ -127,7 +127,9 @@ export const DALF_EXPRESSION = {
       { label: "Essai argumenté", task: "Reasoned personal position on the dossier's theme", wordMin: 250, wordMax: 320 },
     ] satisfies ExpressionTask[],
     orale: [
-      { label: "Exposé + débat", task: "Presentation built from documents, then debate with the examiners", prepSeconds: 3600, speakSeconds: 600 },
+      // RR-495: the official whole slot (FEI: 60 min preparation, then 30 min with the examiners). Rows still at 3600/600 are
+      // AlmiFrench practice timings and must say so (payload.timingKind "practice"): see DALF_PRACTICE_ORAL below.
+      { label: "Exposé + débat", task: "Presentation built from documents, then debate with the examiners", prepSeconds: 3600, speakSeconds: 1800 },
     ] satisfies ExpressionTask[],
   },
   C2: {
@@ -135,10 +137,13 @@ export const DALF_EXPRESSION = {
       { label: "Production intégrée", task: "Single structured text (article, report, speech) from a ~2 000-word dossier, integrating the candidate's own knowledge", wordMin: 700, wordMax: 850 },
     ] satisfies ExpressionTask[],
     orale: [
-      { label: "Compte rendu + développement + débat", task: "Report on a ~14-minute audio document, then personal development and debate", prepSeconds: 3600, speakSeconds: 600 },
+      { label: "Compte rendu + développement + débat", task: "Report on a ~14-minute audio document, then personal development and debate", prepSeconds: 3600, speakSeconds: 1800 },
     ] satisfies ExpressionTask[],
   },
 };
+
+/** RR-495: the older DALF oral practice timing (60 min prep, 10 min speaking). Allowed only on a row labelled practice. */
+export const DALF_PRACTICE_ORAL = "3600/600";
 
 /** TCF — fixed format, level-independent (see header). */
 export const TCF_EXPRESSION = {
