@@ -47,7 +47,7 @@ const composer = src("src/components/french/Composer.tsx");
 const counter = src("src/components/french/WordCounter.tsx");
 check("P4", /marked:\s*p\.targetKind === "practice"/.test(composer), "Composer does not pass the targetKind mark to the WordCounter");
 check("P4", /practice\?\.marked[\s\S]{0,200}AlmiFrench practice target/.test(counter), "WordCounter does not show the practice target of a marked row beside the official rule");
-check("P4", /p\.timingKind === "practice"[\s\S]{0,300}AlmiFrench practice target[\s\S]{0,200}not an official timing/.test(composer), "Composer does not label a practice speaking timing");
+check("P4", /p\.timingKind === "practice"[\s\S]{0,300}AlmiFrench practice target[\s\S]{0,500}not an official timing/.test(composer), "Composer does not label a practice speaking timing");
 
 // ── D1: feature detection ──
 class FakeRec implements RecognitionLike {

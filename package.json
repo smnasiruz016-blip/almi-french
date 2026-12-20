@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && npm run gate:rr423 && tsx scripts/gates/rr450-french-gate.mts && node scripts/seo/uniqueness-gate.mjs && tsx scripts/gates/rr456-word-rule.mts && npm run gate:rr483 && npm run gate:rr483b && prisma generate && next build && npm run seed:prod",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && npm run gate:rr423 && tsx scripts/gates/rr450-french-gate.mts && node scripts/seo/uniqueness-gate.mjs && tsx scripts/gates/rr456-word-rule.mts && npm run gate:rr483 && npm run gate:rr483b && npm run gate:rr483c && npm run verify:rr483c-trial && prisma generate && next build && npm run seed:prod",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx scripts/seed/a1.ts",
@@ -27,6 +27,8 @@
     "seed:prod": "tsx scripts/seed/append.ts",
     "gate:rr483": "tsx scripts/gates/rr483-french-gate.mts",
     "gate:rr483b": "tsx scripts/gates/rr483b-french-gate.mts",
+    "gate:rr483c": "tsx scripts/gates/rr483c-french-gate.mts",
+    "verify:rr483c-trial": "tsx scripts/rr483c/trial-text.test.mts",
     "gate:rr423": "tsx scripts/rr423/rr423-gate.mts",
     "gate:rr423:proof": "tsx scripts/rr423/rr423.test.mts",
     "rr423:sabotage": "tsx scripts/rr423/sabotage-rr423.mts",

@@ -496,7 +496,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Raconter une journée",
     prompt: "Rédigez un court texte au passé.",
     difficulty: "CORE", topicTag: "vie-quotidienne",
-    payload: { situation: "Vous avez passé une bonne journée le week-end dernier.", instruction: "Écrivez un texte pour raconter cette journée : ce que vous avez fait, où vous êtes allé et avec qui.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez passé une bonne journée le week-end dernier.", instruction: "Écrivez un texte pour raconter cette journée : ce que vous avez fait, où vous êtes allé et avec qui.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "TEF",
@@ -517,7 +517,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Décrire sa ville",
     prompt: "Rédigez un court texte.",
     difficulty: "FOUNDATION", topicTag: "vie-quotidienne",
-    payload: { situation: "Un ami étranger veut connaître votre ville.", instruction: "Écrivez un texte pour décrire votre ville : ce qu'on peut y voir, y faire, et ce que vous aimez.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Un ami étranger veut connaître votre ville.", instruction: "Écrivez un texte pour décrire votre ville : ce qu'on peut y voir, y faire, et ce que vous aimez.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "TEF",
@@ -538,7 +538,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Parler de ses projets",
     prompt: "Rédigez un court texte sur vos projets.",
     difficulty: "CORE", topicTag: "vie-quotidienne",
-    payload: { situation: "Un ami vous demande ce que vous allez faire pendant les prochaines vacances.", instruction: "Écrivez un texte pour parler de vos projets : où vous allez aller, avec qui et ce que vous allez faire.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Un ami vous demande ce que vous allez faire pendant les prochaines vacances.", instruction: "Écrivez un texte pour parler de vos projets : où vous allez aller, avec qui et ce que vous allez faire.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "TEF",
@@ -559,7 +559,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Donner son avis sur un film",
     prompt: "Rédigez un court texte.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { situation: "Vous avez vu un film récemment.", instruction: "Écrivez un texte pour un forum : présentez le film, dites si vous l'avez aimé et pourquoi.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez vu un film récemment.", instruction: "Écrivez un texte pour un forum : présentez le film, dites si vous l'avez aimé et pourquoi.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
 
   // ---------- Expression orale (Speaking) — exam-specific ----------
@@ -568,7 +568,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Se présenter",
     prompt: "Parlez environ une minute, puis tapez votre transcription.",
     difficulty: "FOUNDATION", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Présentez-vous : votre nom, votre âge, où vous habitez, votre travail ou vos études, et ce que vous aimez faire le week-end.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Présentez-vous : votre nom, votre âge, où vous habitez, votre travail ou vos études, et ce que vous aimez faire le week-end.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -589,7 +589,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Monologue : mes loisirs",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { taskPrompt: "Parlez de vos loisirs préférés. Que faites-vous pendant votre temps libre ? Quand et avec qui ? Pourquoi aimez-vous ces activités ?", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Parlez de vos loisirs préférés. Que faites-vous pendant votre temps libre ? Quand et avec qui ? Pourquoi aimez-vous ces activités ?", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -610,7 +610,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Interaction : inviter un ami",
     prompt: "Jouez le dialogue à l'oral, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Vous voulez inviter un ami à voir un match de football. Proposez le jour et l'heure, répondez à ses questions et trouvez un lieu de rendez-vous.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Vous voulez inviter un ami à voir un match de football. Proposez le jour et l'heure, répondez à ses questions et trouvez un lieu de rendez-vous.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -631,7 +631,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Monologue : mon plat préféré",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "FOUNDATION", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Parlez de votre plat préféré. Qu'est-ce que c'est ? Quand le mangez-vous ? Savez-vous le cuisiner ?", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Parlez de votre plat préféré. Qu'est-ce que c'est ? Quand le mangez-vous ? Savez-vous le cuisiner ?", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -652,7 +652,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Interaction : au restaurant",
     prompt: "Jouez le dialogue à l'oral, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Vous êtes au restaurant avec un ami. Commandez un plat et une boisson, posez des questions au serveur sur le menu et demandez l'addition.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Vous êtes au restaurant avec un ami. Commandez un plat et une boisson, posez des questions au serveur sur le menu et demandez l'addition.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -673,7 +673,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Monologue : un ami important",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "STRETCH", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Parlez d'un ami important pour vous. Comment l'avez-vous rencontré ? Comment est-il ? Pourquoi est-il important pour vous ?", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Parlez d'un ami important pour vous. Comment l'avez-vous rencontré ? Comment est-il ? Pourquoi est-il important pour vous ?", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
 
   // ---------- DELF A2 top-up (Rule #7: 6 -> 15 per expression module) ----------
@@ -686,14 +686,14 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Message : un colis abîmé",
     prompt: "Écrivez un message pour expliquer un problème.",
     difficulty: "CORE", topicTag: "vie-pratique",
-    payload: { situation: "Vous avez reçu un colis, mais l'objet à l'intérieur est cassé.", instruction: "Écrivez au magasin. Expliquez ce que vous avez commandé, ce qui est arrivé, et ce que vous demandez (échange ou remboursement).", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez reçu un colis, mais l'objet à l'intérieur est cassé.", instruction: "Écrivez au magasin. Expliquez ce que vous avez commandé, ce qui est arrivé, et ce que vous demandez (échange ou remboursement).", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Raconter un week-end à la campagne",
     prompt: "Racontez au passé, avec des détails simples.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { situation: "Vous avez passé le week-end dernier chez des amis à la campagne.", instruction: "Écrivez à un ami. Racontez où vous êtes allé, ce que vous avez fait, le temps qu'il faisait, et ce que vous avez préféré.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez passé le week-end dernier chez des amis à la campagne.", instruction: "Écrivez à un ami. Racontez où vous êtes allé, ce que vous avez fait, le temps qu'il faisait, et ce que vous avez préféré.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "DELF_DALF",
@@ -707,7 +707,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Donner son avis sur un restaurant",
     prompt: "Donnez votre opinion avec des raisons simples.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { situation: "Vous avez mangé dans un nouveau restaurant de votre quartier.", instruction: "Écrivez un petit avis pour un site internet. Dites ce que vous avez mangé, si c'était bon, si le prix est correct, et si vous conseillez ce restaurant.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez mangé dans un nouveau restaurant de votre quartier.", instruction: "Écrivez un petit avis pour un site internet. Dites ce que vous avez mangé, si c'était bon, si le prix est correct, et si vous conseillez ce restaurant.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "DELF_DALF",
@@ -721,7 +721,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Raconter un premier jour de travail",
     prompt: "Racontez une expérience au passé.",
     difficulty: "CORE", topicTag: "travail",
-    payload: { situation: "Vous avez commencé un nouveau travail la semaine dernière.", instruction: "Écrivez à un ami. Racontez votre premier jour : où vous travaillez, avec qui, ce que vous avez fait, et comment vous vous êtes senti.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Vous avez commencé un nouveau travail la semaine dernière.", instruction: "Écrivez à un ami. Racontez votre premier jour : où vous travaillez, avec qui, ce que vous avez fait, et comment vous vous êtes senti.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "DELF_DALF",
@@ -735,7 +735,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Décrire son quartier idéal",
     prompt: "Décrivez et expliquez vos préférences.",
     difficulty: "STRETCH", topicTag: "logement",
-    payload: { situation: "Un ami cherche un logement dans votre ville et vous demande conseil.", instruction: "Écrivez-lui. Décrivez le quartier que vous conseillez, dites ce qu'il y a autour, et expliquez pourquoi c'est pratique pour lui.", wordMin: 60, wordMax: 80 },
+    payload: { situation: "Un ami cherche un logement dans votre ville et vous demande conseil.", instruction: "Écrivez-lui. Décrivez le quartier que vous conseillez, dites ce qu'il y a autour, et expliquez pourquoi c'est pratique pour lui.", wordMin: 60, wordMax: 80, targetKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ECRITE", taskType: "WRITING_TASK", examFamily: "DELF_DALF",
@@ -749,63 +749,63 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DELF A2 — Monologue : mes habitudes du matin",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "FOUNDATION", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Décrivez une matinée normale chez vous : à quelle heure vous vous levez, ce que vous faites avant de sortir, et ce que vous prenez au petit-déjeuner.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Décrivez une matinée normale chez vous : à quelle heure vous vous levez, ce que vous faites avant de sortir, et ce que vous prenez au petit-déjeuner.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Interaction : à la pharmacie",
     prompt: "Jouez la situation à l'oral, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "sante",
-    payload: { taskPrompt: "Vous avez mal à la gorge depuis deux jours. Expliquez votre problème au pharmacien, demandez un médicament, et demandez combien de fois par jour il faut le prendre.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Vous avez mal à la gorge depuis deux jours. Expliquez votre problème au pharmacien, demandez un médicament, et demandez combien de fois par jour il faut le prendre.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Monologue : un voyage que j'ai fait",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { taskPrompt: "Racontez un voyage que vous avez fait. Dites où vous êtes allé, avec qui, ce que vous avez visité, et ce que vous avez aimé.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Racontez un voyage que vous avez fait. Dites où vous êtes allé, avec qui, ce que vous avez visité, et ce que vous avez aimé.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Interaction : rendre un vêtement au magasin",
     prompt: "Jouez la situation à l'oral, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "vie-pratique",
-    payload: { taskPrompt: "Vous avez acheté un pull qui ne va pas. Allez au magasin, expliquez le problème, demandez à l'échanger, et demandez jusqu'à quand c'est possible.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Vous avez acheté un pull qui ne va pas. Allez au magasin, expliquez le problème, demandez à l'échanger, et demandez jusqu'à quand c'est possible.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Monologue : le sport et moi",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "FOUNDATION", topicTag: "loisirs",
-    payload: { taskPrompt: "Parlez du sport dans votre vie. Dites quel sport vous faites ou vous aimez regarder, quand, et pourquoi il vous plaît.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Parlez du sport dans votre vie. Dites quel sport vous faites ou vous aimez regarder, quand, et pourquoi il vous plaît.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Interaction : s'inscrire à un cours de cuisine",
     prompt: "Jouez la situation à l'oral, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "loisirs",
-    payload: { taskPrompt: "Vous voulez vous inscrire à un cours de cuisine. Demandez les jours et les horaires, le prix, et s'il faut apporter quelque chose.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Vous voulez vous inscrire à un cours de cuisine. Demandez les jours et les horaires, le prix, et s'il faut apporter quelque chose.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Monologue : une fête chez moi",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "vie-quotidienne",
-    payload: { taskPrompt: "Décrivez une fête importante dans votre pays ou votre famille. Dites quand elle a lieu, ce qu'on mange, et ce que vous faites ce jour-là.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Décrivez une fête importante dans votre pays ou votre famille. Dites quand elle a lieu, ce qu'on mange, et ce que vous faites ce jour-là.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Interaction : signaler une panne au propriétaire",
     prompt: "Jouez la situation à l'oral, puis tapez votre transcription.",
     difficulty: "STRETCH", topicTag: "logement",
-    payload: { taskPrompt: "Le chauffage de votre appartement ne marche plus depuis hier. Téléphonez au propriétaire, expliquez le problème, demandez quand quelqu'un peut venir, et proposez un moment où vous êtes chez vous.", prepSeconds: 15, speakSeconds: 90 },
+    payload: { taskPrompt: "Le chauffage de votre appartement ne marche plus depuis hier. Téléphonez au propriétaire, expliquez le problème, demandez quand quelqu'un peut venir, et proposez un moment où vous êtes chez vous.", prepSeconds: 15, speakSeconds: 90, timingKind: "practice" },
   },
   {
     level: "A2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DELF A2 — Monologue : apprendre le français",
     prompt: "Parlez environ une minute et demie, puis tapez votre transcription.",
     difficulty: "CORE", topicTag: "etudes",
-    payload: { taskPrompt: "Expliquez pourquoi vous apprenez le français, depuis combien de temps, ce qui est facile pour vous et ce qui est difficile.", prepSeconds: 10, speakSeconds: 90 },
+    payload: { taskPrompt: "Expliquez pourquoi vous apprenez le français, depuis combien de temps, ce qui est facile pour vous et ce qui est difficile.", prepSeconds: 10, speakSeconds: 90, timingKind: "practice" },
   },
 
   // ---------- TEF A2 top-up (Rule #7: 5 -> 15 per expression module) ----------

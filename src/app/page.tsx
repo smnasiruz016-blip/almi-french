@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HeroAccountLine } from "@/components/HeroAccountLine";
+import { SignupCta, TrialText } from "@/components/TrialText";
 import { SITE_URL } from "@/lib/site";
 import { CEFR_LEVELS, CEFR_LABEL } from "@/lib/french/cefr";
 
@@ -121,18 +122,22 @@ export default function HomePage() {
               which test you need and where you stand.
             </p>
             <div className="mt-7 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
-              <Link
-                href="/signup"
+              {/* RR-483c: the signup button only for a signed-out visitor (the account line beside it says "Go to practice") */}
+              <SignupCta
                 className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+                signedInLink={null}
               >
                 Practise free
-              </Link>
+              </SignupCta>
               {/* RR-483: a signed-in learner never sees "Log in" here either (/api/me) */}
               <HeroAccountLine />
             </div>
             <p className="mt-5 text-xs text-almi-text-muted">
-              Free for 48 hours, no card. Then $12/month · cancel anytime · Listening &amp; Reading free · Original
-              French material, never copied
+              {/* RR-483c: a signed-in learner never sees the free-48-hours offer (/api/me) */}
+              <TrialText
+                signedOut="Free for 48 hours, no card. Then $12/month · cancel anytime · Listening & Reading free · Original French material, never copied"
+                signedIn="$12/month · cancel anytime · Listening & Reading free · Original French material, never copied"
+              />
             </p>
           </div>
 
@@ -245,17 +250,18 @@ export default function HomePage() {
         <div className="mx-auto max-w-xl text-center">
           <h2 className="font-display text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
           <p className="mt-3 text-base text-almi-text">
-            Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening &amp; Reading practice is free;
-            the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI
-            feedback is Pro.
+            <TrialText
+              signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening & Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is Pro."
+              signedIn="$12/month. Cancel anytime. Listening & Reading practice is free, and unlimited AI feedback is Pro."
+            />
           </p>
           <div className="mt-6 flex justify-center gap-3">
-            <Link
-              href="/signup"
+            <SignupCta
               className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
+              signedInLink={{ href: "/practice", label: "Go to practice →" }}
             >
               Practise free
-            </Link>
+            </SignupCta>
             <Link
               href="/pricing"
               className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-almi-ink/15 px-6 py-3 text-base font-semibold text-almi-ink hover:bg-almi-bg-peach/50"
@@ -274,35 +280,41 @@ export default function HomePage() {
             {[
               {
                 q: "How much does it cost?",
-                a: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening and Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is part of Pro.",
+                signedOut: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening and Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is part of Pro.",
+                signedIn: "$12/month. Cancel anytime. Listening and Reading practice is free, and unlimited AI feedback is part of Pro.",
               },
               {
                 q: "Which French exams do you cover?",
-                a: "TEF, TCF, DELF and DALF, across every CEFR level.",
+                signedOut: "TEF, TCF, DELF and DALF, across every CEFR level.",
+                signedIn: "TEF, TCF, DELF and DALF, across every CEFR level.",
               },
               {
                 q: "Are the Writing and Speaking scores official?",
-                a: "No. They are AI criteria-based estimates to guide your preparation — only the official bodies award real results.",
+                signedOut: "No. They are AI criteria-based estimates to guide your preparation — only the official bodies award real results.",
+                signedIn: "No. They are AI criteria-based estimates to guide your preparation — only the official bodies award real results.",
               },
               {
                 q: "Do I need an account?",
-                a: "Yes — create a free account to practise Listening and Reading; your first 48 hours, with no card, also include one AI-scored Writing and one AI-scored Speaking.",
+                signedOut: "Yes — create a free account to practise Listening and Reading; your first 48 hours, with no card, also include one AI-scored Writing and one AI-scored Speaking.",
+                signedIn: "Yes, and you are signed in: Listening and Reading practice is free.",
               },
               {
                 q: "Can I cancel?",
-                a: "Yes, anytime, from your account. There is no card trial: the 48 free hours need no card, and $12 is charged only when you subscribe.",
+                signedOut: "Yes, anytime, from your account. There is no card trial: the 48 free hours need no card, and $12 is charged only when you subscribe.",
+                signedIn: "Yes, anytime, from your account. $12 is charged only when you subscribe.",
               },
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">
                 <dt className="font-semibold text-almi-ink">{item.q}</dt>
-                <dd className="mt-2 text-sm text-almi-text">{item.a}</dd>
+                {/* RR-483c: the answer by sign-in state (/api/me): a signed-in learner never reads the free-48-hours offer */}
+                <dd className="mt-2 text-sm text-almi-text"><TrialText signedOut={item.signedOut} signedIn={item.signedIn} /></dd>
               </div>
             ))}
           </dl>
           <div className="mt-8 text-center">
-            <Link href="/signup" className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep">
+            <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedInLink={{ href: "/practice", label: "Go to practice →" }}>
               Create your account
-            </Link>
+            </SignupCta>
           </div>
         </div>
       </section>
