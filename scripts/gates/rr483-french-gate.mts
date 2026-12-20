@@ -310,5 +310,5 @@ if (bad.length) {
   for (const [r, m] of bad.slice(0, 60)) console.error(`  ${r} ${m}`);
   process.exit(1);
 }
-console.log(`✓ RR-483 gate GREEN: ${FORMATS.length} official formats, ${w.rows.length} mock rows (${items} MCQ items), NCLC TCF + TEF + ancien = specs, engine tables = specs, ${Object.keys(w.manifest).length} clips present and unchanged, ${Object.keys(w.manifest).length - unchecked.size} listen-checked OK` + (unchecked.size ? ` · ${unchecked.size} not yet listen-checked: never served, their CO rows are written INACTIVE` : "") + ".");
+console.log(`✓ RR-483 gate GREEN: ${FORMATS.length} official formats, ${w.rows.length} mock rows (${items} MCQ items), NCLC TCF + TEF + ancien = specs, engine tables = specs, ${Object.keys(w.manifest).length} clips present and unchanged, ${Object.keys(w.manifest).length - unchecked.size} listen-checked OK` + (unchecked.size ? ` · ${unchecked.size} without a passed listen check: never served, their CO rows are written INACTIVE` : "") + ".");
 void formatByKey;
