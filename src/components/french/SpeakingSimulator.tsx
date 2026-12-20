@@ -8,6 +8,8 @@ import { useEffect, useRef, useState } from "react";
 import { Result, type SkillEstimate, type Feedback } from "./Result";
 import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
 import { clock } from "./useSectionClock";
+import { Dictation } from "./Dictation";
+import { appendTranscript, dictationLang } from "@/lib/rr483b/dictation";
 
 export type SpeakingTaskView = {
   key: string;
@@ -114,14 +116,16 @@ function Task({ t, examId }: { t: SpeakingTaskView; examId: string | null }) {
           <audio controls src={rec} className="mt-1 w-full" />
         </div>
       )}
-      {phase === "done" && t.itemId && (
+      {(phase === "speak" || phase === "done") && t.itemId && (
         <div className="mt-4">
-          <p className="text-xs text-almi-text-muted">For AI feedback, type what you said. The AI reads your transcript; it does not hear the recording.</p>
+          <p className="text-xs text-almi-text-muted">For AI feedback, type what you said, or press Dictate where your browser offers it. The AI reads your transcript; it does not hear the recording.</p>
+          {/* RR-483b: optional browser speech-to-text into the same box; it stops when the speaking time ends */}
+          <Dictation lang={dictationLang(examId)} onAppend={(x) => setText((cur) => appendTranscript(cur, x))} stopSignal={phase === "done"} />
           <textarea value={text} onChange={(e) => setText(e.target.value)} rows={5} lang="fr" placeholder="Transcription de votre réponse…" className="mt-2 w-full rounded-2xl border border-almi-bg-peach bg-almi-paper p-3 text-sm" />
           {out && "error" in out && <p className="mt-2 text-sm text-almi-coral-text">{out.error}</p>}
           {out && "estimate" in out ? (
             <><Result estimate={out.estimate} feedback={out.feedback} /><ModelAnswers models={out.models} written={false} /></>
-          ) : (
+          ) : phase !== "done" ? null : (
             <button type="button" disabled={!text.trim() || busy} onClick={() => void feedback()} className={`${btn} mt-2 bg-almi-coral text-almi-ink disabled:opacity-50`}>{busy ? "Scoring…" : "Get AI feedback"}</button>
           )}
         </div>

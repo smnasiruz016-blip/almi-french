@@ -7,7 +7,9 @@
 import { packWords, packWordsElisionSplit } from "@/lib/rr423/pack-answer";
 import { A1_NON_ATTEINT_WARNING, TEF_MIN_WARNING, type OfficialWritingRule } from "@/lib/rr483/official";
 
-export function WordCounter({ text, rule, practice }: { text: string; rule: OfficialWritingRule | null; practice?: { min?: number | null; max?: number | null } }) {
+// RR-483b: a row marked targetKind "practice" (owner GREEN, 20 Dec 2026) whose minimum is also an official task's shows BOTH: the
+// official rule, then its own range as an AlmiFrench practice target.
+export function WordCounter({ text, rule, practice }: { text: string; rule: OfficialWritingRule | null; practice?: { min?: number | null; max?: number | null; marked?: boolean } }) {
   const n = packWords(text);
   const split = packWordsElisionSplit(text);
   const min = rule ? rule.min : practice?.min ?? null;
@@ -22,7 +24,11 @@ export function WordCounter({ text, rule, practice }: { text: string; rule: Offi
         <span data-testid="word-count">{n}</span> words
         {split !== n && <> · <span data-testid="word-count-split">{split}</span> if each elision (l&apos;, d&apos;, qu&apos;…) counts as a word</>}
         {rule ? (
-          <> · official {rule.exam} {rule.label}: {rule.max === null ? `${rule.minIsApprox ? "about " : "at least "}${rule.min} words (no maximum)` : `${rule.min}–${rule.max} words`}</>
+          <> · official {rule.exam} {rule.label}: {rule.max === null ? `${rule.minIsApprox ? "about " : "at least "}${rule.min} words (no maximum)` : `${rule.min}–${rule.max} words`}
+            {practice?.marked && typeof practice.min === "number" && (
+              <span data-testid="practice-target"> · AlmiFrench practice target {practice.min}{typeof practice.max === "number" ? `–${practice.max}` : "+"} words (not an official limit)</span>
+            )}
+          </>
         ) : min !== null ? (
           <> · AlmiFrench practice target {min}{max !== null ? `–${max}` : "+"} words (not an official limit)</>
         ) : null}
