@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SignupCta } from "@/components/TrialText";
 import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -99,17 +100,14 @@ export default function WhichFrenchTestPage() {
           <ul className="mt-2 list-disc space-y-1 pl-5">
             <li><strong>TEF</strong> — each skill 0–699 → CEFR + NCLC. No single pass %.</li>
             <li><strong>TCF</strong> — Listening &amp; Reading 100–699, Speaking &amp; Writing /20 → CEFR + NCLC. No single pass %.</li>
-            <li><strong>DELF / DALF</strong> — each skill /25, total /100; pass = 50/100 <em>and</em> at least 5/25 in every skill (the note éliminatoire).</li>
+            <li><strong>DELF / DALF C1</strong> — each skill /25, total /100; pass = 50/100 <em>and</em> at least 5/25 in every skill (the note éliminatoire).</li>
+            <li><strong>DALF C2</strong> — two combined épreuves (oral, written), each /50; pass = 50/100 <em>and</em> at least 10/50 in each.</li>
           </ul>
         </div>
 
         <div className="mt-10 text-center">
-          <Link
-            href="/signup"
-            className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Practise free for your exam
-          </Link>
+          {/* RR-495: a signed-in learner is sent to practice, not to sign-up */}
+          <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedInLink={{ href: "/practice", label: "Go to practice →" }}>Practise free for your exam</SignupCta>
         </div>
       </div>
     </main>

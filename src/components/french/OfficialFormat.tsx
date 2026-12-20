@@ -39,7 +39,7 @@ export function OfficialFormat({ f }: { f: ExamFormat }) {
               <td className="py-2 pr-4 text-almi-text">Expression orale{f.speaking.optional ? " (optional)" : ""}
                 {f.speaking.tasks.map((t) => (
                   <span key={t.label} className="block text-xs text-almi-text-muted">
-                    {t.label}: {t.task}{t.totalSeconds ? ` — ${mmss(t.totalSeconds)}` : ""}
+                    {t.label}: {t.task}{t.totalSeconds ? ` — ${mmss(t.totalSeconds)}` : ""}{t.slotLabel ? `, ${t.slotLabel}` : ""}
                     {t.prepSeconds === null ? " · preparation not stated officially" : t.prepSeconds ? ` · ${mmss(t.prepSeconds)} preparation${t.prepBefore ? " before" : " included"}` : " · no preparation"}
                   </span>
                 ))}

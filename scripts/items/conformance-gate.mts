@@ -45,7 +45,7 @@ import { ITEMS as B1 } from "../seed/b1";
 import { ITEMS as B2 } from "../seed/b2";
 import { ITEMS as C1 } from "../seed/c1";
 import { ITEMS as C2 } from "../seed/c2";
-import { TEF_EXPRESSION, TCF_EXPRESSION, DALF_EXPRESSION } from "../../src/lib/french/exam-structure";
+import { TEF_EXPRESSION, TCF_EXPRESSION, DALF_EXPRESSION, DALF_PRACTICE_ORAL } from "../../src/lib/french/exam-structure";
 import { formatByKey } from "../../src/lib/rr483/official";
 
 // RR-483c (owner GREEN 20 Dec 2026): rows set to the OFFICIAL target. TEF Canada writing sets a minimum only ("80 mots minimum",
@@ -134,7 +134,9 @@ for (const raw of ALL as Row[]) {
       } else {
         const got = `${p.prepSeconds}/${p.speakSeconds}`;
         const ok = dalf.orale.map((t) => `${t.prepSeconds}/${t.speakSeconds}`);
-        if (!ok.includes(got)) {
+        // RR-495: the official slot is 3600/1800; the older 3600/600 stays allowed only when the row says it is a practice timing
+        const practiceOk = got === DALF_PRACTICE_ORAL && p.timingKind === "practice";
+        if (!ok.includes(got) && !practiceOk) {
           violations.push(`DALF ${level} ORALE   ${got.padEnd(9)} — no such task (valid: ${ok.join(" | ")})\n        ${title}`);
         }
       }

@@ -19,7 +19,7 @@
 // acceptance-policy change. Requirement-not-guarantee framing throughout.
 
 import type { Metadata } from "next";
-import Link from "next/link";
+import { SignupCta } from "@/components/TrialText";
 import { SITE_URL } from "@/lib/site";
 import { FRANCE_2026 } from "@/lib/rr483/official";
 
@@ -134,7 +134,7 @@ export default function CitizenshipFrenchLevelPage() {
             that date.
           </p>
           <p>
-            Complete applications filed by <strong>31 December 2025</strong> remain under the earlier B1
+            Complete applications filed by <strong>31 December 2025</strong>{" "}remain under the earlier B1
             language regime. If you applied earlier, check your file&apos;s status with the authority
             handling it.
           </p>
@@ -235,12 +235,8 @@ export default function CitizenshipFrenchLevelPage() {
         </p>
 
         <div className="mt-6 text-center">
-          <Link
-            href="/signup"
-            className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep"
-          >
-            Practise free for DELF B2, TEF or TCF
-          </Link>
+          {/* RR-495: a signed-in learner is sent to practice, not to sign-up */}
+          <SignupCta className="inline-flex min-h-[48px] items-center justify-center rounded-full bg-almi-coral px-7 py-3 text-base font-semibold text-almi-ink hover:bg-almi-coral-deep" signedInLink={{ href: "/practice", label: "Go to practice →" }}>Practise free for DELF B2, TEF or TCF</SignupCta>
         </div>
       </div>
     </main>

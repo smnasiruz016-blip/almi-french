@@ -13,7 +13,7 @@ import { Result, type SkillEstimate, type Feedback } from "./Result";
 import { ModelAnswers, type ModelAnswer } from "./ModelAnswers";
 import { packWords } from "@/lib/rr423/pack-answer";
 import { WordCounter } from "./WordCounter";
-import { formatFor, officialWritingRule } from "@/lib/rr483/official";
+import { formatFor, officialSlotLabel, officialWritingRule } from "@/lib/rr483/official";
 import { officialSpeakUnstatedPrep } from "@/lib/rr483c/official-targets";
 import { Dictation } from "./Dictation";
 import { appendTranscript, dictationLang } from "@/lib/rr483b/dictation";
@@ -110,6 +110,12 @@ export function Composer({ item, examId }: { item: ComposerItem; examId: string 
           {officialSpeakUnstatedPrep(examId, p.speakSeconds, formatFor)
             ? <span data-testid="official-speak"> (the official pages do not state one) · official speaking time {clock(p.speakSeconds)}</span>
             : <>, {clock(p.speakSeconds)} speaking (not an official timing)</>}
+        </p>
+      )}
+      {/* RR-495: a row on the official DALF slot says what its 30 minutes are (the same words as the speaking timer and the format table) */}
+      {isSpeaking && p.timingKind !== "practice" && officialSlotLabel(examId, p.prepSeconds, p.speakSeconds) && (
+        <p className="mt-2 text-xs text-almi-text-muted" data-testid="official-slot">
+          Official timing: {p.prepSeconds ? `${clock(p.prepSeconds)} preparation, then ` : ""}{clock(p.speakSeconds!)}: {officialSlotLabel(examId, p.prepSeconds, p.speakSeconds)}
         </p>
       )}
 

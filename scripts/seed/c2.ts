@@ -582,14 +582,14 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C2 — Exposé puis débat : l'art a-t-il des devoirs ?",
     prompt: "Préparez un exposé structuré à partir d'un dossier, puis défendez votre point de vue. Tapez ensuite votre transcription.",
     difficulty: "STRETCH", topicTag: "art",
-    payload: { taskPrompt: "À partir d'un dossier interrogeant la responsabilité morale ou sociale des artistes, construisez une problématique, développez un exposé argumenté, puis engagez un débat où vous soutenez et nuancez votre position.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "À partir d'un dossier interrogeant la responsabilité morale ou sociale des artistes, construisez une problématique, développez un exposé argumenté, puis engagez un débat où vous soutenez et nuancez votre position.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "DELF_DALF",
     title: "DALF C2 — Exposé puis débat : la place du numérique à l'école",
     prompt: "Préparez un exposé structuré à partir d'un dossier, puis défendez votre point de vue. Tapez ensuite votre transcription.",
     difficulty: "CORE", topicTag: "education",
-    payload: { taskPrompt: "À partir d'un dossier sur l'introduction des outils numériques dans l'enseignement, dégagez les enjeux, présentez un exposé prenant clairement position, puis défendez-le dans un échange contradictoire.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "À partir d'un dossier sur l'introduction des outils numériques dans l'enseignement, dégagez les enjeux, présentez un exposé prenant clairement position, puis défendez-le dans un échange contradictoire.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -624,7 +624,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C2 — Exposé puis débat : faut-il tout dire ?",
     prompt: "Préparez un exposé structuré à partir d'un dossier, puis défendez votre point de vue. Tapez ensuite votre transcription.",
     difficulty: "STRETCH", topicTag: "societe",
-    payload: { taskPrompt: "À partir d'un dossier sur la sincérité et ses limites dans la vie sociale et publique, dégagez une problématique, présentez un exposé argumenté, puis défendez votre position dans un débat avec l'examinateur.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "À partir d'un dossier sur la sincérité et ses limites dans la vie sociale et publique, dégagez une problématique, présentez un exposé argumenté, puis défendez votre position dans un débat avec l'examinateur.", prepSeconds: 3600, speakSeconds: 1800 },
   },
   {
     level: "C2", skill: "EXPRESSION_ORALE", taskType: "SPEAKING_TASK", examFamily: "TEF",
@@ -673,7 +673,7 @@ export const ITEMS: Prisma.FrenchItemCreateManyInput[] = [
     title: "DALF C2 — Exposé puis débat : la ville de demain",
     prompt: "Préparez un exposé structuré à partir d'un dossier, puis défendez votre point de vue. Tapez ensuite votre transcription.",
     difficulty: "CORE", topicTag: "societe",
-    payload: { taskPrompt: "À partir d'un dossier sur les transformations des espaces urbains, dégagez les enjeux, construisez un exposé argumenté défendant une vision de la ville souhaitable, puis défendez-la dans un débat avec l'examinateur.", prepSeconds: 3600, speakSeconds: 600, timingKind: "practice" },
+    payload: { taskPrompt: "À partir d'un dossier sur les transformations des espaces urbains, dégagez les enjeux, construisez un exposé argumenté défendant une vision de la ville souhaitable, puis défendez-la dans un débat avec l'examinateur.", prepSeconds: 3600, speakSeconds: 1800 },
   },
 
   // ---------- TEF C2 top-up (Rule #7: 5 -> 15 per expression module) ----------

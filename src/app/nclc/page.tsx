@@ -47,11 +47,11 @@ function Table({ rows, caption, units }: { rows: NclcRow[]; caption: string; uni
 
 export default function NclcPage() {
   return (
-    <main className="mx-auto max-w-3xl px-6 py-12">
+    <main className="mx-auto w-full min-w-0 max-w-3xl px-6 py-12">
       <h1 className="font-display text-3xl font-bold text-almi-ink">NCLC tables for TCF Canada and TEF Canada</h1>
       <p className="mt-3 text-sm text-almi-text">
         Immigration, Refugees and Citizenship Canada (IRCC) converts each skill score into a Niveau de compétence linguistique canadien (NCLC).
-        These are IRCC&apos;s own tables. Any NCLC AlmiFrench shows from your practice is an {NCLC_ESTIMATE_LABEL.toLowerCase()}.
+        These are IRCC&apos;s own tables. Any NCLC AlmiFrench shows from your practice is an {NCLC_ESTIMATE_LABEL}.
       </p>
 
       <section className="mt-8">

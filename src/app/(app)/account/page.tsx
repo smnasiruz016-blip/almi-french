@@ -31,7 +31,7 @@ async function setLevel(formData: FormData) {
 export default async function AccountPage({
   searchParams,
 }: {
-  searchParams: Promise<{ welcome?: string; upgraded?: string; saved?: string; needlevel?: string }>;
+  searchParams: Promise<{ welcome?: string; upgraded?: string; saved?: string; needlevel?: string; portal_error?: string }>;
 }) {
   const user = await requireUser();
   const params = await searchParams;
@@ -55,6 +55,12 @@ export default async function AccountPage({
       {params.saved && (
         <div className="rounded-xl border border-almi-teal/30 bg-almi-teal/10 px-4 py-3 text-sm text-almi-ink">
           Saved. Your practice now runs at the CEFR level you chose.
+        </div>
+      )}
+      {/* RR-495: the portal route comes back here when Stripe could not open the billing portal; say so instead of nothing */}
+      {params.portal_error && (
+        <div className="rounded-xl border border-almi-accent/40 bg-almi-accent/10 px-4 py-3 text-sm text-almi-ink">
+          The billing portal could not open just now. Please try again in a moment, or email almiworld@almiworld.com to change or cancel your subscription.
         </div>
       )}
       {params.needlevel && (
@@ -134,8 +140,8 @@ export default async function AccountPage({
       <section className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6 shadow-sm">
         <h2 className="text-lg font-semibold text-almi-ink">Which level are you preparing for?</h2>
         <p className="mt-1 text-sm text-almi-text-muted">
-          The French exam runs at six CEFR levels (A1–C2). This sets the level of your practice
-          and your practice. You can change it any time.
+          The French exam runs at six CEFR levels (A1–C2). This sets the level of your practice.
+          You can change it any time.
         </p>
         <form action={setLevel} className="mt-4 flex flex-wrap items-center gap-3">
           <select

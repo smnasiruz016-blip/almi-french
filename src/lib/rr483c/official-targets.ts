@@ -2,7 +2,8 @@
 // The 79 rows are the active rows whose live targets had drifted from the seed (RR-483 round 2). Each one is mapped here, by its
 // level|skill|title, to the official task it practises: a FORMATS key and task label of ../rr483/official.ts, which holds the
 // values and their sources. The numbers are never restated here; they are read from official.ts.
-// null = the official source gives no value for this row, so the row is left as it is (see NOT_DONE_REASON).
+// null = the official source gives no value for this row, so the row is left as it is (see NOT_DONE_REASON). Since RR-495 no row is null:
+// the 8 DALF orals map to the official épreuve (FEI: 60 min preparation, then the 30-minute slot with the examiners).
 // Pure: no database, no React.
 import { formatByKey, type SpeakingTask, type WritingTask } from "../rr483/official";
 import { speakingTimingIsOfficial, writingTargetIsOfficial, labelPromptRange, PRACTICE } from "../rr483b/practice-target";
@@ -47,16 +48,16 @@ export const OFFICIAL_TASK_OF: ReadonlyMap<string, string | null> = new Map<stri
   ["C1|EXPRESSION_ECRITE|TCF — Expression écrite, tâche 3 : opinion nuancée", "tcf-canada|Tâche 3"],
   ["C1|EXPRESSION_ECRITE|DALF C1 — Essai : mémoire et oubli", "dalf-c1|Essai argumenté"],
   ["C1|EXPRESSION_ECRITE|TEF — Expression écrite, section B : répondre à une enquête", "tef-canada|Section B"],
-  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : culture et accessibilité", null],
-  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : le travail et le sens", null],
-  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : sobriété et liberté", null],
+  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : culture et accessibilité", "dalf-c1|Production orale"],
+  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : le travail et le sens", "dalf-c1|Production orale"],
+  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : sobriété et liberté", "dalf-c1|Production orale"],
   ["C1|EXPRESSION_ORALE|TEF — Expression orale, section B : convaincre", "tef-canada|Section B"],
   ["C1|EXPRESSION_ORALE|TEF — Expression orale, section A : obtenir des informations", "tef-canada|Section A"],
   ["C1|EXPRESSION_ORALE|TEF — Expression orale, section B : défendre un choix", "tef-canada|Section B"],
   ["C1|EXPRESSION_ORALE|TEF — Expression orale, section B : réagir à une opinion", "tef-canada|Section B"],
   ["C1|EXPRESSION_ORALE|TCF — Expression orale, tâche 2 : interaction / jeu de rôle", "tcf-canada|Tâche 2"],
   ["C1|EXPRESSION_ORALE|TCF — Expression orale, tâche 2 : convaincre un interlocuteur", "tcf-canada|Tâche 2"],
-  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : la transparence", null],
+  ["C1|EXPRESSION_ORALE|DALF C1 — Monologue suivi : la transparence", "dalf-c1|Production orale"],
   ["C1|EXPRESSION_ORALE|TEF — Expression orale, section A : organiser une sortie", "tef-canada|Section A"],
   ["C2|EXPRESSION_ECRITE|DALF C2 — Synthèse argumentée : le travail à l'ère de l'automatisation", "dalf-c2|Production écrite"],
   ["C2|EXPRESSION_ECRITE|DALF C2 — Article critique : faut-il tout patrimonialiser ?", "dalf-c2|Production écrite"],
@@ -74,23 +75,23 @@ export const OFFICIAL_TASK_OF: ReadonlyMap<string, string | null> = new Map<stri
   ["C2|EXPRESSION_ECRITE|DALF C2 — Tribune : ce que mesurer fait perdre", "dalf-c2|Production écrite"],
   ["C2|EXPRESSION_ECRITE|TEF — Essai : l'hospitalité, devoir ou choix ?", "tef-canada|Section B"],
   ["C2|EXPRESSION_ECRITE|TCF — Texte argumenté : peut-on se passer de frontières ?", "tcf-canada|Tâche 3"],
-  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : l'art a-t-il des devoirs ?", null],
-  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : la place du numérique à l'école", null],
+  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : l'art a-t-il des devoirs ?", "dalf-c2|Compréhension et production orales"],
+  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : la place du numérique à l'école", "dalf-c2|Compréhension et production orales"],
   ["C2|EXPRESSION_ORALE|TEF — Point de vue argumenté : la valeur du temps libre", "tef-canada|Section B"],
   ["C2|EXPRESSION_ORALE|TEF — Point de vue argumenté : faut-il se méfier des chiffres ?", "tef-canada|Section B"],
   ["C2|EXPRESSION_ORALE|TCF — Expression d'un point de vue : tradition et modernité", "tcf-canada|Tâche 3"],
   ["C2|EXPRESSION_ORALE|TCF — Expression d'un point de vue : l'engagement individuel suffit-il ?", "tcf-canada|Tâche 3"],
-  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : faut-il tout dire ?", null],
+  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : faut-il tout dire ?", "dalf-c2|Compréhension et production orales"],
   ["C2|EXPRESSION_ORALE|TEF — Point de vue argumenté : la célébrité a-t-elle un sens ?", "tef-canada|Section B"],
   ["C2|EXPRESSION_ORALE|TCF — Expression d'un point de vue : a-t-on le droit de ne pas savoir ?", "tcf-canada|Tâche 3"],
   ["C2|EXPRESSION_ORALE|TEF — Point de vue argumenté : l'utopie est-elle utile ?", "tef-canada|Section B"],
   ["C2|EXPRESSION_ORALE|TCF — Expression d'un point de vue : faut-il se fier à l'intuition ?", "tcf-canada|Tâche 3"],
   ["C2|EXPRESSION_ORALE|TEF — Point de vue argumenté : la critique est-elle un art ?", "tef-canada|Section B"],
-  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : la ville de demain", null],
+  ["C2|EXPRESSION_ORALE|DALF C2 — Exposé puis débat : la ville de demain", "dalf-c2|Compréhension et production orales"],
 ]);
 
 export const NOT_DONE_REASON =
-  "DALF oral: France Éducation international states only the whole épreuve (30 min with the examiners, after 60 min of preparation), not a time for the monologue or exposé a learner records alone, so there is no official value to set.";
+  "none: RR-495 (owner GREEN, 20 Dec 2026) set the 8 DALF orals to the official whole slot (60 min preparation, then 30 min with the examiners), labelled \"whole oral slot with the examiners (official)\".";
 
 export const keyOf = (r: { level: string; skill: string; title: string }) => `${r.level}|${r.skill}|${r.title}`;
 

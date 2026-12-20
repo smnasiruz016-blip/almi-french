@@ -46,7 +46,7 @@ function check(w: World): string[] {
       if (t.task.prepSeconds === null && (typeof p.prepSeconds !== "number" || p.timingKind !== "practice")) bad.push(`O3 "${r.title}": the official pages state no preparation, so the row's own preparation must be labelled practice`);
     }
   }
-  if (official < 71) bad.push(`O1 only ${official} rows mapped to an official task (expected 71)`);
+  if (official < 79) bad.push(`O1 only ${official} rows mapped to an official task (expected 79: RR-495 mapped the 8 DALF orals)`);
   for (const r of w.rows) {
     const want = relabel(r, r.payload);
     if (want.targetKind !== r.payload.targetKind) bad.push(`O2 "${r.title}" (${r.level} ${r.examFamily}) targetKind ${String(r.payload.targetKind)}, its ${r.payload.wordMin}–${r.payload.wordMax} calls for ${String(want.targetKind)}`);
@@ -84,4 +84,4 @@ if (red) {
 }
 const bad = check(load());
 if (bad.length) { console.error(`✗ RR-483c gate RED (${bad.length}):`); for (const b of bad.slice(0, 40)) console.error(`  ${b}`); process.exit(1); }
-console.log(`✓ RR-483c gate GREEN: O1 79 rows in the seed, 71 at their official targets (8 DALF orals: no official value) · O2 every expression row labelled by its own targets · O3 TEF preparation labelled practice · O4 official speaking time named`);
+console.log(`✓ RR-483c gate GREEN: O1 79 rows in the seed, 79 at their official targets (RR-495: the 8 DALF orals on the official 30-minute slot) · O2 every expression row labelled by its own targets · O3 TEF preparation labelled practice · O4 official speaking time named`);

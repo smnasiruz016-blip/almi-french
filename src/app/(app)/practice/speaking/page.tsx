@@ -13,7 +13,7 @@ export default async function SpeakingTimerPage({ searchParams }: { searchParams
   const f = formatByKey((await searchParams).exam ?? "") ?? formatByKey("tcf-canada")!;
   const tasks: SpeakingTaskView[] = f.speaking.tasks.map((t, i) => ({
     key: `${f.key}-${i}`, itemId: null, label: t.label, task: t.task, promptText: null, examinerUrl: null,
-    prepSeconds: t.prepSeconds, speakSeconds: t.prepSeconds && !t.prepBefore ? t.totalSeconds - t.prepSeconds : t.totalSeconds, prepBefore: !!t.prepBefore,
+    prepSeconds: t.prepSeconds, speakSeconds: t.prepSeconds && !t.prepBefore ? t.totalSeconds - t.prepSeconds : t.totalSeconds, prepBefore: !!t.prepBefore, slotLabel: t.slotLabel ?? null,
   }));
   return (
     <div className="mx-auto max-w-3xl space-y-6 px-6 py-10">

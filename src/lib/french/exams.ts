@@ -35,7 +35,7 @@ export const EXAMS: Exam[] = [
   mk("tefaq", "TEFAQ / TEF Québec", "CCI Paris — Le français des affaires", "TEF",
     "Quebec immigration (MIFI)",
     "Quebec uses MIFI rules (PEQ/PSTQ are in active reform) — verify the currently accepted versions and levels with MIFI."),
-  mk("tef-naturalisation", "TEF Naturalisation", "CCI Paris — Le français des affaires", "TEF",
+  mk("tef-naturalisation", "TEF IRN (naturalisation)", "CCI Paris — Le français des affaires", "TEF",
     "French citizenship / residence card",
     "Accepted for naturalisation, but since 1 Jan 2026 the standard is B2 in both oral and written French, with no compensation between skills, alongside a new civic exam (Décret 2025-648). Confirm the current requirement with the French authority."),
   mk("tef-etudes", "TEF Études", "CCI Paris — Le français des affaires", "TEF",
@@ -71,7 +71,7 @@ export const EXAMS: Exam[] = [
   mk("dalf-c1", "DALF C1", "France Éducation International", "DELF-DALF",
     "Advanced; often for study in France", "/25 per skill, 50/100 pass with a 5/25 floor. Lifetime valid."),
   mk("dalf-c2", "DALF C2", "France Éducation International", "DELF-DALF",
-    "Mastery lifetime diploma", "/25 per skill, 50/100 pass with a 5/25 floor. Lifetime valid."),
+    "Mastery lifetime diploma", "Two épreuves, each /50 (oral: listening + speaking; written: reading + writing); pass = 50/100 with at least 10/50 in each. Lifetime valid."),
 ];
 
 export const EXAM_FAMILIES: ExamFamily[] = ["TEF", "TCF", "DELF-DALF"];
