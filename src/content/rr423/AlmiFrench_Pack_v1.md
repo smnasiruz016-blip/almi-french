@@ -15003,7 +15003,7 @@ Clara
 
 ### Exercice 2 · 5 questions
 
-*Vous habitez en France. Vous lisez cette affiche dans votre immeuble. Cochez la bonne réponse.*
+*Vous habitez en France. Vous lisez cette affiche à la ludothèque de votre quartier. Cochez la bonne réponse.*
 
 **Affiche à la ludothèque**
 
@@ -15458,7 +15458,7 @@ Hugo
 
 ### Exercice 2 · 5 questions
 
-*Vous lisez cette affiche à la bibliothèque. Cochez la bonne réponse.*
+*Vous lisez cette affiche à l'école. Cochez la bonne réponse.*
 
 **Affiche à l'école**
 
@@ -15909,7 +15909,7 @@ Lucie
 
 ### Exercice 2 · 5 questions
 
-*Vous êtes au restaurant. Vous lisez le menu. Cochez la bonne réponse.*
+*Vous voulez faire des crêpes. Vous lisez cette recette. Cochez la bonne réponse.*
 
 **Recette**
 
@@ -15975,7 +15975,7 @@ Servez avec du sucre ou de la confiture.
 
 ### Exercice 3 · 5 questions
 
-*Vous cherchez un logement. Vous lisez cette annonce. Cochez la bonne réponse.*
+*Vous voulez pratiquer une langue. Vous lisez cette annonce. Cochez la bonne réponse.*
 
 **Petite annonce**
 

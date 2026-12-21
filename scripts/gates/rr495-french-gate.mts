@@ -45,6 +45,10 @@ function check(w: World): string[] {
     if (p.timingKind !== undefined) bad.push(`D1 "${t}" still says timingKind=${String(p.timingKind)} on the official slot`);
     if (officialSlotLabel(t.startsWith("DALF C1") ? "dalf-c1" : "dalf-c2", p.prepSeconds as number, p.speakSeconds as number) !== DALF_ORAL_SLOT_LABEL) bad.push(`D1 "${t}" does not resolve to the official slot label`);
   }
+  // GREEN 2 (21 Dec): EVERY DALF C1/C2 oral in the seed is on the official slot, not only the 8 above (31 rows).
+  const allOrals = w.rows.filter((r) => /^DALF C[12] — /.test(r.title) && typeof r.payload.speakSeconds === "number");
+  if (allOrals.length !== 31) bad.push(`D1 ${allOrals.length} DALF orals in the seed, expected 31`);
+  for (const r of allOrals) if (r.payload.speakSeconds !== 1800 || r.payload.prepSeconds !== 3600 || r.payload.timingKind !== undefined) bad.push(`D1 "${r.title}" is ${String(r.payload.prepSeconds)}/${String(r.payload.speakSeconds)}/${String(r.payload.timingKind)}, not the official slot`);
   if (DALF_ORAL_SLOT_LABEL !== "whole oral slot with the examiners (official)") bad.push("D2 the slot label is not the owner's wording");
   if (w.slot.some((s) => s !== DALF_ORAL_SLOT_LABEL)) bad.push("D2 a DALF format has no slot label");
   if (!/officialSlotLabel\(examId, p\.prepSeconds, p\.speakSeconds\)[\s\S]{0,400}data-testid="official-slot"/.test(w.f.composer)) bad.push("D2 Composer does not show the official slot line");
@@ -63,6 +67,7 @@ function check(w: World): string[] {
 
 const FAULTS: Record<string, [string, (w: World) => void]> = {
   "dalf-back-to-8min": ["D1", (w) => { const r = w.rows.find((x) => x.title === DALF_ORALS[0])!; r.payload = { ...r.payload, speakSeconds: 480, timingKind: "practice" }; }],
+  "other-dalf-oral-back-to-10min": ["D1", (w) => { const r = w.rows.find((x) => x.title === "DALF C1 — Exposé à partir de documents : la mobilité")!; r.payload = { ...r.payload, speakSeconds: 600, timingKind: "practice" }; }],
   "dalf-label-kept": ["D1", (w) => { const r = w.rows.find((x) => x.title === DALF_ORALS[5])!; r.payload = { ...r.payload, timingKind: "practice" }; }],
   "composer-no-slot": ["D2", (w) => { w.f.composer = w.f.composer.replace('data-testid="official-slot"', 'data-testid="x"'); }],
   "format-no-slot": ["D2", (w) => { w.slot[1] = undefined; }],
@@ -89,4 +94,4 @@ if (red) {
 }
 const bad = check(load());
 if (bad.length) { console.error(`✗ RR-495 gate RED (${bad.length}):`); for (const b of bad) console.error(`  ${b}`); process.exit(1); }
-console.log("✓ RR-495 gate GREEN: D1 8 DALF orals on the official 30:00 slot · D2 slot label on Composer, speaking timer, format table · S1 DALF C2 /50 ×2 · P1 /nclc 430 px, one-plan pricing, /account words, sign-in-aware CTAs");
+console.log("✓ RR-495 gate GREEN: D1 all 31 DALF orals on the official 30:00 slot · D2 slot label on Composer, speaking timer, format table · S1 DALF C2 /50 ×2 · P1 /nclc 430 px, one-plan pricing, /account words, sign-in-aware CTAs");
