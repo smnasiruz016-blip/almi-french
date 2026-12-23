@@ -193,6 +193,11 @@ function isUnreachable(e: unknown): boolean {
   );
 }
 
+// A preview build may share the production database, so only a production build writes content.
+if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production") {
+  console.log(`seed skipped: a ${process.env.VERCEL_ENV} build never writes`);
+  process.exit(0);
+}
 main()
   .then(verify)
   .catch((e) => {
