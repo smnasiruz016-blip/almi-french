@@ -3,17 +3,9 @@
 // juillet 2025), and added a civic exam. Verified against service-public.fr
 // (F11926) and Légifrance (JORFTEXT000051900519).
 //
-// The civic exam's FORMAT (45 min, multiple-choice, pass >= 80%) and its exemption
-// list come from a SECONDARY source: Fragomen, "France: Civics and Language Tests
-// Now Required...", published 2026-01-02 —
-// https://www.fragomen.com/insights/france-civics-and-language-tests-now-required-for-some-multi-year-residence-permits-residence-cards-and-french-citizenship.html
-// Read 2026-07-21. It is an immigration law firm's briefing, NOT the decree, so it
-// is ranked below the two primary sources above and the page says so in its own
-// words. Fragomen itself hedges the SUBJECT MATTER ("the exam is expected to test
-// republican principles as well as the rights and duties of residents of France") —
-// that hedge is carried through to the copy deliberately and must NOT be flattened
-// into a flat claim. Replace this block with F11926/Légifrance wording the moment
-// the official description publishes.
+// The civic exam comes from the official pages, read 2026-12-25: F39426 (nationality by
+// decree) and F39530 (residence cards). F39426 says the exam does NOT concern
+// nationality by declaration, so not marriage: never write that marriage needs it.
 //
 // The DELF/DALF and TEF/TCF exams themselves are unchanged — this is an
 // acceptance-policy change. Requirement-not-guarantee framing throughout.
@@ -28,7 +20,7 @@ export const revalidate = false;
 const URL = `${SITE_URL}/french-level-for-citizenship-2026`;
 const TITLE = "France Raised the French Level for Citizenship — B1 to B2 (2026)";
 const DESCRIPTION =
-  "For French nationality applications filed from 1 January 2026, the required French level rose from B1 to B2 (oral and written, no compensation between skills), and a new civic exam was added — Décret n° 2025-648. What changed, who it affects, and which proof now counts.";
+  "For French nationality applications filed from 1 January 2026, the required French level rose from B1 to B2 (oral and written, no compensation between skills), and a new civic exam was added for naturalisation — Décret n° 2025-648. What changed, who it affects, and which proof now counts.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -85,7 +77,7 @@ export default function CitizenshipFrenchLevelPage() {
         </h1>
         <p className="mt-4 text-lg text-almi-text">
           For French nationality applications filed from 1 January 2026, the required level of French
-          rose from B1 to B2 — in both speaking and writing — and a new civic exam was added. Here is
+          rose from B1 to B2 — in both speaking and writing — and a new civic exam was added for naturalisation. Here is
           what changed, who it affects, and which proof now counts. Meeting the level is a requirement,
           not a guarantee: it is one condition among several, and a language level is not the same as
           nationality.
@@ -116,7 +108,10 @@ export default function CitizenshipFrenchLevelPage() {
               B2 is required in <strong>both oral and written French, with no compensation between
               skills</strong> — a strong result in one skill cannot offset a weaker one.
             </li>
-            <li>A new <strong>civic exam</strong> was added, covering knowledge of French history, culture and society.</li>
+            <li>
+              A new <strong>civic exam</strong>{" "}was added for naturalisation and reintegration, covering knowledge of French
+              history, culture and society. It does not apply to nationality by declaration, for example by marriage.
+            </li>
             <li>
               Legal basis:{" "}
               <a href={LEGIFRANCE} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text hover:underline">
@@ -161,21 +156,27 @@ export default function CitizenshipFrenchLevelPage() {
 
         <Card title="The civic exam">
           <p>
-            Alongside the language level, a civic examination now applies (organised by France Éducation
-            International). It runs <strong>45 minutes</strong>, is <strong>multiple-choice</strong>, and
-            requires a score of <strong>at least 80%</strong> to pass.
+            For <strong>naturalisation and reintegration</strong>, you must also pass a civic exam. It has{" "}
+            <strong>40 multiple-choice questions</strong>{" "}in French, lasts <strong>45 minutes at most</strong>, and you
+            need <strong>32 right answers</strong>{" "}to pass. You register at a centre approved by the Paris
+            Île-de-France chamber of commerce or by France Éducation international.
           </p>
           <p className="mt-3">
-            On what it covers, the wording is not yet settled: the test is <em>expected</em> to cover
-            republican principles and the rights and duties of residents of France. We report that as
-            expected rather than fixed because the source itself hedges it — when the official
-            description is published, this line changes.
+            It covers four areas: French history; the principles, symbols and institutions of the Republic;
+            the rights and duties of a French citizen; and France&apos;s place in Europe and the world.
           </p>
           <p className="mt-3">
-            Exemptions are reported for non-EU nationals <strong>renewing</strong> an existing permit,
-            beneficiaries of international agreements, applicants aged <strong>65 or over</strong>, and
-            people with disabilities or chronic conditions. Exemption is decided on your file, not by this
-            page — confirm your own case via the official sources below.
+            It does <strong>not</strong>{" "}apply to nationality by declaration, for example by marriage. You can be
+            exempt if a disability or your health makes the assessment impossible; you need a medical certificate.
+          </p>
+          <p className="mt-3">
+            A first multi-year residence permit and a first resident card have their own version of the civic exam.
+            Renewals and people over 65 are not concerned.
+          </p>
+          <p className="mt-3 text-xs text-almi-text-muted">
+            Sources, checked on 25 December 2026:{" "}
+            <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F39426" target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">civic exam for nationality (F39426)</a>{" "}and{" "}
+            <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F39530" target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">civic exam for residence cards (F39530)</a>.
           </p>
         </Card>
 
