@@ -7,7 +7,7 @@
     "dev": "next dev",
     "gate:health": "node scripts/gates/rr400-health-gate.mjs",
     "gate:webhook-product": "tsx scripts/gates/webhook-product.test.mts",
-    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && npm run gate:rr423 && tsx scripts/gates/rr450-french-gate.mts && node scripts/seo/uniqueness-gate.mjs && tsx scripts/gates/rr456-word-rule.mts && npm run gate:rr483 && npm run gate:rr483b && npm run gate:rr483c && npm run gate:rr495 && npm run verify:rr483c-trial && prisma generate && tsx scripts/gates/webhook-product.test.mts && next build && npm run seed:prod",
+    "build": "node scripts/gates/rr400-health-gate.mjs && node scripts/seo/fork-hygiene-gate.mjs && npm run gate:rule7 && npm run gate:conformance && npm run gate:seed-keys && npm run gate:rr423 && tsx scripts/gates/rr450-french-gate.mts && node scripts/seo/uniqueness-gate.mjs && tsx scripts/gates/rr456-word-rule.mts && npm run gate:rr483 && npm run gate:rr483b && npm run gate:rr483c && npm run gate:rr495 && npm run verify:rr483c-trial && prisma generate && tsx scripts/gates/webhook-product.test.mts && tsx scripts/gates/price-15.mts && next build && npm run seed:prod",
     "start": "next start",
     "postinstall": "prisma generate",
     "seed:a1": "tsx scripts/seed/a1.ts",
