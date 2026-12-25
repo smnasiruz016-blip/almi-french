@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE_URL}/which-french-test` },
 };
 
-type Row = { goal: string; exam: string; fact: string };
+type Row = { goal: string; exam: string; fact: string; sources?: { label: string; url: string }[] };
 
 const ROWS: Row[] = [
   {
@@ -21,12 +21,17 @@ const ROWS: Row[] = [
   {
     goal: "Canada citizenship",
     exam: "TEF Canada / TCF Canada",
-    fact: "A lower bar — around NCLC 4, with an oral focus.",
+    fact: "A lower bar: NCLC 4 or higher in speaking and listening, if you are 18 to 54.",
+    sources: [{ label: "IRCC help centre", url: "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=568&top=5" }],
   },
   {
     goal: "Quebec immigration",
-    exam: "TEFAQ / TEF Québec or TCF Québec",
-    fact: "Quebec uses MIFI rules (PEQ/PSTQ are in active reform) — verify the currently accepted versions and levels with MIFI.",
+    exam: "TEFAQ or TCF-Québec, among others",
+    fact: "The PEQ programme closed to new applications on 31 October 2026. For the skilled worker programme (PSTQ), Québec accepts TEFAQ, TEF, TEF Canada, TCF, TCF-Québec, TCF-Canada and DELF/DALF. Check the level you need with Québec.",
+    sources: [
+      { label: "Québec, accepted French tests", url: "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/exigences/connaissance-francais" },
+      { label: "Québec, PEQ", url: "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise" },
+    ],
   },
   {
     goal: "French citizenship / naturalisation",
@@ -90,6 +95,14 @@ export default function WhichFrenchTestPage() {
                 <span className="text-sm font-semibold text-almi-coral-text">{r.exam}</span>
               </div>
               <p className="mt-2 text-sm text-almi-text">{r.fact}</p>
+              {r.sources ? (
+                <p className="mt-2 text-xs text-almi-text-muted">
+                  Checked on 25 December 2026:
+                  {r.sources.map((s) => (
+                    <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="ml-2 font-semibold text-almi-coral-text underline">{s.label}</a>
+                  ))}
+                </p>
+              ) : null}
               <p className="mt-2 text-xs text-almi-text-muted">{CONFIRM}</p>
             </div>
           ))}
