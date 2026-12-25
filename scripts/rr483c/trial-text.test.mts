@@ -14,7 +14,7 @@ const read = (f: string) => readFileSync(f, "utf8").replace(/\r\n/g, "\n");
 const isComment = (l: string) => /^\s*(\/\/|\*|\/\*|\{\/\*)/.test(l);
 
 t("the trial words: signed out only; signed in and before /api/me answers they are never shown", () => {
-  const x = { signedOut: "Try free for 48 hours, no card.", signedIn: "$12/month." };
+  const x = { signedOut: "Try free for 48 hours, no card.", signedIn: "$15/month." };
   assert.equal(trialTextFor(false, x), x.signedOut);
   assert.equal(trialTextFor(true, x), x.signedIn);
   assert.equal(trialTextFor(null, x), x.signedIn);
@@ -60,7 +60,7 @@ t("header: the Start practising free button only when signed out (desktop and mo
   }
 });
 t("pricing page: the heading has a signed-in version without the offer", () => {
-  assert.ok(/<h1[^>]*>\{user \? "\$12\/month\. Cancel anytime\." :/.test(read("src/app/pricing/page.tsx")));
+  assert.ok(/<h1[^>]*>\{user \? "\$15\/month\. Cancel anytime\." :/.test(read("src/app/pricing/page.tsx")));
 });
 
 console.log(`\nRR-483c trial text: ${passed} passed, ${failed} failed`);

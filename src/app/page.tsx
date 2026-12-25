@@ -135,8 +135,8 @@ export default function HomePage() {
             <p className="mt-5 text-xs text-almi-text-muted">
               {/* RR-483c: a signed-in learner never sees the free-48-hours offer (/api/me) */}
               <TrialText
-                signedOut="Free for 48 hours, no card. Then $12/month · cancel anytime · Listening & Reading free · Original French material, never copied"
-                signedIn="$12/month · cancel anytime · Listening & Reading free · Original French material, never copied"
+                signedOut="Free for 48 hours, no card. Then $15/month · cancel anytime · Listening & Reading free · Original French material, never copied"
+                signedIn="$15/month · cancel anytime · Listening & Reading free · Original French material, never copied"
               />
             </p>
           </div>
@@ -251,8 +251,8 @@ export default function HomePage() {
           <h2 className="font-display text-3xl font-semibold text-almi-ink">Simple, honest pricing</h2>
           <p className="mt-3 text-base text-almi-text">
             <TrialText
-              signedOut="Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening & Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is Pro."
-              signedIn="$12/month. Cancel anytime. Listening & Reading practice is free, and unlimited AI feedback is Pro."
+              signedOut="Try free for 48 hours, no card. Then $15/month. Cancel anytime. Listening & Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is Pro."
+              signedIn="$15/month. Cancel anytime. Listening & Reading practice is free, and unlimited AI feedback is Pro."
             />
           </p>
           <div className="mt-6 flex justify-center gap-3">
@@ -280,8 +280,8 @@ export default function HomePage() {
             {[
               {
                 q: "How much does it cost?",
-                signedOut: "Try free for 48 hours, no card. Then $12/month. Cancel anytime. Listening and Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is part of Pro.",
-                signedIn: "$12/month. Cancel anytime. Listening and Reading practice is free, and unlimited AI feedback is part of Pro.",
+                signedOut: "Try free for 48 hours, no card. Then $15/month. Cancel anytime. Listening and Reading practice is free; the free 48 hours also include one AI-scored Writing and one AI-scored Speaking, and unlimited AI feedback is part of Pro.",
+                signedIn: "$15/month. Cancel anytime. Listening and Reading practice is free, and unlimited AI feedback is part of Pro.",
               },
               {
                 q: "Which French exams do you cover?",
@@ -300,8 +300,8 @@ export default function HomePage() {
               },
               {
                 q: "Can I cancel?",
-                signedOut: "Yes, anytime, from your account. There is no card trial: the 48 free hours need no card, and $12 is charged only when you subscribe.",
-                signedIn: "Yes, anytime, from your account. $12 is charged only when you subscribe.",
+                signedOut: "Yes, anytime, from your account. There is no card trial: the 48 free hours need no card, and $15 is charged only when you subscribe.",
+                signedIn: "Yes, anytime, from your account. $15 is charged only when you subscribe.",
               },
             ].map((item) => (
               <div key={item.q} className="rounded-2xl border border-almi-bg-peach bg-almi-paper p-6">

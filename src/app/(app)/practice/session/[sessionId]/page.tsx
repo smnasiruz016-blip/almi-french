@@ -97,7 +97,7 @@ export default async function SessionPage({
       <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-almi-text-muted">{stepLabel}</p>
 
       {/* RR-397: on Expression écrite / orale, the free-48-hours banner (hours left, or "Your free 48 hours are over" with
-          "Unlock for $12/month"; nothing for paid users). Compréhension stays free, so it shows no banner. */}
+          "Unlock for $15/month"; nothing for paid users). Compréhension stays free, so it shows no banner. */}
       {!isObjective(session.skill) && (
         <div className="mt-4">
           <FreeTimeBanner user={user} ai={session.skill === "EXPRESSION_ORALE" ? "SPEAKING" : "WRITING"} />
