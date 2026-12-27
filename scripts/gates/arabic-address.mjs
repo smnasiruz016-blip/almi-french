@@ -11,9 +11,6 @@ const COMMANDS = ("اختر اكتب استمع رتّب رتب اقرأ قل ا
 const RULE = new RegExp(`(?:^|[^\\p{L}\\p{M}])[وف]?(${COMMANDS.join("|")})(?![\\p{L}\\p{M}])`, "u");
 // the same letters, not a command: "the site that REVIEWED the page", "this course TEACHES …"
 const NOT_A_COMMAND = /الذي راجع |تعلّم هذه الدورة/gu;
-/** Known faults of the pack, waiting for its author (reported 28 Dec 2026). One place and one word each: when the pack is corrected the entry is
- *  reported as out of date and must go; any other command, there or elsewhere, is RED. */
-const KNOWN = [{ where: "[g8-quantite-de].explain", word: "قارن" }]; // "Compare:", said to a man only; neutral: "للمقارنة:"
 const QUOTES = new Set(["gloss", "options", "choices", "translation", "meaning"]);
 
 const texts = (o, path = "", out = []) => {
@@ -33,11 +30,10 @@ const check = (data) => {
 const pack = process.argv.find((a) => a.startsWith("--pack="))?.slice(7);
 const j = (f) => JSON.parse(readFileSync(f, "utf8"));
 const data = pack ? ["a1.json", "placement.json", "placement-policy.json"].map((f) => j(join(pack, f))) : j(join(process.cwd(), "src/data/teach/bundle.json"));
-const all = check(data), known = (f) => KNOWN.some((k) => f.includes(`${k.where}: "${k.word}"`));
-const found = [...all.filter((f) => !known(f)), ...(texts(data).length ? KNOWN.filter((k) => !all.some((f) => f.includes(`${k.where}: "${k.word}"`))).map((k) => `the known fault ${k.where} "${k.word}" is gone from the pack: take it off the list`) : [])];
+const found = check(data);
 if (!process.argv.includes("--red")) {
   for (const f of found.slice(0, 20)) console.log(`FAIL ${f}`);
-  console.log(found.length ? `ARABIC ADDRESS: RED, ${found.length} text(s)` : `ARABIC ADDRESS: GREEN, ${texts(data).length} Arabic texts, no masculine-only command${KNOWN.length ? ` (${KNOWN.length} known fault of the pack, reported)` : ""}`);
+  console.log(found.length ? `ARABIC ADDRESS: RED, ${found.length} text(s)` : `ARABIC ADDRESS: GREEN, ${texts(data).length} Arabic texts, no masculine-only command`);
   process.exit(found.length ? 1 : 0);
 }
 if (found.length) { console.log("ARABIC ADDRESS --red: FAIL, the clean run is not green"); process.exit(1); }
