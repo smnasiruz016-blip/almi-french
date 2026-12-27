@@ -155,7 +155,7 @@ def main():
     ap.add_argument("--renders", default=str(A / "renders.json"))
     ap.add_argument("--report", default=str(A / "ear-check.json"))
     ap.add_argument("--out-dir", default=str(ROOT / "public/teach/audio"))
-    ap.add_argument("--model", default="small@6,small,medium,medium#,large-v3#,large-v3")
+    ap.add_argument("--model", default="small@6,medium@6,medium,medium#,large-v3#,large-v3")
     ap.add_argument("--red", action="store_true")
     ap.add_argument("--rules", action="store_true")
     ap.add_argument("--keep", action="store_true")
@@ -229,8 +229,12 @@ def main():
             continue
         model = WhisperModel(size, device="cpu", compute_type="int8", cpu_threads=a.threads)
         mute = [-1] + ([i for w, i in model.hf_tokenizer.get_vocab().items() if re.search(r"\d", w) and not w.startswith("<|")] if spelled else [])
-        prompt = "Français de France. Claire Martin, Ayesha Khan, Bilal, Karim Benali, Léa, Sana, Hamza, Sara, Rubina, Nadia, le docteur Moreau, Lahore, Casablanca, Lyon, Paris."
-        for c, (t, heard) in enumerate(zip(left, hear(model, [piece(by[t[0]], t[1]) for t in left], prompt, mute, frames, size=12 if size == "small" else 3))):
+        # The names help with a sentence. With one word they do harm (measured: "nous" was written down as "Bilal"), so a short clip gets a neutral lead-in.
+        names = "Français de France. Claire Martin, Ayesha Khan, Bilal, Karim Benali, Léa, Sana, Hamza, Sara, Rubina, Nadia, le docteur Moreau, Lahore, Casablanca, Lyon, Paris."
+        long, short = [t for t in left if len(t[2].split()) > 3], [t for t in left if len(t[2].split()) <= 3]
+        size_of = 12 if size == "small" or window else 3
+        both = ((t, h) for part, prompt in ((long, names), (short, "Écoutez et répétez.")) for t, h in zip(part, hear(model, [piece(by[x[0]], x[1]) for x in part], prompt, mute, frames, size=size_of)))
+        for c, (t, heard) in enumerate(both):
             ok = same(t[2], heard, voice(t))
             if ok or t[:2] not in best or name.startswith("large-v3"):
                 best[t[:2]] = (heard, ok, name)

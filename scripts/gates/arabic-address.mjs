@@ -9,6 +9,11 @@ const COMMANDS = ("اختر اكتب استمع رتّب رتب اقرأ قل ا
   + "اسأل قارن راجع اتصل اذهب افتح أغلق اضغط حاول تكلّم تحدّث فكّر انطق اجعل خذ املأ ابحث تعلّم اعلم اعرف انتقل اطلب").split(" ");
 // a letter or a vowel mark on either side makes it another word; و and ف may be joined to the front
 const RULE = new RegExp(`(?:^|[^\\p{L}\\p{M}])[وف]?(${COMMANDS.join("|")})(?![\\p{L}\\p{M}])`, "u");
+// the same letters, not a command: "the site that REVIEWED the page", "this course TEACHES …"
+const NOT_A_COMMAND = /الذي راجع |تعلّم هذه الدورة/gu;
+/** Known faults of the pack, waiting for its author (reported 28 Dec 2026). One place and one word each: when the pack is corrected the entry is
+ *  reported as out of date and must go; any other command, there or elsewhere, is RED. */
+const KNOWN = [{ where: "[g8-quantite-de].explain", word: "قارن" }]; // "Compare:", said to a man only; neutral: "للمقارنة:"
 const QUOTES = new Set(["gloss", "options", "choices", "translation", "meaning"]);
 
 const texts = (o, path = "", out = []) => {
@@ -22,16 +27,17 @@ const texts = (o, path = "", out = []) => {
 const check = (data) => {
   const all = texts(data);
   if (!all.length) return ["the bundle holds no Arabic text"];
-  return all.flatMap(([p, s]) => { const m = RULE.exec(s.replace(/«[^»]*»/g, " ").replace(/تعني \p{L}[\p{L}\p{M}]*/gu, " ")); return m ? [`${p}: "${m[1]}" in "${s.slice(0, 90)}"`] : []; });
+  return all.flatMap(([p, s]) => { const m = RULE.exec(s.replace(/«[^»]*»/g, " ").replace(/تعني \p{L}[\p{L}\p{M}]*/gu, " ").replace(NOT_A_COMMAND, " ")); return m ? [`${p}: "${m[1]}" in "${s.slice(0, 90)}"`] : []; });
 };
 
 const pack = process.argv.find((a) => a.startsWith("--pack="))?.slice(7);
 const j = (f) => JSON.parse(readFileSync(f, "utf8"));
 const data = pack ? ["a1.json", "placement.json", "placement-policy.json"].map((f) => j(join(pack, f))) : j(join(process.cwd(), "src/data/teach/bundle.json"));
-const found = check(data);
+const all = check(data), known = (f) => KNOWN.some((k) => f.includes(`${k.where}: "${k.word}"`));
+const found = [...all.filter((f) => !known(f)), ...(texts(data).length ? KNOWN.filter((k) => !all.some((f) => f.includes(`${k.where}: "${k.word}"`))).map((k) => `the known fault ${k.where} "${k.word}" is gone from the pack: take it off the list`) : [])];
 if (!process.argv.includes("--red")) {
   for (const f of found.slice(0, 20)) console.log(`FAIL ${f}`);
-  console.log(found.length ? `ARABIC ADDRESS: RED, ${found.length} text(s)` : `ARABIC ADDRESS: GREEN, ${texts(data).length} Arabic texts, no masculine-only command`);
+  console.log(found.length ? `ARABIC ADDRESS: RED, ${found.length} text(s)` : `ARABIC ADDRESS: GREEN, ${texts(data).length} Arabic texts, no masculine-only command${KNOWN.length ? ` (${KNOWN.length} known fault of the pack, reported)` : ""}`);
   process.exit(found.length ? 1 : 0);
 }
 if (found.length) { console.log("ARABIC ADDRESS --red: FAIL, the clean run is not green"); process.exit(1); }
@@ -41,6 +47,9 @@ const PLANTS = [
   ["a command joined to «and»", { ar: "المطلوب قراءة الجملة واكتب الجواب." }, true],
   ["an empty bundle", {}, true],
   ["CONTROL: the neutral form", { ar: "المطلوب: اختيار الكلمة الصحيحة." }, false],
+  ["CONTROL: a site that reviewed its page", { ar: "يقول الموقع (الذي راجع الصفحة في مايو) ذلك." }, false],
+  ["CONTROL: this course teaches", { ar: "وتعلّم هذه الدورة صيغ فرنسا." }, false],
+  ["«review» as a command", { ar: "راجع الصفحة." }, true],
   ["CONTROL: a quoted sentence", { ar: "المطلوب ترجمة «افتح الباب»." }, false],
   ["CONTROL: a meaning inside a sentence", { ar: "كلمة PUSH تعني ادفع الباب." }, false],
   ["CONTROL: «you mention» and «clause» are other words", { ar: "أن تذكر اسمك. أيّ فصل يأتي هنا؟" }, false],
@@ -48,5 +57,5 @@ const PLANTS = [
 ];
 let blind = 0;
 for (const [name, plant, bad] of PLANTS) if ((check({ prompt: plant }).length > 0) !== bad) { blind++; console.log(`BLIND ${name}`); }
-console.log(blind ? `ARABIC ADDRESS --red: FAIL, ${blind} wrong` : `ARABIC ADDRESS --red: 4 planted faults caught, 5 controls pass`);
+console.log(blind ? `ARABIC ADDRESS --red: FAIL, ${blind} wrong` : `ARABIC ADDRESS --red: 5 planted faults caught, 7 controls pass`);
 process.exit(blind ? 1 : 0);

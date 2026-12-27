@@ -25,7 +25,7 @@ function check(w: World): string[] {
     if (x.type === "FILL") for (const a of x.accepted) { need(w.markExercise(x, ` ${a.toUpperCase()}. `, TEACH.spaced), `${x.id}: the right answer "${a}" is marked wrong`); if (/\s/.test(a) && !x.accepted.includes(a.replace(/\s/g, ""))) need(!w.markExercise(x, a.replace(/\s/g, ""), TEACH.spaced), `${x.id}: "${a}" without its spaces is marked right`); need(!w.markExercise(x, `${a}x`, TEACH.spaced), `${x.id}: "${a}x" is marked right`); }
     if (x.type === "ORDER") need(w.joined(x.order.map((i) => x.pieces[i].text), TEACH.spaced) === x.order.map((i) => x.pieces[i].text).join(" "), `${x.id}: the pieces are joined without spaces`);
   }
-  for (const l of LESSONS.lessons) for (const t of l.speaking) { const n = t.text.split(/\s+/).length, all = w.heardMarks(t.text, t.text, TEACH.spaced); need(all.length === n && all.every((x) => x.ok), `${t.text}: a sentence said right is not accepted word by word`); }
+  for (const l of LESSONS.lessons) for (const t of l.speaking) { const n = t.text.split(/\s+/).filter((x) => /[\p{L}\d]/u.test(x)).length /* the mark after a no-break space is no word */, all = w.heardMarks(t.text, t.text, TEACH.spaced); need(all.length === n && all.every((x) => x.ok), `${t.text}: a sentence said right is not accepted word by word`); }
   if (LESSONS.lessons.length) {
     need(LESSONS.lessons.some((l) => l.order === 0) && LESSONS.placementPolicy && !LESSONS.placementPolicy.starter, "the letters lesson is missing, or the pack now names a question for it (then the API must use that rule)");
     const heard = LESSONS.placement.filter((i) => i.hear?.length), sent = heard.map((i) => JSON.stringify(clientPlacement(i)));
