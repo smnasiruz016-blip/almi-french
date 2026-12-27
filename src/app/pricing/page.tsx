@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getCurrentUser } from "@/lib/auth";
 import { isBillingEnabled } from "@/lib/billing/plans";
+import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 // Family GlobalHeader + GlobalFooter come from the root layout.
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
@@ -17,6 +18,7 @@ const FEATURES = [
   "Per-skill estimates on your exam's own scale — NCLC for TEF and TCF, /25 per épreuve for DELF and DALF C1, /50 per épreuve for DALF C2 (never a fabricated overall)",
   "Your own order through each level: every new set brings items you have not seen yet",
   "Original material — never copied from the test-makers",
+  ...(COURSE_IN ? [COURSE_LINE, TALK_LINE] : []),
   "Cancel anytime from your account",
 ];
 
@@ -67,7 +69,7 @@ export default async function PricingPage({
         </div>
 
         <p className="mt-10 text-center text-xs text-almi-text-muted">
-          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.
+          {user ? "" : "No card for the free 48 hours. "}When you unlock, $15 is charged at checkout and then monthly; cancel anytime from your account.{COURSE_IN && ` ${ONLY_A1}`}
         </p>
       </main>
     </div>

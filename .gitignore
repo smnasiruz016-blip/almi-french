@@ -22,3 +22,10 @@ scripts/rr423/_work/
 
 # RR-483: audio work folder
 scripts/rr483/_work/
+
+# Per-sentence audio pieces for the ear check (scripts/audio/render-edge.py). Regenerable; the clips in public/teach/audio are committed
+.audio-pieces/
+__pycache__/
+# working notes of a running ear check
+scripts/teach/audio/*.heard*.jsonl
+scripts/teach/audio/*.part*
