@@ -84,7 +84,7 @@ async def render(job, out_dir, pieces_dir):
     lst.write_text("".join(f"file '{p.as_posix()}'\n" for p in seq), encoding="utf-8")
     out = out_dir / f"{job['id']}.mp3"
     await asyncio.to_thread(ff, ["-f", "concat", "-safe", "0", "-i", str(lst), "-ar", "24000", "-ac", "1", "-b:a", "48k", str(out)])
-    return {"file": out.name, "voices": sorted({l["voice"] for l in job["lines"]}), "seconds": round(await asyncio.to_thread(duration, out), 2), "pieces": [w.relative_to(ROOT).as_posix() if w.is_relative_to(ROOT) else str(w) for w in wavs]}
+    return {"asked": job["lines"], "file": out.name, "voices": sorted({l["voice"] for l in job["lines"]}), "seconds": round(await asyncio.to_thread(duration, out), 2), "pieces": [w.relative_to(ROOT).as_posix() if w.is_relative_to(ROOT) else str(w) for w in wavs]}
 
 
 async def main():
@@ -107,7 +107,7 @@ async def main():
 
     async def one(job):
         nonlocal made
-        if job["id"] not in only and (only or not a.all) and job["id"] in done and (out_dir / done[job["id"]]["file"]).exists():
+        if job["id"] not in only and (only or not a.all) and job["id"] in done and done[job["id"]].get("asked", job["lines"]) == job["lines"] and (out_dir / done[job["id"]]["file"]).exists():
             return
         async with gate:
             done[job["id"]] = await render(job, out_dir, pieces_dir)
@@ -121,4 +121,5 @@ async def main():
     print(f"rendered now: {made}; {len(done)} clip(s) of {len(jobs)} in {report}")
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

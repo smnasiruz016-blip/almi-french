@@ -69,8 +69,10 @@ const SAY: Record<string, string> = {
   fr0744: "Le. La propriétaire.", // the sign / would be read aloud
 };
 /** Read by another voice than the list names. */
-const READER: Record<string, string> = {};
-const PACE: Record<string, string> = {};
+// Denise's recording is unclear on these short words (measured 28 Dec 2026: "l'an" is heard as "blanc", "l'âge" as "plage", at every speed). Henri, the list's own voice from France, says them clearly.
+const READER: Record<string, string> = Object.fromEntries(`fr0001 fr0003 fr0005 fr0006 fr0007 fr0008 fr0009 fr0010 fr0011 fr0013 fr0014 fr0015 fr0017 fr0018 fr0019 fr0021 fr0024 fr0025 fr0040 fr0073 fr0090 fr0094 fr0098 fr0101 fr0102 fr0106 fr0110 fr0112 fr0115 fr0116 fr0117 fr0159 fr0171 fr0172 fr0174 fr0175 fr0176 fr0178 fr0180 fr0181 fr0182 fr0183 fr0193 fr0246 fr0247 fr0248 fr0249 fr0253 fr0299 fr0302 fr0303 fr0307 fr0318 fr0362 fr0374 fr0376 fr0381 fr0383 fr0388 fr0389 fr0391 fr0392 fr0441 fr0450 fr0490 fr0493 fr0499 fr0500 fr0552 fr0555 fr0558 fr0560 fr0561 fr0562 fr0563 fr0565 fr0608 fr0677 fr0681 fr0682 fr0683 fr0737 fr0740 fr0746 fr0794 fr0795 fr0797 fr0806 fr0807 fr0854 fr0866 fr0867 fr0910 fr0912 fr0914 fr0924 fr0925 fr0927 fr0929 fr0970 fr0981`.split(" ").map((id) => [id, "M1"]));
+/** A sentence said a little slower than the list asks, because it was not clear enough. */
+const PACE: Record<string, string> = { fr0071: "-10%", fr0155: "-10%", fr0209: "-10%", fr0222: "-10%", fr0224: "-10%", fr0271: "-10%", fr0348: "-10%", fr0408: "-10%", fr0411: "-10%", fr0472: "-10%", fr0511: "-10%", fr0532: "-10%", fr0788: "-10%", fr0598: "-10%", fr1048: "-10%", fr0960: "-10%", fr0985: "-10%" };
 const onlyWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 const list = new Map(j<{ clips: Clip[] }>(join(PACK, "..", "audio_list_full.json")).clips.map((c) => [c.where, c])), jobs = new Map<string, { id: string; lines: Line[] }>(), wrongClips: string[] = [];
 const clip = (t: Target, where: string, role = "F1", word = false) => {

@@ -29,10 +29,10 @@ ONES = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize
 TENS = "_ dix vingt trente quarante cinquante soixante soixante quatre-vingt quatre-vingt".split()
 LETTERS = dict(zip("abcdefghijklmnopqrstuvwxyz", "a bé cé dé e effe gé ache i ji ka elle emme enne o pé cu erre esse té u vé doublevé ixe igrec zède".split()))
 # one sound, two spellings, and the names of the course as the listener spells them
-SAME = ["il ils", "elle elles", "a à as", "ou où", "est es", "et eh", "on ont", "son sont", "ces ses", "ce se", "sa ça", "la là", "mais mes_", "sans cent s'en", "vingt vingts vin", "sept cet cette set", "quel quelle quels quelles", "leur leurs", "tout tous",
+SAME = ["il ils", "elle elles", "a à as ah", "au aux oh eau", "faim fin", "quart car", "noir noire noirs noires", "ou où", "est es", "et eh", "on ont", "son sont", "ces ses", "ce se", "sa ça", "la là", "mais mes_", "sans cent s'en", "vingt vingts vin", "sept cet cette set", "quel quelle quels quelles", "leur leurs", "tout tous",
         "peu peux peut", "veux veut", "dois doit", "fais fait", "prends prend", "suis suit", "vais vet_", "vas va", "bois boit", "lis lit", "sais sait", "mets met", "pars part", "sors sort", "viens vient", "cher chère chers chères", "mère maire mer",
-        "père paire", "nom non", "temps tant", "foie fois", "vert vers ver verre", "né née nés nées", "août aout", "ayesha aïcha aisha aicha ayécha", "bilal billal", "hamza amza", "léa lea", "sara sarah", "sana sanah", "rubina roubina", "nadia nadya",
-        "pendjabi punjabi panjabi penjabi", "ourdou urdu ourdoue", "halal hallal allal", "aïd aid eid", "moreau moro", "euro euros", "cricket criquet", "kilo kilos", "ok okay", "clef clé", "saint sein", "dix dis", "coup cou", "mur mûr", "sur sûr", "du dû",
+        "père paire", "nom non", "temps tant", "foie fois", "vert vers ver verre", "né née nés nées", "août aout out", "ayesha aïcha aisha aicha ayécha", "bilal billal", "hamza amza", "léa lea", "sara sarah", "sana sanah", "rubina roubina", "nadia nadya",
+        "pendjabi punjabi panjabi penjabi", "ourdou urdu ourdoue", "halal hallal allal halale", "aïd aid eid", "moreau moro", "euro euros", "cricket criquet", "kilo kilos", "ok okay", "clef clé", "saint sein", "dix dis", "coup cou", "mur mûr", "sur sûr", "du dû",
         "monsieur m", "madame mme", "docteur dr", "karim carim", "lahore laore", "khan kahn", "zed zède", "champ chant"]
 KEEP = set("fils mars bus plus dix six ours tennis os sens les des mes tes ses ces cent vent content souvent argent parent client accident patient différent comment vraiment moment appartement médicament mer cher hier hiver fer ver gaz riz nez chez assez".split())
 
@@ -84,7 +84,7 @@ def words(s, digits="number", letters=False):
     if letters:  # K, H, A, N → the listener writes KHAN
         s = re.sub(r"\b[A-Z]{2,}\b", lambda m: " ".join(m[0]), s)
         s = re.sub(r"\bdouble[ -]v[ée]?\b", "doublevé", re.sub(r"\bi[ -]grec\b", "igrec", s.lower()))
-    s = s.lower()
+    s = s.lower().replace("week-end", "weekend").replace("d'œufs", "deux").replace("d'oeufs", "deux")  # "œufs" has no f: "pas d'œufs" and "pas deux" are one sound
     # a time in digits is read as it stands: 9h30 = neuf heures trente. "et demie" and "et quart" must be heard as words
     s = re.sub(r"\b(\d{1,2}) ?(?:h|:) ?(\d\d)\b", lambda m: f"{'une' if int(m[1]) == 1 else number(int(m[1]))} heures" + ("" if m[2] == "00" else " " + number(int(m[2]))), s)
     s = re.sub(r"\b1 ?h\b", "une heure", re.sub(r"\b(\d{1,2}) ?h\b", r"\1 heures", s))
@@ -105,6 +105,11 @@ def same(want, heard, voice=""):
     a = words(want)
     if a in (words(heard), words(heard, "digits"), words(heard, "pairs")) or words(want, letters=True) == words(heard, letters=True):
         return True
+    # the same sounds with the word border elsewhere: l'ami → Lamy, l'ourdou → lourdou
+    if len(a) <= 4 and "'" in want.replace("’", "'"):
+        run = lambda w: "".join(w).replace("y", "i")
+        if run(a) == run(words(heard)):
+            return True
     # letters said one by one may be written as one word: K, H, A, N → KHAN
     if re.search(r"\b[A-Z][-,.] ?[A-Z]\b", want):
         raw = lambda s: re.sub(r"[^a-z]", "", s.lower())
@@ -115,7 +120,8 @@ def same(want, heard, voice=""):
 RULES = [  # want, heard, is it the same sound?
     ("Ils parlent français.", "Il parle français.", True), ("Tu parles ?", "Tu parles.", True), ("J'ai une amie.", "J'ai une ami", True), ("Vous parlez", "vous parler", True), ("Il est né", "Il est née", True), ("Où est-il ?", "Ou est il", True),
     ("Il est neuf heures trente.", "Il est 9h30.", True), ("Quatre-vingt-dix-sept.", "97", True), ("Quatre-vingts euros", "80 €", True), ("soixante et onze", "71", True), ("mille neuf cent quatre-vingt-quinze", "1995", True), ("Le premier mai", "Le 1er mai", True),
-    ("zéro un, quatre-vingt-dix-neuf", "01 99", True), ("K, H, A, N.", "KHAN", True), ("K, H, A, N.", "K.H.A.N.", True), ("Ma sœur", "Ma soeur", True), ("vingt et un", "21", True),
+    ("zéro un, quatre-vingt-dix-neuf", "01 99", True), ("K, H, A, N.", "KHAN", True), ("K, H, A, N.", "K.H.A.N.", True), ("Ma sœur", "Ma soeur", True), ("vingt et un", "21", True), ("la faim", "la fin", True), ("le quart", "le car", True), ("l'ami, l'amie", "Lamy, lamy.", True), ("l'ourdou", "Lourdou.", True), ("le week-end", "Le weekend.", True), ("Je n'ai pas d'œufs.", "Je n'ai pas deux.", True), ("août", "Out.", True),
+    ("l'an", "Blanc.", False), ("l'âge", "plage", False), ("l'heure", "L'air.", False), ("noir, noire", "Noir.", False), ("l'œuf", "Less.", False), ("le jus", "Légit.", False), ("Je n'ai pas d'œufs.", "Je n'ai pas de", False), ("l'arabe", "Blahab.", False),
     ("Les enfants", "Le enfant", False), ("Il est petit.", "Il est petite.", False), ("Elle est pakistanaise.", "Elle est pakistanais.", False), ("un ami", "une amie", False), ("Il est neuf heures et demie.", "Il est 9h30.", False), ("J'ai faim", "J'ai fin de", False),
     ("Je suis fatigué", "Je suis", False), ("dix-sept", "dix-huit", False), ("quatre-vingt-un", "quatre-vingt-onze", False), ("Je vais à Lyon.", "Je vais à Lyon, merci.", False), ("le poisson", "le poison", False), ("Elle est française", "Elle est français", False), ("deux", "de", False), ("la viande", "la vie", False),
 ]
