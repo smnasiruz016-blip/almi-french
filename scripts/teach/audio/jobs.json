@@ -1,0 +1,9844 @@
+{
+ "packVersion": "2026-12-26.1",
+ "jobs": [
+  {
+   "id": "fr0001",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "A",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0002",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "B",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0003",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "C",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0004",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "D",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0005",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "E",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0006",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "F",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0007",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "G",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0008",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "H",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0009",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "I",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0010",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "J",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0011",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "K",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0012",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "L",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0013",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "M",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0014",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "N",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0015",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "O",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0016",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "P",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0017",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Q",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0018",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "R",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0019",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "S",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0020",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "T",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0021",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0022",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "V",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0023",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "W",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0024",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "X",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0025",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0026",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Z",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0027",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "bonjour",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0028",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "bonsoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0029",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "salut",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0030",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "au revoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0031",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "merci",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0032",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "s'il vous plaît",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0033",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "oui",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0034",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "non",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0035",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "pardon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0036",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "excusez-moi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0037",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "écoutez",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0038",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "répétez",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0039",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "zéro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0040",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "un",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0041",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "deux",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0042",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "trois",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0043",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "quatre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0044",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cinq",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0045",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "six",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0046",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "sept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0047",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "huit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0048",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "neuf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0049",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dix",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0050",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "K, H, A, N."
+    }
+   ]
+  },
+  {
+   "id": "fr0051",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Zéro, deux, trois."
+    }
+   ]
+  },
+  {
+   "id": "fr0052",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour ! Merci. Au revoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0053",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Salut !"
+    }
+   ]
+  },
+  {
+   "id": "fr0054",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Excusez-moi ! Répétez, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0055",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonsoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0056",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonsoir ! Ayesha ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0057",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. Ayesha Khan."
+    }
+   ]
+  },
+  {
+   "id": "fr0058",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Khan… K, H, A, N ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0059",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, K, H, A, N. Merci !"
+    }
+   ]
+  },
+  {
+   "id": "fr0060",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Écoutez. Répétez : bonsoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0061",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonsoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0062",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Oui ! Merci, Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "fr0063",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Salut !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0064",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Salut ! Bonsoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0065",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Un, deux, trois…",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0066",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Quatre, cinq, six…"
+    }
+   ]
+  },
+  {
+   "id": "fr0067",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Sept, huit, neuf, dix !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0068",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci !"
+    }
+   ]
+  },
+  {
+   "id": "fr0069",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Au revoir !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0070",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Salut, Léa !"
+    }
+   ]
+  },
+  {
+   "id": "fr0071",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "G, J.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0072",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "E, I."
+    }
+   ]
+  },
+  {
+   "id": "fr0073",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "U",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0074",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "V, W."
+    }
+   ]
+  },
+  {
+   "id": "fr0075",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "K, H, A, N."
+    }
+   ]
+  },
+  {
+   "id": "fr0076",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "B, D, P, T."
+    }
+   ]
+  },
+  {
+   "id": "fr0077",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C, S, Z."
+    }
+   ]
+  },
+  {
+   "id": "fr0078",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "F, L, M, R."
+    }
+   ]
+  },
+  {
+   "id": "fr0079",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "O, Q, X, Y."
+    }
+   ]
+  },
+  {
+   "id": "fr0080",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Deux, cinq, neuf, dix."
+    }
+   ]
+  },
+  {
+   "id": "fr0081",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Sept, un, six."
+    }
+   ]
+  },
+  {
+   "id": "fr0082",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Écoutez. Répétez."
+    }
+   ]
+  },
+  {
+   "id": "fr0083",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour !"
+    }
+   ]
+  },
+  {
+   "id": "fr0084",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Merci, au revoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0085",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "A, Y, E, S, H, A."
+    }
+   ]
+  },
+  {
+   "id": "fr0086",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Zéro, un, deux, trois, quatre, cinq."
+    }
+   ]
+  },
+  {
+   "id": "fr0087",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonsoir ! Écoutez. Répétez : bonsoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0088",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "je",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0089",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "tu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0090",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "il",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0091",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "elle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0092",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "nous",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0093",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "vous",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0094",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "ils",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0095",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "elles",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0096",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "moi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0097",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "toi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0098",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "être",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0099",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "s'appeler",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0100",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "comment",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0101",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "où",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0102",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0103",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "madame",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0104",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "monsieur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0105",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "enchanté, enchantée",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0106",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "et",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0107",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "aussi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0108",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "ne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0109",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "pas",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0110",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "pakistanais, pakistanaise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0111",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "français, française",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0112",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le Pakistan",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0113",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la France",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0114",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "parler",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0115",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'ourdou",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0116",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'anglais",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0117",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'arabe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0118",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le pendjabi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0119",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis pakistanaise. Et vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0120",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous sommes de Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0121",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Moi, je suis français. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0122",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0123",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Tu t'appelles comment ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0124",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous parlons ourdou et pendjabi."
+    }
+   ]
+  },
+  {
+   "id": "fr0125",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous êtes d'où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0126",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je ne parle pas arabe."
+    }
+   ]
+  },
+  {
+   "id": "fr0127",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Elle n'est pas française."
+    }
+   ]
+  },
+  {
+   "id": "fr0128",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonsoir ! Je m'appelle Claire Martin. Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0129",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonsoir, madame. Je m'appelle Ayesha Khan."
+    }
+   ]
+  },
+  {
+   "id": "fr0130",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Enchantée, Ayesha. Vous êtes d'où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0131",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je suis du Pakistan, de Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0132",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et vous, monsieur ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0133",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Moi, je m'appelle Bilal Khan. Je suis pakistanais aussi."
+    }
+   ]
+  },
+  {
+   "id": "fr0134",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous parlez français ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0135",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, je parle français et anglais."
+    }
+   ]
+  },
+  {
+   "id": "fr0136",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et vous, madame, vous êtes de Lyon ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0137",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Non, je ne suis pas de Lyon. Je suis de Paris."
+    }
+   ]
+  },
+  {
+   "id": "fr0138",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Enchanté, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0139",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Enchantée !"
+    }
+   ]
+  },
+  {
+   "id": "fr0140",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Bonjour ! Vous êtes Ayesha ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0141",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. Et vous, vous êtes Karim ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0142",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Oui, je m'appelle Karim Benali. Enchanté !"
+    }
+   ]
+  },
+  {
+   "id": "fr0143",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Enchantée. Vous êtes d'où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0144",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Je suis de Casablanca."
+    }
+   ]
+  },
+  {
+   "id": "fr0145",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Vous parlez arabe ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0146",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Oui, et français aussi. Et vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0147",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Moi, je parle ourdou, pendjabi et anglais."
+    }
+   ]
+  },
+  {
+   "id": "fr0148",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Vous ne parlez pas arabe ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0149",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non, je ne parle pas arabe."
+    }
+   ]
+  },
+  {
+   "id": "fr0150",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et Bilal, il parle arabe ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0151",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non. Il parle anglais et français."
+    }
+   ]
+  },
+  {
+   "id": "fr0152",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Elle est pakistanaise."
+    }
+   ]
+  },
+  {
+   "id": "fr0153",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je m'appelle Bilal. Je parle ourdou et anglais."
+    }
+   ]
+  },
+  {
+   "id": "fr0154",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour, je m'appelle Ayesha Khan."
+    }
+   ]
+  },
+  {
+   "id": "fr0155",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis pakistanaise. Je suis de Lahore.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0156",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je parle ourdou, pendjabi et anglais."
+    }
+   ]
+  },
+  {
+   "id": "fr0157",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0158",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonsoir ! Je m'appelle Claire. Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0159",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "avoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0160",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la famille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0161",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le père",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0162",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la mère",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0163",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le frère",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0164",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la sœur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0165",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le fils",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0166",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la fille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0167",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le mari",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0168",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la femme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0169",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'enfant",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0170",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "les parents",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0171",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "une",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0172",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "des",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0173",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0174",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0175",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "les",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0176",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "mon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0177",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "ma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0178",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "mes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0179",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "votre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0180",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "vos",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0181",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'an",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0182",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "quel, quelle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0183",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'âge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0184",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "onze",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0185",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "douze",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0186",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "treize",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0187",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "quatorze",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0188",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "quinze",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0189",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "seize",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0190",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dix-sept",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0191",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dix-huit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0192",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dix-neuf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0193",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "vingt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0194",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai vingt ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0195",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez quel âge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0196",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous avons deux enfants."
+    }
+   ]
+  },
+  {
+   "id": "fr0197",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez des enfants ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0198",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "L'enfant de Claire s'appelle Léa."
+    }
+   ]
+  },
+  {
+   "id": "fr0199",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Les parents de Bilal sont de Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0200",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est mon père et ma mère."
+    }
+   ]
+  },
+  {
+   "id": "fr0201",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Mes frères s'appellent Bilal et Hamza."
+    }
+   ]
+  },
+  {
+   "id": "fr0202",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est votre famille ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0203",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est votre famille ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0204",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. C'est mon père, et c'est ma mère."
+    }
+   ]
+  },
+  {
+   "id": "fr0205",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et le monsieur ? C'est Bilal ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0206",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, c'est mon frère Bilal. Et c'est mon frère Hamza."
+    }
+   ]
+  },
+  {
+   "id": "fr0207",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez une sœur aussi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0208",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, j'ai une sœur. Elle s'appelle Sara."
+    }
+   ]
+  },
+  {
+   "id": "fr0209",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Sara a quel âge ?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0210",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Elle a dix-sept ans. Et Hamza a vingt ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0211",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Moi, j'ai une fille, Léa. Elle a neuf ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0212",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Votre famille est de Paris ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0213",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Oui, mes parents sont de Paris."
+    }
+   ]
+  },
+  {
+   "id": "fr0214",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Bonjour ! Vous êtes le frère d'Ayesha ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0215",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui. Je m'appelle Bilal. Et toi, tu t'appelles comment ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0216",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Léa. J'ai neuf ans. Vous avez des enfants ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0217",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, pas encore. Ma femme s'appelle Sana."
+    }
+   ]
+  },
+  {
+   "id": "fr0218",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Elle est française ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0219",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, elle est pakistanaise, de Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0220",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Vous avez des frères et sœurs ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0221",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, j'ai un frère et deux sœurs : Hamza, Ayesha et Sara."
+    }
+   ]
+  },
+  {
+   "id": "fr0222",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Sara a quel âge ?",
+     "pitch": "+50Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0223",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Elle a dix-sept ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0224",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Et Hamza ?",
+     "pitch": "+50Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0225",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Il a vingt ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0226",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai deux frères et une sœur."
+    }
+   ]
+  },
+  {
+   "id": "fr0227",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Onze, douze, treize, quatorze."
+    }
+   ]
+  },
+  {
+   "id": "fr0228",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quinze, seize, vingt."
+    }
+   ]
+  },
+  {
+   "id": "fr0229",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai deux frères et une sœur."
+    }
+   ]
+  },
+  {
+   "id": "fr0230",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est mon père et ma mère."
+    }
+   ]
+  },
+  {
+   "id": "fr0231",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez quel âge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0232",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez des enfants ? — Non, pas encore."
+    }
+   ]
+  },
+  {
+   "id": "fr0233",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonsoir ! Vous avez des frères et sœurs ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0234",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "travailler",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0235",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "habiter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0236",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "étudier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0237",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le travail",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0238",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'étudiant, l'étudiante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0239",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'ingénieur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0240",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le médecin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0241",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'infirmier, l'infirmière",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0242",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le chauffeur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0243",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le cuisinier, la cuisinière",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0244",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le vendeur, la vendeuse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0245",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'entreprise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0246",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'université",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0247",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "à",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0248",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "en",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0249",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "au",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0250",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "faire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0251",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "qu'est-ce que",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0252",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "vingt et un",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0253",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "trente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0254",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "quarante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0255",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cinquante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0256",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "soixante",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0257",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'informatique",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0258",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous habitons à Lyon, en France."
+    }
+   ]
+  },
+  {
+   "id": "fr0259",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Mes parents habitent au Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "fr0260",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'étudie à l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0261",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Qu'est-ce que vous faites ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0262",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis ingénieur en informatique."
+    }
+   ]
+  },
+  {
+   "id": "fr0263",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ma mère est infirmière."
+    }
+   ]
+  },
+  {
+   "id": "fr0264",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vingt et un, vingt-deux, vingt-trois."
+    }
+   ]
+  },
+  {
+   "id": "fr0265",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai vingt-quatre ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0266",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Trente, quarante, cinquante, soixante."
+    }
+   ]
+  },
+  {
+   "id": "fr0267",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0268",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, elle ne travaille pas. Elle est étudiante."
+    }
+   ]
+  },
+  {
+   "id": "fr0269",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Elle étudie à l'université de Lyon ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0270",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui. Elle étudie l'informatique."
+    }
+   ]
+  },
+  {
+   "id": "fr0271",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "L'informatique ! Et elle habite à Lyon ?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0272",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, nous habitons à Lyon. Mes parents habitent au Pakistan, à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0273",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et vos parents, qu'est-ce qu'ils font ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0274",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Mon père est médecin. Ma mère est infirmière."
+    }
+   ]
+  },
+  {
+   "id": "fr0275",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Mon père est chauffeur à Casablanca. Et ma sœur Nadia est vendeuse."
+    }
+   ]
+  },
+  {
+   "id": "fr0276",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Nadia a quel âge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0277",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Elle a vingt-six ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0278",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour, madame. Vous êtes étudiante ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0279",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. Je suis étudiante en informatique."
+    }
+   ]
+  },
+  {
+   "id": "fr0280",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0281",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Ayesha Khan. K, H, A, N."
+    }
+   ]
+  },
+  {
+   "id": "fr0282",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous avez quel âge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0283",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "J'ai vingt-quatre ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0284",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous habitez où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0285",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "J'habite à Lyon. Mon frère habite à Lyon aussi."
+    }
+   ]
+  },
+  {
+   "id": "fr0286",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous travaillez ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0287",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non, je ne travaille pas. J'étudie."
+    }
+   ]
+  },
+  {
+   "id": "fr0288",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Merci, madame. Au revoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0289",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci. Au revoir, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0290",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis infirmière."
+    }
+   ]
+  },
+  {
+   "id": "fr0291",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le père de Karim est chauffeur. La sœur de Karim est vendeuse."
+    }
+   ]
+  },
+  {
+   "id": "fr0292",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Trente, quarante, cinquante, soixante."
+    }
+   ]
+  },
+  {
+   "id": "fr0293",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Zéro cinq, trente-six, quarante-neuf, vingt-deux, cinquante-trois."
+    }
+   ]
+  },
+  {
+   "id": "fr0294",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis étudiante en informatique."
+    }
+   ]
+  },
+  {
+   "id": "fr0295",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'habite à Lyon, en France."
+    }
+   ]
+  },
+  {
+   "id": "fr0296",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Qu'est-ce que vous faites ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0297",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai vingt-quatre ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0298",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Qu'est-ce que vous faites ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0299",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'heure",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0300",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "midi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0301",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "demie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0302",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le quart",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0303",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "moins",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0304",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le matin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0305",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'après-midi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0306",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le soir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0307",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la nuit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0308",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "aujourd'hui",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0309",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "se lever",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0310",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "se coucher",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0311",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "aller",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0312",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le petit-déjeuner",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0313",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le déjeuner",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0314",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le dîner",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0315",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "manger",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0316",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "commencer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0317",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "soixante-dix",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0318",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "quatre-vingts",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0319",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "quatre-vingt-dix",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0320",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cent",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0321",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quelle heure est-il ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0322",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il est huit heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr0323",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il est neuf heures moins le quart."
+    }
+   ]
+  },
+  {
+   "id": "fr0324",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je me lève à six heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr0325",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous allons au travail à huit heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0326",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Claire parle aux enfants."
+    }
+   ]
+  },
+  {
+   "id": "fr0327",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Soixante-dix, soixante et onze, soixante-douze."
+    }
+   ]
+  },
+  {
+   "id": "fr0328",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quatre-vingts, quatre-vingt-un, quatre-vingt-dix."
+    }
+   ]
+  },
+  {
+   "id": "fr0329",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Mon père a soixante-dix ans."
+    }
+   ]
+  },
+  {
+   "id": "fr0330",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal, vous vous levez à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0331",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je me lève à six heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr0332",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et vous commencez à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0333",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je vais au travail à huit heures. Je commence à neuf heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0334",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous déjeunez à midi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0335",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, je mange à midi et demi."
+    }
+   ]
+  },
+  {
+   "id": "fr0336",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et le soir ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0337",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je dîne à huit heures et je me couche à onze heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0338",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et le matin, vous mangez ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0339",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, le petit-déjeuner, à sept heures moins le quart."
+    }
+   ]
+  },
+  {
+   "id": "fr0340",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et aujourd'hui, vous travaillez ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0341",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, aujourd'hui je ne travaille pas."
+    }
+   ]
+  },
+  {
+   "id": "fr0342",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Ayesha, tu te lèves à quelle heure ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0343",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je me lève à sept heures. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0344",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Moi, à sept heures et demie. Et tu vas à l'université à quelle heure ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0345",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "À huit heures et quart. Je commence à neuf heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0346",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Tu manges à l'université ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0347",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, je déjeune à l'université à midi."
+    }
+   ]
+  },
+  {
+   "id": "fr0348",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Il est quelle heure ?",
+     "pitch": "+50Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0349",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Il est six heures moins le quart."
+    }
+   ]
+  },
+  {
+   "id": "fr0350",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Et tu te couches à quelle heure ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0351",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "À onze heures. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0352",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "À neuf heures.",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0353",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il est huit heures et quart."
+    }
+   ]
+  },
+  {
+   "id": "fr0354",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Il est neuf heures moins le quart."
+    }
+   ]
+  },
+  {
+   "id": "fr0355",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Soixante-dix, quatre-vingts, quatre-vingt-dix, cent."
+    }
+   ]
+  },
+  {
+   "id": "fr0356",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Quatre-vingt-dix-sept.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0357",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je me lève à sept heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0358",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quelle heure est-il ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0359",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je vais au travail à huit heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr0360",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le soir, je dîne à huit heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0361",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour ! Vous vous levez à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0362",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "lundi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0363",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "mardi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0364",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "mercredi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0365",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "jeudi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0366",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "vendredi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0367",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "samedi",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0368",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dimanche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0369",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "janvier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0370",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "février",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0371",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "mars",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0372",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "avril",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0373",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "mai",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0374",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "juin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0375",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "juillet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0376",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "août",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0377",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "septembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0378",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "octobre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0379",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "novembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0380",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "décembre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0381",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la semaine",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0382",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le mois",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0383",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'année",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0384",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'anniversaire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0385",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "premier, première",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0386",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "chaud",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0387",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "froid",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0388",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "beau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0389",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "pleuvoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0390",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le printemps",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0391",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'été",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0392",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'automne",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0393",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'hiver",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0394",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le jour",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0395",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je travaille du lundi au vendredi."
+    }
+   ]
+  },
+  {
+   "id": "fr0396",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je ne travaille pas le dimanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0397",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous sommes quel jour ? Nous sommes jeudi."
+    }
+   ]
+  },
+  {
+   "id": "fr0398",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Mon anniversaire, c'est le quatorze août."
+    }
+   ]
+  },
+  {
+   "id": "fr0399",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le premier mai, je ne travaille pas."
+    }
+   ]
+  },
+  {
+   "id": "fr0400",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Au printemps et en été."
+    }
+   ]
+  },
+  {
+   "id": "fr0401",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "En hiver, il fait froid."
+    }
+   ]
+  },
+  {
+   "id": "fr0402",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Aujourd'hui, il pleut."
+    }
+   ]
+  },
+  {
+   "id": "fr0403",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "En août, il fait chaud à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0404",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ayesha, votre anniversaire, c'est quel jour ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0405",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "C'est le quatorze août."
+    }
+   ]
+  },
+  {
+   "id": "fr0406",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "En août ! En été ! Il fait chaud à Lahore en août ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0407",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, il fait chaud. Et il pleut aussi."
+    }
+   ]
+  },
+  {
+   "id": "fr0408",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "À Lyon, en août, il fait beau.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0409",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et votre anniversaire, madame ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0410",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est le premier février. En hiver ! Il fait froid."
+    }
+   ]
+  },
+  {
+   "id": "fr0411",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et Léa ?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0412",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Léa ? C'est le dix avril, au printemps."
+    }
+   ]
+  },
+  {
+   "id": "fr0413",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Le printemps, c'est beau !"
+    }
+   ]
+  },
+  {
+   "id": "fr0414",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Bilal, nous sommes quel jour ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0415",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Nous sommes vendredi, le dix juillet."
+    }
+   ]
+  },
+  {
+   "id": "fr0416",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et le quatorze juillet, tu travailles ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0417",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, je ne travaille pas. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0418",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Moi, je travaille le matin."
+    }
+   ]
+  },
+  {
+   "id": "fr0419",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Et le jour de l'Aïd, tu travailles ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0420",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Non, je ne travaille pas. Je vais à Casablanca. Mes parents habitent à Casablanca."
+    }
+   ]
+  },
+  {
+   "id": "fr0421",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Il fait beau à Casablanca ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0422",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Oui, il fait beau et il fait chaud. Il ne pleut pas !"
+    }
+   ]
+  },
+  {
+   "id": "fr0423",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "À Lyon, il pleut aujourd'hui !"
+    }
+   ]
+  },
+  {
+   "id": "fr0424",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous sommes mercredi."
+    }
+   ]
+  },
+  {
+   "id": "fr0425",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le quatorze juillet."
+    }
+   ]
+  },
+  {
+   "id": "fr0426",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Mon anniversaire, c'est le quatorze août."
+    }
+   ]
+  },
+  {
+   "id": "fr0427",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous sommes quel jour ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0428",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "En hiver, il fait froid."
+    }
+   ]
+  },
+  {
+   "id": "fr0429",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je travaille du lundi au vendredi."
+    }
+   ]
+  },
+  {
+   "id": "fr0430",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour ! Votre anniversaire, c'est quel jour ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0431",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la ville",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0432",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la rue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0433",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la gare",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0434",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la pharmacie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0435",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la banque",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0436",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la poste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0437",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la mosquée",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0438",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le supermarché",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0439",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'hôpital",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0440",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le parc",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0441",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "y",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0442",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "à côté de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0443",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "en face de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0444",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "près de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0445",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "loin de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0446",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "tourner",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0447",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "à droite",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0448",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "à gauche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0449",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "tout",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0450",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "droit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0451",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "continuer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0452",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a une pharmacie à côté de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0453",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a des enfants au parc."
+    }
+   ]
+  },
+  {
+   "id": "fr0454",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il n'y a pas de banque près du parc."
+    }
+   ]
+  },
+  {
+   "id": "fr0455",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La banque est en face de la poste."
+    }
+   ]
+  },
+  {
+   "id": "fr0456",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La mosquée est près du parc."
+    }
+   ]
+  },
+  {
+   "id": "fr0457",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "L'hôpital n'est pas loin de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0458",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Allez tout droit."
+    }
+   ]
+  },
+  {
+   "id": "fr0459",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Tournez à gauche."
+    }
+   ]
+  },
+  {
+   "id": "fr0460",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Continuez tout droit, et tournez à droite."
+    }
+   ]
+  },
+  {
+   "id": "fr0461",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Excusez-moi, madame. La pharmacie, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0462",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "La pharmacie ? Allez tout droit, et tournez à gauche."
+    }
+   ]
+  },
+  {
+   "id": "fr0463",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "À gauche ? Et c'est loin ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0464",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Non, ce n'est pas loin. La pharmacie est à côté de la banque."
+    }
+   ]
+  },
+  {
+   "id": "fr0465",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et il y a une poste près de la pharmacie ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0466",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui, la poste est en face de la pharmacie."
+    }
+   ]
+  },
+  {
+   "id": "fr0467",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et un supermarché ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0468",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Il n'y a pas de supermarché près de la pharmacie. Le supermarché est près de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0469",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci, madame !"
+    }
+   ]
+  },
+  {
+   "id": "fr0470",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Au revoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0471",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Bilal, tu habites où ? Près de la gare ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0472",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui. J'habite rue Victor-Hugo, à côté du parc.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0473",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Il y a une mosquée près de la gare ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0474",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, il y a une mosquée près de la gare, et un supermarché en face."
+    }
+   ]
+  },
+  {
+   "id": "fr0475",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et l'hôpital ? C'est loin ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0476",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non. L'hôpital est près de l'université d'Ayesha."
+    }
+   ]
+  },
+  {
+   "id": "fr0477",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et la banque ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0478",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Il n'y a pas de banque près du parc. La banque est en face de la poste."
+    }
+   ]
+  },
+  {
+   "id": "fr0479",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Tu vas à la mosquée le vendredi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0480",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, le vendredi, à une heure. Et toi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0481",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Moi aussi. La mosquée n'est pas loin de l'entreprise."
+    }
+   ]
+  },
+  {
+   "id": "fr0482",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La banque est à côté de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0483",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Tournez à droite."
+    }
+   ]
+  },
+  {
+   "id": "fr0786",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a un supermarché près de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0485",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Excusez-moi, la gare, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0486",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Allez tout droit, et tournez à droite."
+    }
+   ]
+  },
+  {
+   "id": "fr0487",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a une pharmacie près de la poste."
+    }
+   ]
+  },
+  {
+   "id": "fr0488",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La banque est en face du parc."
+    }
+   ]
+  },
+  {
+   "id": "fr0489",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Vous allez où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0490",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "prendre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0491",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le bus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0492",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le métro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0493",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le train",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0494",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la voiture",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0495",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le pied",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0496",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le vélo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0497",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le ticket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0498",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le billet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0499",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'arrêt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0500",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "quand",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0501",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "combien",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0502",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la minute",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0503",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "partir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0504",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "arriver",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0505",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'aller-retour",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0506",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je prends le métro le matin."
+    }
+   ]
+  },
+  {
+   "id": "fr0507",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous prenez le bus ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0508",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le train part à huit heures et arrive à dix heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0509",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je vais au travail en voiture."
+    }
+   ]
+  },
+  {
+   "id": "fr0787",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Claire va à la gare à pied."
+    }
+   ]
+  },
+  {
+   "id": "fr0511",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Karim va au travail à vélo.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0512",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Est-ce que vous prenez le bus ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0513",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quand est-ce que le train part ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0514",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Combien de temps, en métro ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0515",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonjour, monsieur. Est-ce que le métro va à l'université ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0516",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Oui, madame. Le métro va à l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0517",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "C'est combien de temps, en métro ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0518",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Vingt minutes."
+    }
+   ]
+  },
+  {
+   "id": "fr0519",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et en bus ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0520",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "En bus, c'est quarante minutes. Et à pied, c'est une heure !"
+    }
+   ]
+  },
+  {
+   "id": "fr0521",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je prends le métro. Dix tickets, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0522",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Dix tickets. Voilà, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0523",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci. Et l'arrêt de bus, il est où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0524",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "L'arrêt de bus est en face de la gare."
+    }
+   ]
+  },
+  {
+   "id": "fr0525",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci, monsieur. Au revoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0526",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Bonjour, monsieur. Un aller-retour pour Paris, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0527",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Pour quand ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0528",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Pour samedi."
+    }
+   ]
+  },
+  {
+   "id": "fr0529",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Samedi, il y a un train à huit heures et un train à dix heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0530",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le train de huit heures arrive à Paris à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0531",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Il arrive à dix heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0532",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Et dimanche, le train pour Lyon part quand ?",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0533",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Il part à dix-huit heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0534",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Samedi à huit heures et dimanche à dix-huit heures, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0535",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Voilà votre billet, monsieur."
+    }
+   ]
+  },
+  {
+   "id": "fr0536",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Merci, monsieur. Au revoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0788",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Karim va au travail à vélo.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0538",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le train part à neuf heures et arrive à onze heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0539",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "En métro, c'est vingt minutes."
+    }
+   ]
+  },
+  {
+   "id": "fr0540",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Un aller-retour pour Paris, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0541",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le train part à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0542",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je prends le métro le matin."
+    }
+   ]
+  },
+  {
+   "id": "fr0543",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je vais au travail à pied."
+    }
+   ]
+  },
+  {
+   "id": "fr0544",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour ! Vous allez où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0545",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "je voudrais",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0546",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "ça",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0547",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "coûter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0548",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le pain",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0549",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le riz",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0550",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la viande",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0551",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le poulet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0552",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'agneau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0553",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le poisson",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0554",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le légume",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0555",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le fruit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0556",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la pomme",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0557",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la tomate",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0558",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'oignon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0559",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le lait",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0560",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'eau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0561",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'œuf",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0562",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "halal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0563",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le kilo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0564",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la bouteille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0565",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'euro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0566",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le centime",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0567",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la boucherie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0568",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "un peu de",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0569",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais du pain et de la viande."
+    }
+   ]
+  },
+  {
+   "id": "fr0570",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez de l'eau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0571",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je n'ai pas d'œufs."
+    }
+   ]
+  },
+  {
+   "id": "fr0572",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un kilo de pommes, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0573",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ça coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0574",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ça fait quatre euros cinquante."
+    }
+   ]
+  },
+  {
+   "id": "fr0575",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Un kilo de tomates, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0576",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Une bouteille d'eau et une bouteille de lait."
+    }
+   ]
+  },
+  {
+   "id": "fr0577",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un peu de riz."
+    }
+   ]
+  },
+  {
+   "id": "fr0578",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Bonjour, monsieur. La viande est halal ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0579",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Oui, monsieur, tout est halal."
+    }
+   ]
+  },
+  {
+   "id": "fr0580",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je voudrais un kilo d'agneau, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0581",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Un kilo d'agneau. Voilà. Et du poulet ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0582",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, un poulet. Ça coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0583",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Le poulet, c'est neuf euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0584",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Et vous avez des œufs ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0585",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Non, je n'ai pas d'œufs. Il y a des œufs au supermarché."
+    }
+   ]
+  },
+  {
+   "id": "fr0586",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Ça fait combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0587",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Ça fait vingt et un euros cinquante."
+    }
+   ]
+  },
+  {
+   "id": "fr0588",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Voilà. Merci, monsieur ! Au revoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0589",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Claire, je voudrais des légumes et des fruits."
+    }
+   ]
+  },
+  {
+   "id": "fr0590",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a des tomates et des oignons, et des pommes aussi."
+    }
+   ]
+  },
+  {
+   "id": "fr0591",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Les tomates, ça coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0592",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Deux euros le kilo. Et les pommes, trois euros cinquante le kilo."
+    }
+   ]
+  },
+  {
+   "id": "fr0593",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je voudrais un kilo de tomates et un kilo d'oignons."
+    }
+   ]
+  },
+  {
+   "id": "fr0594",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et du pain ? Et du lait ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0595",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, du pain et une bouteille de lait. Et de l'eau aussi."
+    }
+   ]
+  },
+  {
+   "id": "fr0596",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et du poisson ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0597",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non, pas de poisson aujourd'hui. Un peu de riz, et c'est tout."
+    }
+   ]
+  },
+  {
+   "id": "fr0598",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et le poulet ? Il y a une boucherie halal en face.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0599",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ça coûte quatre euros cinquante."
+    }
+   ]
+  },
+  {
+   "id": "fr0600",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je voudrais un kilo de pommes."
+    }
+   ]
+  },
+  {
+   "id": "fr0601",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un kilo de tomates, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0602",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La viande est halal ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0603",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ça coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0604",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais du pain et une bouteille d'eau."
+    }
+   ]
+  },
+  {
+   "id": "fr0605",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour ! Ça va ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0606",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le café",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0607",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le thé",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0608",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le jus",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0609",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le sucre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0610",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la salade",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0611",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le menu",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0612",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'addition",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0613",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "boire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0614",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le porc",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0615",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'alcool",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0616",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "sans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0617",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "avec",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0618",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "vouloir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0619",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "pouvoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0620",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le serveur, la serveuse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0621",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le plat",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0622",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le dessert",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0623",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je bois du thé le matin."
+    }
+   ]
+  },
+  {
+   "id": "fr0624",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous buvez un café ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0625",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous mangeons une salade à midi."
+    }
+   ]
+  },
+  {
+   "id": "fr0626",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je ne mange pas de porc."
+    }
+   ]
+  },
+  {
+   "id": "fr0627",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je ne bois pas d'alcool."
+    }
+   ]
+  },
+  {
+   "id": "fr0628",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ce n'est pas du porc, c'est du poulet."
+    }
+   ]
+  },
+  {
+   "id": "fr0629",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous voulez un dessert ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0630",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Est-ce que je peux avoir l'addition ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0631",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous pouvons manger à midi."
+    }
+   ]
+  },
+  {
+   "id": "fr0632",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour ! Vous voulez le menu ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0633",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, merci. Le plat du jour, c'est du porc ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0634",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Non, monsieur, c'est du poulet avec une salade."
+    }
+   ]
+  },
+  {
+   "id": "fr0635",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et le dessert ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0636",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Le dessert, c'est une salade de fruits."
+    }
+   ]
+  },
+  {
+   "id": "fr0637",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Deux menus, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0638",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Et pour boire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0639",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Un jus de pomme, s'il vous plaît. Je ne bois pas d'alcool."
+    }
+   ]
+  },
+  {
+   "id": "fr0640",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Et pour moi, de l'eau, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0641",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Oui, monsieur."
+    }
+   ]
+  },
+  {
+   "id": "fr0642",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Est-ce que nous pouvons avoir l'addition, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0643",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Oui, monsieur. Voilà l'addition."
+    }
+   ]
+  },
+  {
+   "id": "fr0644",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Qu'est-ce que vous voulez boire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0645",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Un thé sans sucre, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0646",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et pour moi, un café."
+    }
+   ]
+  },
+  {
+   "id": "fr0647",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Avec du sucre ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0648",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Oui, avec du sucre, merci. Ayesha, vous voulez manger ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0649",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. Est-ce que je peux avoir une salade ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0650",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui. Avec du poulet ou avec des œufs ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0651",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Avec des œufs, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0652",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et un dessert ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0653",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non, merci. Je commence à l'université à deux heures."
+    }
+   ]
+  },
+  {
+   "id": "fr0654",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "L'addition, s'il vous plaît !"
+    }
+   ]
+  },
+  {
+   "id": "fr0655",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Voilà, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0656",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Un thé sans sucre, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0657",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je ne bois pas d'alcool."
+    }
+   ]
+  },
+  {
+   "id": "fr0658",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Un thé sans sucre, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0659",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je ne mange pas de porc."
+    }
+   ]
+  },
+  {
+   "id": "fr0660",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Est-ce que je peux avoir l'addition ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0661",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le plat du jour, c'est du poulet ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0662",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour ! Vous voulez le menu ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0663",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le pantalon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0664",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la chemise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0665",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la robe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0666",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la veste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0667",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la chaussure",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0668",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le manteau",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0669",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le foulard",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0670",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la taille",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0671",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "blanc, blanche",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0672",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "noir, noire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0673",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "rouge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0674",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "bleu, bleue",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0675",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "vert, verte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0676",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cher, chère",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0677",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "trop",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0678",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "très",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0679",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "ce, cet",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0680",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cette",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0681",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "ces",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0682",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le magasin",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0683",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "essayer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0684",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais une chemise blanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0685",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le manteau est noir et la veste est noire."
+    }
+   ]
+  },
+  {
+   "id": "fr0686",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Les chaussures sont rouges."
+    }
+   ]
+  },
+  {
+   "id": "fr0687",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je peux essayer ce manteau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0688",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cette veste est bleue."
+    }
+   ]
+  },
+  {
+   "id": "fr0689",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cet hiver, je voudrais des chaussures noires."
+    }
+   ]
+  },
+  {
+   "id": "fr0690",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quelle taille ? Trente-huit."
+    }
+   ]
+  },
+  {
+   "id": "fr0691",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cette robe est très belle."
+    }
+   ]
+  },
+  {
+   "id": "fr0692",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ce manteau est trop cher."
+    }
+   ]
+  },
+  {
+   "id": "fr0693",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour, madame !"
+    }
+   ]
+  },
+  {
+   "id": "fr0694",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonjour. Je voudrais un manteau pour l'hiver."
+    }
+   ]
+  },
+  {
+   "id": "fr0695",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Quelle taille ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0696",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Trente-huit."
+    }
+   ]
+  },
+  {
+   "id": "fr0697",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Ce manteau noir ? Ou ce manteau rouge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0698",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je peux essayer ce manteau noir ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0699",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0700",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Il coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0701",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Il coûte quatre-vingt-dix euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0702",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Quatre-vingt-dix euros ! C'est trop cher. Et le manteau rouge ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0703",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Le manteau rouge, c'est soixante euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0704",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je prends le manteau rouge."
+    }
+   ]
+  },
+  {
+   "id": "fr0705",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Bilal, il y a des chemises blanches et des pantalons noirs."
+    }
+   ]
+  },
+  {
+   "id": "fr0706",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je voudrais une chemise blanche pour le travail."
+    }
+   ]
+  },
+  {
+   "id": "fr0707",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Quelle taille ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0708",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Taille quarante."
+    }
+   ]
+  },
+  {
+   "id": "fr0709",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et cette veste bleue ? Elle est très belle."
+    }
+   ]
+  },
+  {
+   "id": "fr0710",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, cette veste est très belle, mais elle est trop chère !"
+    }
+   ]
+  },
+  {
+   "id": "fr0711",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Elle coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0712",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Cent euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0713",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et ces chaussures ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0714",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, merci. J'ai des chaussures."
+    }
+   ]
+  },
+  {
+   "id": "fr0715",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et un foulard pour Sana ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0716",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui ! Un foulard vert, pour Sana."
+    }
+   ]
+  },
+  {
+   "id": "fr0717",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais une robe rouge."
+    }
+   ]
+  },
+  {
+   "id": "fr0718",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Ce manteau coûte quatre-vingts euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0719",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je peux essayer ce manteau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0720",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quelle taille ? Trente-huit."
+    }
+   ]
+  },
+  {
+   "id": "fr0721",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cette veste est trop chère."
+    }
+   ]
+  },
+  {
+   "id": "fr0722",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais une chemise blanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0723",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Vous voulez essayer ce manteau ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0724",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la maison",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0725",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'appartement",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0726",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la chambre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0727",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la cuisine",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0728",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la salle",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0729",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le salon",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0730",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "les toilettes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0731",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le lit",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0732",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la table",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0733",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la chaise",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0734",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la fenêtre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0735",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la porte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0736",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le loyer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0737",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "louer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0738",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "grand, grande",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0739",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "petit, petite",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0740",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "dans",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0741",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "sur",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0742",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "sous",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0743",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'étage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0744",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le / la propriétaire",
+     "say": "Le. La propriétaire.",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0745",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "chercher",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0746",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "chez",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0747",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le lit est sous la fenêtre."
+    }
+   ]
+  },
+  {
+   "id": "fr0748",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a des pommes sur la table."
+    }
+   ]
+  },
+  {
+   "id": "fr0749",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'habite chez mon frère."
+    }
+   ]
+  },
+  {
+   "id": "fr0750",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est un grand appartement."
+    }
+   ]
+  },
+  {
+   "id": "fr0751",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai une petite chambre."
+    }
+   ]
+  },
+  {
+   "id": "fr0752",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La cuisine est grande et le salon est petit."
+    }
+   ]
+  },
+  {
+   "id": "fr0753",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je cherche un appartement près de l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0754",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "L'appartement est au troisième étage."
+    }
+   ]
+  },
+  {
+   "id": "fr0755",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le loyer, c'est combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0756",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonjour, madame. Je cherche un appartement. Vous louez un appartement ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0757",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui, un petit appartement près de l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0758",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Il y a combien de chambres ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0759",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Il y a une chambre, un salon, une cuisine et une salle de bains."
+    }
+   ]
+  },
+  {
+   "id": "fr0760",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "L'appartement est à quel étage ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0761",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Au troisième étage."
+    }
+   ]
+  },
+  {
+   "id": "fr0762",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Le loyer, c'est combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0763",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Le loyer, c'est six cent cinquante euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0764",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et les toilettes sont dans la salle de bains ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0765",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Non, les toilettes sont à côté de la salle de bains."
+    }
+   ]
+  },
+  {
+   "id": "fr0766",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Est-ce que je peux visiter l'appartement samedi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0767",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui, samedi à dix heures. Au revoir, madame."
+    }
+   ]
+  },
+  {
+   "id": "fr0768",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Ayesha, tu habites chez Bilal ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0769",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, j'habite chez mon frère. C'est un grand appartement."
+    }
+   ]
+  },
+  {
+   "id": "fr0770",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Et la chambre, elle est grande ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0771",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Non, ma chambre est petite."
+    }
+   ]
+  },
+  {
+   "id": "fr0772",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Le lit est sous la fenêtre !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0773",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. Et la table est à côté du lit."
+    }
+   ]
+  },
+  {
+   "id": "fr0774",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Qu'est-ce qu'il y a sur la table ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0775",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Il y a des pommes. Tu veux une pomme ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0776",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Oui, merci ! Et la chaise est sous la table.",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0777",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je cherche un petit appartement près de l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0778",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Chez nous, il y a une grande chambre !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0779",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le lit est sous la fenêtre."
+    }
+   ]
+  },
+  {
+   "id": "fr0780",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le loyer, c'est six cent cinquante euros."
+    }
+   ]
+  },
+  {
+   "id": "fr0781",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je cherche un appartement près de l'université."
+    }
+   ]
+  },
+  {
+   "id": "fr0782",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le loyer, c'est combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0783",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a combien de chambres ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0784",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le lit est sous la fenêtre."
+    }
+   ]
+  },
+  {
+   "id": "fr0785",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Vous cherchez un appartement ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0789",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le rendez-vous",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0790",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "malade",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0791",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la tête",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0792",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le ventre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0793",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la gorge",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0794",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le dos",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0795",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la dent",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0796",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le bras",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0797",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la jambe",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0798",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "avoir mal",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0799",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la fièvre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0800",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le médicament",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0801",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'ordonnance",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0802",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la carte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0803",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la faim",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0804",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la soif",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0805",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "fatigué, fatiguée",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0806",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "content, contente",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0807",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "triste",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0808",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "falloir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0809",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "devoir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0810",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai mal à la tête."
+    }
+   ]
+  },
+  {
+   "id": "fr0811",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal a mal au dos."
+    }
+   ]
+  },
+  {
+   "id": "fr0812",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez mal aux dents ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0813",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai faim et j'ai soif."
+    }
+   ]
+  },
+  {
+   "id": "fr0814",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ayesha est fatiguée."
+    }
+   ]
+  },
+  {
+   "id": "fr0815",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Léa est contente, mais Bilal est malade."
+    }
+   ]
+  },
+  {
+   "id": "fr0816",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il faut prendre un rendez-vous."
+    }
+   ]
+  },
+  {
+   "id": "fr0817",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous devez boire de l'eau."
+    }
+   ]
+  },
+  {
+   "id": "fr0818",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je dois aller à la pharmacie."
+    }
+   ]
+  },
+  {
+   "id": "fr0819",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Bonjour, madame. Je voudrais un rendez-vous, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0820",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour. Vous êtes malade ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0821",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui. J'ai mal à la gorge et j'ai de la fièvre."
+    }
+   ]
+  },
+  {
+   "id": "fr0822",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous voulez un rendez-vous quand ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0823",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Aujourd'hui, c'est possible ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0824",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Oui, aujourd'hui à quatre heures et demie, avec le docteur Moreau."
+    }
+   ]
+  },
+  {
+   "id": "fr0825",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci, madame. À quatre heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr1047",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Comment vous appelez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1048",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0828",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous avez votre carte Vitale ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0829",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, j'ai ma carte Vitale. Merci, au revoir !"
+    }
+   ]
+  },
+  {
+   "id": "fr0830",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour, monsieur Khan. Qu'est-ce que vous avez ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0831",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "J'ai mal à la gorge et j'ai de la fièvre."
+    }
+   ]
+  },
+  {
+   "id": "fr0832",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Vous avez mal à la tête aussi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0833",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, un peu. Et je suis très fatigué."
+    }
+   ]
+  },
+  {
+   "id": "fr0834",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Vous avez faim ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0835",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, je n'ai pas faim, mais j'ai soif."
+    }
+   ]
+  },
+  {
+   "id": "fr0836",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Il faut boire de l'eau. Et vous devez prendre ce médicament trois fois par jour."
+    }
+   ]
+  },
+  {
+   "id": "fr0837",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je dois prendre le médicament le matin ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0838",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Le matin, à midi et le soir. Voilà votre ordonnance."
+    }
+   ]
+  },
+  {
+   "id": "fr0839",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Merci, docteur. Je peux travailler lundi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0840",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Non, vous êtes malade. Lundi, pas de travail !"
+    }
+   ]
+  },
+  {
+   "id": "fr0841",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Merci, docteur. Au revoir."
+    }
+   ]
+  },
+  {
+   "id": "fr0842",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai mal à la tête."
+    }
+   ]
+  },
+  {
+   "id": "fr0843",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Vous devez prendre ce médicament trois fois par jour."
+    }
+   ]
+  },
+  {
+   "id": "fr0844",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un rendez-vous, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0845",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai mal à la tête et j'ai de la fièvre."
+    }
+   ]
+  },
+  {
+   "id": "fr0846",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis fatigué."
+    }
+   ]
+  },
+  {
+   "id": "fr0847",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je dois prendre ce médicament trois fois par jour."
+    }
+   ]
+  },
+  {
+   "id": "fr0848",
+   "lines": [
+    {
+     "voice": "fr-CH-FabriceNeural",
+     "text": "Bonjour ! Qu'est-ce que vous avez ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0849",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la préfecture",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0850",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la mairie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0851",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le formulaire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0852",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le nom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0853",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le prénom",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0854",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "la date",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0855",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la naissance",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr1049",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "né, née",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0857",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "l'adresse",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0858",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le numéro",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0859",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le téléphone",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0860",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le passeport",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0861",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le titre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0862",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le séjour",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0863",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le document",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0864",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la photo",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0865",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "signer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0866",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "remplir",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0867",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "ouvert, ouverte",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0868",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "fermé, fermée",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0869",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le dossier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0870",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis née à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0871",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal est né le trois mai."
+    }
+   ]
+  },
+  {
+   "id": "fr0872",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Votre date de naissance, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0873",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous remplissez le formulaire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0874",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Signez ici, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "id": "fr0875",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Est-ce que je peux avoir un formulaire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1050",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il faut deux photos."
+    }
+   ]
+  },
+  {
+   "id": "fr0876",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La pharmacie est ouverte aujourd'hui."
+    }
+   ]
+  },
+  {
+   "id": "fr0877",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le magasin est fermé le dimanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0878",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Les magasins sont ouverts le samedi."
+    }
+   ]
+  },
+  {
+   "id": "fr0879",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour, monsieur. Vous avez un rendez-vous ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0880",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, à dix heures. C'est pour mon titre de séjour."
+    }
+   ]
+  },
+  {
+   "id": "fr0881",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Votre nom, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0882",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Khan. K, H, A, N."
+    }
+   ]
+  },
+  {
+   "id": "fr0883",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Et votre prénom ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0884",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Bilal. B, I, L, A, L."
+    }
+   ]
+  },
+  {
+   "id": "fr0885",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Votre date de naissance ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0886",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le trois mai mille neuf cent quatre-vingt-quinze."
+    }
+   ]
+  },
+  {
+   "id": "fr0887",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous êtes né où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0888",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je suis né à Lahore, au Pakistan."
+    }
+   ]
+  },
+  {
+   "id": "fr0889",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Vous avez votre passeport et deux photos ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0890",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, voilà mon passeport, les photos et mon dossier."
+    }
+   ]
+  },
+  {
+   "id": "fr0891",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Claire, je dois remplir ce formulaire pour la mairie."
+    }
+   ]
+  },
+  {
+   "id": "fr0892",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Oui. Ici, c'est votre nom, et ici, votre prénom."
+    }
+   ]
+  },
+  {
+   "id": "fr0893",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Et la date de naissance ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0894",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Votre anniversaire, c'est le quatorze août ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0895",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, je suis née le quatorze août, à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0896",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et ici, votre adresse."
+    }
+   ]
+  },
+  {
+   "id": "fr0897",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "J'habite chez Bilal, rue Victor-Hugo, à Lyon."
+    }
+   ]
+  },
+  {
+   "id": "fr0898",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et votre numéro de téléphone ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0899",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Zéro six, trente-neuf, quatre-vingt-dix-huit, quarante et un, vingt-sept."
+    }
+   ]
+  },
+  {
+   "id": "fr0900",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Voilà. Et ici, vous signez."
+    }
+   ]
+  },
+  {
+   "id": "fr0901",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "La mairie est ouverte aujourd'hui ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0902",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Non, aujourd'hui, c'est dimanche. Elle est fermée."
+    }
+   ]
+  },
+  {
+   "id": "fr0903",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La mairie est fermée le dimanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0904",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Elle est née le quatorze août."
+    }
+   ]
+  },
+  {
+   "id": "fr0905",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je m'appelle Ayesha Khan. K, H, A, N."
+    }
+   ]
+  },
+  {
+   "id": "fr0906",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis née le quatorze août, à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr0907",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un rendez-vous pour mon titre de séjour."
+    }
+   ]
+  },
+  {
+   "id": "fr0908",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Est-ce que je peux avoir un formulaire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0909",
+   "lines": [
+    {
+     "voice": "fr-BE-CharlineNeural",
+     "text": "Bonjour ! Votre nom, s'il vous plaît ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0910",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "aimer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0911",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "adorer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0912",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "détester",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0913",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "jouer",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0914",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le cricket",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0915",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le football",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0916",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le sport",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0917",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "lire",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0918",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le livre",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0919",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la musique",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0920",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le cinéma",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0921",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cuisiner",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0922",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "regarder",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0923",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la télévision",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0924",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "le week-end",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0925",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'ami, l'amie",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0926",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "ensemble",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0927",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "on",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0928",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "demain",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0929",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "ton, ta, tes",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0930",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'aime le cricket."
+    }
+   ]
+  },
+  {
+   "id": "fr0931",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Léa adore lire."
+    }
+   ]
+  },
+  {
+   "id": "fr0932",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je n'aime pas regarder la télévision."
+    }
+   ]
+  },
+  {
+   "id": "fr0933",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal joue au cricket avec Karim."
+    }
+   ]
+  },
+  {
+   "id": "fr0934",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Tu fais du sport le samedi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0935",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "C'est ton livre ? Et ta musique ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0936",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Demain, je vais jouer au football."
+    }
+   ]
+  },
+  {
+   "id": "fr0937",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Ce week-end, on va au cinéma ensemble."
+    }
+   ]
+  },
+  {
+   "id": "fr0938",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Samedi, nous allons cuisiner."
+    }
+   ]
+  },
+  {
+   "id": "fr0939",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Salut Bilal ! Samedi, on va jouer au cricket au parc. Tu viens ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0940",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, j'adore le cricket ! On joue à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0941",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "À dix heures, avec mes amis pakistanais."
+    }
+   ]
+  },
+  {
+   "id": "fr0942",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Et l'après-midi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0943",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "L'après-midi, on va manger ensemble chez moi. Je vais cuisiner !"
+    }
+   ]
+  },
+  {
+   "id": "fr0944",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Tu aimes cuisiner ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0945",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Oui, j'adore ça. Et toi, qu'est-ce que tu aimes faire le week-end ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0946",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "J'aime lire. Je lis un livre sur Lyon."
+    }
+   ]
+  },
+  {
+   "id": "fr0947",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Tu aimes regarder le football à la télévision ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0948",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, je n'aime pas la télévision. J'aime jouer au football."
+    }
+   ]
+  },
+  {
+   "id": "fr0949",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et demain, qu'est-ce que tu vas faire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0950",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Demain, je vais travailler. Samedi, à dix heures, au parc !"
+    }
+   ]
+  },
+  {
+   "id": "fr0951",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Léa, tu aimes lire ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0952",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Oui, j'adore les livres ! Mais je déteste le sport.",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0953",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Tu n'aimes pas le football ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0954",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Non. J'aime la musique et le cinéma.",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0955",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Moi aussi, j'aime le cinéma. On va au cinéma ensemble samedi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0956",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Oui ! Avec ma mère ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0957",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, avec ta mère."
+    }
+   ]
+  },
+  {
+   "id": "fr0958",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Et demain, qu'est-ce que tu vas faire ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0959",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Demain, je vais cuisiner avec Bilal. On va manger du riz et du poulet."
+    }
+   ]
+  },
+  {
+   "id": "fr0960",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Tu aimes cuisiner ?",
+     "pitch": "+50Hz",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0961",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, j'adore ça ! Et toi, tu aimes regarder la télévision ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0962",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Oui, le week-end, avec ma mère.",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr0963",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Demain, je vais jouer au football."
+    }
+   ]
+  },
+  {
+   "id": "fr0964",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "J'aime la musique, mais je déteste le sport."
+    }
+   ]
+  },
+  {
+   "id": "fr0965",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'aime lire et j'adore le cricket."
+    }
+   ]
+  },
+  {
+   "id": "fr0966",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je n'aime pas regarder la télévision."
+    }
+   ]
+  },
+  {
+   "id": "fr0967",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Samedi, on va jouer au football. Tu viens ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0968",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Demain, je vais cuisiner avec mes amis."
+    }
+   ]
+  },
+  {
+   "id": "fr0969",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Salut ! Qu'est-ce que tu aimes faire le week-end ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0970",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "hier",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0971",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "dernier, dernière",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0972",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le message",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0973",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "postale",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0974",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cher, Chère",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0975",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "cordialement",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0976",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "bientôt",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0977",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "bisous",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0978",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "visiter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0979",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "voyager",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0980",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "la fête",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0981",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "l'Aïd",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0982",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "le mariage",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0983",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "inviter",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0984",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "beaucoup",
+     "rate": "-20%"
+    }
+   ]
+  },
+  {
+   "id": "fr0985",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Hier, j'ai mangé chez Claire.",
+     "rate": "-10%"
+    }
+   ]
+  },
+  {
+   "id": "fr0986",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous avons visité la ville."
+    }
+   ]
+  },
+  {
+   "id": "fr0987",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je n'ai pas travaillé samedi."
+    }
+   ]
+  },
+  {
+   "id": "fr0988",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je suis allée à Paris avec Bilal."
+    }
+   ]
+  },
+  {
+   "id": "fr0989",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal est arrivé à Lyon dimanche."
+    }
+   ]
+  },
+  {
+   "id": "fr0990",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Nous sommes partis samedi matin."
+    }
+   ]
+  },
+  {
+   "id": "fr0991",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Chère Claire, merci beaucoup pour le livre."
+    }
+   ]
+  },
+  {
+   "id": "fr0992",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Cher Karim, à bientôt !"
+    }
+   ]
+  },
+  {
+   "id": "fr0993",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "La semaine dernière, j'ai voyagé."
+    }
+   ]
+  },
+  {
+   "id": "fr0994",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0995",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Je suis allée à Paris avec Bilal."
+    }
+   ]
+  },
+  {
+   "id": "fr0996",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "À Paris ! Vous êtes partis quand ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0997",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Nous sommes partis samedi matin, en train."
+    }
+   ]
+  },
+  {
+   "id": "fr0998",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Qu'est-ce que vous avez visité ?"
+    }
+   ]
+  },
+  {
+   "id": "fr0999",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Nous avons visité la ville et nous avons mangé chez des amis de Bilal."
+    }
+   ]
+  },
+  {
+   "id": "fr1000",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous avez pris des photos ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1001",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, beaucoup de photos ! Dimanche, nous sommes arrivés à Lyon à neuf heures du soir."
+    }
+   ]
+  },
+  {
+   "id": "fr1002",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous êtes fatiguée ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1003",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Oui, un peu. Mais j'ai beaucoup aimé Paris !"
+    }
+   ]
+  },
+  {
+   "id": "fr1004",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Moi, je n'ai pas voyagé. J'ai cuisiné avec Léa."
+    }
+   ]
+  },
+  {
+   "id": "fr1005",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Salut Karim ! Merci beaucoup pour l'invitation au mariage."
+    }
+   ]
+  },
+  {
+   "id": "fr1006",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Tu as aimé la fête ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1007",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, beaucoup ! J'ai beaucoup mangé et j'ai beaucoup parlé."
+    }
+   ]
+  },
+  {
+   "id": "fr1008",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Tu es arrivé à quelle heure ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1009",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je suis arrivé à sept heures et je suis parti à onze heures."
+    }
+   ]
+  },
+  {
+   "id": "fr1010",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et Ayesha ? Elle est allée à la fête aussi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1011",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, elle n'est pas allée à la fête. Elle a étudié."
+    }
+   ]
+  },
+  {
+   "id": "fr1012",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et pour l'Aïd, tu vas voyager ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1013",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, je vais voyager au Pakistan, à Lahore. Ma femme Sana est à Lahore."
+    }
+   ]
+  },
+  {
+   "id": "fr1014",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "C'est une grande fête, l'Aïd !"
+    }
+   ]
+  },
+  {
+   "id": "fr1015",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui ! Et toi, tu vas voyager aussi ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1016",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Non, je vais travailler. À bientôt, Bilal !"
+    }
+   ]
+  },
+  {
+   "id": "fr1017",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Hier, j'ai travaillé à la maison."
+    }
+   ]
+  },
+  {
+   "id": "fr1018",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Le week-end dernier, nous sommes allés à Paris."
+    }
+   ]
+  },
+  {
+   "id": "fr1019",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le week-end dernier, je suis allé à Paris."
+    }
+   ]
+  },
+  {
+   "id": "fr1020",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai visité la ville et j'ai pris des photos."
+    }
+   ]
+  },
+  {
+   "id": "fr1021",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Merci beaucoup pour l'invitation !"
+    }
+   ]
+  },
+  {
+   "id": "fr1022",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Chère Claire, à bientôt !"
+    }
+   ]
+  },
+  {
+   "id": "fr1023",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour ! Qu'est-ce que vous avez fait le week-end dernier ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1024",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour, Ayesha ! Bonjour, Bilal ! Bonjour, Karim !"
+    }
+   ]
+  },
+  {
+   "id": "fr1025",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Salut ! On mange ensemble aujourd'hui !",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr1026",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "Merci pour l'invitation, Claire."
+    }
+   ]
+  },
+  {
+   "id": "fr1027",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Il y a du riz, du poulet halal et une salade. Il n'y a pas de porc."
+    }
+   ]
+  },
+  {
+   "id": "fr1028",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Merci, Claire ! Bilal, ça va ? Tu n'es pas malade ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1029",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Non, ça va. Lundi, j'ai pris un médicament et je n'ai pas travaillé."
+    }
+   ]
+  },
+  {
+   "id": "fr1030",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Et la préfecture, Bilal ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1031",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "J'ai un rendez-vous jeudi, à dix heures. J'ai mon dossier et mes photos."
+    }
+   ]
+  },
+  {
+   "id": "fr1032",
+   "lines": [
+    {
+     "voice": "fr-FR-EloiseNeural",
+     "text": "Ayesha, qu'est-ce que tu as fait cette semaine ?",
+     "pitch": "+50Hz"
+    }
+   ]
+  },
+  {
+   "id": "fr1033",
+   "lines": [
+    {
+     "voice": "fr-CH-ArianeNeural",
+     "text": "J'ai étudié, j'ai visité un appartement et je suis allée à la boucherie avec ta mère."
+    }
+   ]
+  },
+  {
+   "id": "fr1034",
+   "lines": [
+    {
+     "voice": "fr-BE-GerardNeural",
+     "text": "Et demain, on va jouer au cricket au parc ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1035",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Oui, à dix heures ! Merci, Claire, à bientôt !"
+    }
+   ]
+  },
+  {
+   "id": "fr1036",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bilal travaille dans une entreprise d'informatique."
+    }
+   ]
+  },
+  {
+   "id": "fr1037",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je me lève à six heures et demie."
+    }
+   ]
+  },
+  {
+   "id": "fr1038",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je m'appelle Ayesha. Je suis pakistanaise et j'habite à Lyon."
+    }
+   ]
+  },
+  {
+   "id": "fr1039",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Vous habitez où ? Vous travaillez où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1040",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Je voudrais un kilo de tomates, s'il vous plaît. Ça coûte combien ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1041",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "J'ai mal à la tête. Je voudrais un rendez-vous."
+    }
+   ]
+  },
+  {
+   "id": "fr1042",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Le week-end dernier, je suis allée à Paris."
+    }
+   ]
+  },
+  {
+   "id": "fr1043",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Bonjour ! Comment vous appelez-vous et vous êtes d'où ?"
+    }
+   ]
+  },
+  {
+   "id": "fr1044",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Je m'appelle Bilal. J'habite à Lyon."
+    }
+   ]
+  },
+  {
+   "id": "fr1045",
+   "lines": [
+    {
+     "voice": "fr-FR-DeniseNeural",
+     "text": "Quand j'étais étudiante, je travaillais dans un café."
+    }
+   ]
+  },
+  {
+   "id": "fr1046",
+   "lines": [
+    {
+     "voice": "fr-FR-HenriNeural",
+     "text": "Si j'avais plus de temps, je prendrais des cours de français le soir."
+    }
+   ]
+  }
+ ]
+}

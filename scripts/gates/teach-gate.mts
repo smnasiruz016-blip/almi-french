@@ -34,8 +34,9 @@ const world = async () => ({
   served: JSON.parse(JSON.stringify((await load("src/lib/teach/product.ts"))?.LESSONS?.lessons ?? [])) as Mod[], // the real lessons, also when a plant swaps the bundle
   clips: existsSync(join(ROOT, "scripts/teach/audio/jobs.json")) ? (JSON.parse(readFileSync(join(ROOT, "scripts/teach/audio/jobs.json"), "utf8")).jobs as Mod[]) : null,
   clip: (f: string) => existsSync(join(ROOT, "public/teach/audio", f)),
+  // (a clip that waits for the owner's ear is named, with its file, in scripts/audio/owner-listens.json: 15 at most)
   // what the ear check really heard: a clip counts only with its own report, for this very file and this very text
-  heard: ((): ((id: string, a: Mod) => boolean) => { const p = join(ROOT, "scripts/teach/audio/ear-check.json"), r = existsSync(p) ? (JSON.parse(readFileSync(p, "utf8")).clips as Record<string, Mod>) : {}; return (id, a) => { const c = r[id], f = join(ROOT, "public/teach/audio", a.file); return !!c?.pass && c.lines[0].text === a.text && existsSync(f) && createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 16) === c.sha; }; })(),
+  heard: ((): ((id: string, a: Mod) => boolean) => { const p = join(ROOT, "scripts/teach/audio/ear-check.json"), r = existsSync(p) ? (JSON.parse(readFileSync(p, "utf8")).clips as Record<string, Mod>) : {}; const o = join(ROOT, "scripts/audio/owner-listens.json"), own = existsSync(o) ? (JSON.parse(readFileSync(o, "utf8")).clips as Record<string, Mod>) : {}; if (Object.keys(own).length > 15) return () => false; return (id, a) => { const c = r[id], f = join(ROOT, "public/teach/audio", a.file); return !!c && (c.pass || (own[id]?.sha === c.sha && own[id].text === a.text && c.lengthOk)) && c.lines[0].text === a.text && existsSync(f) && createHash("sha256").update(readFileSync(f)).digest("hex").slice(0, 16) === c.sha; }; })(),
   // the cap's store with the same rule as the SQL in store.ts: test and add in ONE step
   store: () => { const d = new Map<string, { turns: number; units: number }>(); return {
     d, async reserve(u: string, day: string, units: number, maxT: number, maxU: number) { const r = d.get(u + day) ?? { turns: 0, units: 0 }; if (r.turns + 1 > maxT || r.units + units > maxU) return false; d.set(u + day, { turns: r.turns + 1, units: r.units + units }); return true; },
@@ -268,7 +269,7 @@ const PLANTS: [string, string, (w: World) => void][] = [
   ["lessons without a pack version", "content", (w) => { w.bundle = { ...withClips(good()), packVersion: null }; }],
   ["author and checker are the same", "content", (w) => { const b = withClips(good()); b.lessons[0].provenance.verifiedBy = b.lessons[0].provenance.author; w.bundle = b; w.clip = w.heard = () => true; }],
   ["a lesson without Arabic", "content", (w) => { const b = withClips(good()); b.lessons[0].title.ar = ""; w.bundle = b; w.clip = w.heard = () => true; }],
-  ["a clip was never heard by the ear check", "content", (w) => { w.heard = (id: string) => id !== "c0002"; }],
+  ["a clip was never heard by the ear check", "content", (w) => { const gone = Object.keys(w.bundle.audio)[1]; w.heard = (id: string) => id !== gone; }],
   ["a clip made for another sentence", "content", (w) => { const b = withClips(good()); b.lessons[0].words[0].text += " now"; w.bundle = b; w.clip = w.heard = () => true; }],
   ["the site imports the test lessons", "content", (w) => { w.files["src/lib/teach/product.ts"] += '\nimport { fixture } from "../../../scripts/teach/fixtures/fixture.ts";'; }],
   ["a lesson with a word of a higher level", "words", (w) => { const b = withClips(good()); b.lessons[0].speaking[0].text = "La bibliothèque est immense."; w.bundle = b; w.clip = w.heard = () => true; }],

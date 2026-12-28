@@ -1,0 +1,11272 @@
+{
+ "fr0006": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "F",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0006.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.52,
+  "pieces": [
+   ".audio-pieces/fr0006/00.wav"
+  ]
+ },
+ "fr0004": {
+  "file": "fr0004.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0004/00.wav"
+  ]
+ },
+ "fr0008": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "H",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0008.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.53,
+  "pieces": [
+   ".audio-pieces/fr0008/00.wav"
+  ]
+ },
+ "fr0002": {
+  "file": "fr0002.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.48,
+  "pieces": [
+   ".audio-pieces/fr0002/00.wav"
+  ]
+ },
+ "fr0007": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "G",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0007.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0007/00.wav"
+  ]
+ },
+ "fr0003": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "C",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0003.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.44,
+  "pieces": [
+   ".audio-pieces/fr0003/00.wav"
+  ]
+ },
+ "fr0005": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "E",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0005.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.29,
+  "pieces": [
+   ".audio-pieces/fr0005/00.wav"
+  ]
+ },
+ "fr0001": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "A",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0001.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.29,
+  "pieces": [
+   ".audio-pieces/fr0001/00.wav"
+  ]
+ },
+ "fr0010": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "J",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0010.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.37,
+  "pieces": [
+   ".audio-pieces/fr0010/00.wav"
+  ]
+ },
+ "fr0011": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "K",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0011.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.38,
+  "pieces": [
+   ".audio-pieces/fr0011/00.wav"
+  ]
+ },
+ "fr0009": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "I",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0009.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.25,
+  "pieces": [
+   ".audio-pieces/fr0009/00.wav"
+  ]
+ },
+ "fr0012": {
+  "file": "fr0012.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0012/00.wav"
+  ]
+ },
+ "fr0014": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "N",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0014.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.44,
+  "pieces": [
+   ".audio-pieces/fr0014/00.wav"
+  ]
+ },
+ "fr0015": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "O",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0015.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.25,
+  "pieces": [
+   ".audio-pieces/fr0015/00.wav"
+  ]
+ },
+ "fr0016": {
+  "file": "fr0016.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.4,
+  "pieces": [
+   ".audio-pieces/fr0016/00.wav"
+  ]
+ },
+ "fr0013": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "M",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0013.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.46,
+  "pieces": [
+   ".audio-pieces/fr0013/00.wav"
+  ]
+ },
+ "fr0017": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Q",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0017.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.38,
+  "pieces": [
+   ".audio-pieces/fr0017/00.wav"
+  ]
+ },
+ "fr0018": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "R",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0018.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.43,
+  "pieces": [
+   ".audio-pieces/fr0018/00.wav"
+  ]
+ },
+ "fr0019": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "S",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0019.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.54,
+  "pieces": [
+   ".audio-pieces/fr0019/00.wav"
+  ]
+ },
+ "fr0020": {
+  "file": "fr0020.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.38,
+  "pieces": [
+   ".audio-pieces/fr0020/00.wav"
+  ]
+ },
+ "fr0021": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "U",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0021.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.29,
+  "pieces": [
+   ".audio-pieces/fr0021/00.wav"
+  ]
+ },
+ "fr0022": {
+  "file": "fr0022.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0022/00.wav"
+  ]
+ },
+ "fr0024": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "X",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0024.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.56,
+  "pieces": [
+   ".audio-pieces/fr0024/00.wav"
+  ]
+ },
+ "fr0023": {
+  "file": "fr0023.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0023/00.wav"
+  ]
+ },
+ "fr0025": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Y",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0025.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0025/00.wav"
+  ]
+ },
+ "fr0026": {
+  "file": "fr0026.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0026/00.wav"
+  ]
+ },
+ "fr0027": {
+  "file": "fr0027.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0027/00.wav"
+  ]
+ },
+ "fr0028": {
+  "file": "fr0028.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0028/00.wav"
+  ]
+ },
+ "fr0029": {
+  "file": "fr0029.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0029/00.wav"
+  ]
+ },
+ "fr0031": {
+  "file": "fr0031.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0031/00.wav"
+  ]
+ },
+ "fr0030": {
+  "file": "fr0030.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0030/00.wav"
+  ]
+ },
+ "fr0035": {
+  "file": "fr0035.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0035/00.wav"
+  ]
+ },
+ "fr0033": {
+  "file": "fr0033.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0033/00.wav"
+  ]
+ },
+ "fr0034": {
+  "file": "fr0034.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.41,
+  "pieces": [
+   ".audio-pieces/fr0034/00.wav"
+  ]
+ },
+ "fr0032": {
+  "file": "fr0032.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0032/00.wav"
+  ]
+ },
+ "fr0036": {
+  "file": "fr0036.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr0036/00.wav"
+  ]
+ },
+ "fr0037": {
+  "file": "fr0037.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0037/00.wav"
+  ]
+ },
+ "fr0038": {
+  "file": "fr0038.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0038/00.wav"
+  ]
+ },
+ "fr0041": {
+  "file": "fr0041.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0041/00.wav"
+  ]
+ },
+ "fr0043": {
+  "file": "fr0043.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.64,
+  "pieces": [
+   ".audio-pieces/fr0043/00.wav"
+  ]
+ },
+ "fr0040": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "un",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0040.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.32,
+  "pieces": [
+   ".audio-pieces/fr0040/00.wav"
+  ]
+ },
+ "fr0042": {
+  "file": "fr0042.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.48,
+  "pieces": [
+   ".audio-pieces/fr0042/00.wav"
+  ]
+ },
+ "fr0039": {
+  "file": "fr0039.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0039/00.wav"
+  ]
+ },
+ "fr0044": {
+  "file": "fr0044.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.85,
+  "pieces": [
+   ".audio-pieces/fr0044/00.wav"
+  ]
+ },
+ "fr0045": {
+  "file": "fr0045.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0045/00.wav"
+  ]
+ },
+ "fr0047": {
+  "file": "fr0047.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0047/00.wav"
+  ]
+ },
+ "fr0048": {
+  "file": "fr0048.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0048/00.wav"
+  ]
+ },
+ "fr0046": {
+  "file": "fr0046.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0046/00.wav"
+  ]
+ },
+ "fr0049": {
+  "file": "fr0049.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0049/00.wav"
+  ]
+ },
+ "fr0051": {
+  "file": "fr0051.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.73,
+  "pieces": [
+   ".audio-pieces/fr0051/00.wav"
+  ]
+ },
+ "fr0050": {
+  "file": "fr0050.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.89,
+  "pieces": [
+   ".audio-pieces/fr0050/00.wav"
+  ]
+ },
+ "fr0052": {
+  "file": "fr0052.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.81,
+  "pieces": [
+   ".audio-pieces/fr0052/00.wav"
+  ]
+ },
+ "fr0053": {
+  "file": "fr0053.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0053/00.wav"
+  ]
+ },
+ "fr0056": {
+  "file": "fr0056.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.22,
+  "pieces": [
+   ".audio-pieces/fr0056/00.wav"
+  ]
+ },
+ "fr0058": {
+  "file": "fr0058.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.23,
+  "pieces": [
+   ".audio-pieces/fr0058/00.wav"
+  ]
+ },
+ "fr0060": {
+  "file": "fr0060.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.07,
+  "pieces": [
+   ".audio-pieces/fr0060/00.wav"
+  ]
+ },
+ "fr0061": {
+  "file": "fr0061.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0061/00.wav"
+  ]
+ },
+ "fr0055": {
+  "file": "fr0055.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0055/00.wav"
+  ]
+ },
+ "fr0054": {
+  "file": "fr0054.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.29,
+  "pieces": [
+   ".audio-pieces/fr0054/00.wav"
+  ]
+ },
+ "fr0062": {
+  "file": "fr0062.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.83,
+  "pieces": [
+   ".audio-pieces/fr0062/00.wav"
+  ]
+ },
+ "fr0063": {
+  "file": "fr0063.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0063/00.wav"
+  ]
+ },
+ "fr0057": {
+  "file": "fr0057.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.23,
+  "pieces": [
+   ".audio-pieces/fr0057/00.wav"
+  ]
+ },
+ "fr0065": {
+  "file": "fr0065.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0065/00.wav"
+  ]
+ },
+ "fr0067": {
+  "file": "fr0067.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.34,
+  "pieces": [
+   ".audio-pieces/fr0067/00.wav"
+  ]
+ },
+ "fr0059": {
+  "file": "fr0059.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.26,
+  "pieces": [
+   ".audio-pieces/fr0059/00.wav"
+  ]
+ },
+ "fr0069": {
+  "file": "fr0069.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0069/00.wav"
+  ]
+ },
+ "fr0072": {
+  "file": "fr0072.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0072/00.wav"
+  ]
+ },
+ "fr0071": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "G, J.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0071.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0071/00.wav"
+  ]
+ },
+ "fr0073": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "U",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0073.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.29,
+  "pieces": [
+   ".audio-pieces/fr0073/00.wav"
+  ]
+ },
+ "fr0068": {
+  "file": "fr0068.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0068/00.wav"
+  ]
+ },
+ "fr0066": {
+  "file": "fr0066.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.63,
+  "pieces": [
+   ".audio-pieces/fr0066/00.wav"
+  ]
+ },
+ "fr0064": {
+  "file": "fr0064.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.3,
+  "pieces": [
+   ".audio-pieces/fr0064/00.wav"
+  ]
+ },
+ "fr0074": {
+  "file": "fr0074.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0074/00.wav"
+  ]
+ },
+ "fr0076": {
+  "file": "fr0076.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.97,
+  "pieces": [
+   ".audio-pieces/fr0076/00.wav"
+  ]
+ },
+ "fr0070": {
+  "file": "fr0070.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0070/00.wav"
+  ]
+ },
+ "fr0075": {
+  "file": "fr0075.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.89,
+  "pieces": [
+   ".audio-pieces/fr0075/00.wav"
+  ]
+ },
+ "fr0077": {
+  "file": "fr0077.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.54,
+  "pieces": [
+   ".audio-pieces/fr0077/00.wav"
+  ]
+ },
+ "fr0078": {
+  "file": "fr0078.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.64,
+  "pieces": [
+   ".audio-pieces/fr0078/00.wav"
+  ]
+ },
+ "fr0079": {
+  "file": "fr0079.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.97,
+  "pieces": [
+   ".audio-pieces/fr0079/00.wav"
+  ]
+ },
+ "fr0080": {
+  "file": "fr0080.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.4,
+  "pieces": [
+   ".audio-pieces/fr0080/00.wav"
+  ]
+ },
+ "fr0082": {
+  "file": "fr0082.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.16,
+  "pieces": [
+   ".audio-pieces/fr0082/00.wav"
+  ]
+ },
+ "fr0081": {
+  "file": "fr0081.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.56,
+  "pieces": [
+   ".audio-pieces/fr0081/00.wav"
+  ]
+ },
+ "fr0083": {
+  "file": "fr0083.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0083/00.wav"
+  ]
+ },
+ "fr0084": {
+  "file": "fr0084.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.58,
+  "pieces": [
+   ".audio-pieces/fr0084/00.wav"
+  ]
+ },
+ "fr0085": {
+  "file": "fr0085.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.85,
+  "pieces": [
+   ".audio-pieces/fr0085/00.wav"
+  ]
+ },
+ "fr0086": {
+  "file": "fr0086.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.6,
+  "pieces": [
+   ".audio-pieces/fr0086/00.wav"
+  ]
+ },
+ "fr0088": {
+  "file": "fr0088.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.5,
+  "pieces": [
+   ".audio-pieces/fr0088/00.wav"
+  ]
+ },
+ "fr0089": {
+  "file": "fr0089.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.4,
+  "pieces": [
+   ".audio-pieces/fr0089/00.wav"
+  ]
+ },
+ "fr0090": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "il",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0090.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0090/00.wav"
+  ]
+ },
+ "fr0091": {
+  "file": "fr0091.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0091/00.wav"
+  ]
+ },
+ "fr0087": {
+  "file": "fr0087.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.6,
+  "pieces": [
+   ".audio-pieces/fr0087/00.wav"
+  ]
+ },
+ "fr0093": {
+  "file": "fr0093.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.44,
+  "pieces": [
+   ".audio-pieces/fr0093/00.wav"
+  ]
+ },
+ "fr0092": {
+  "file": "fr0092.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.41,
+  "pieces": [
+   ".audio-pieces/fr0092/00.wav"
+  ]
+ },
+ "fr0094": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "ils",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0094.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0094/00.wav"
+  ]
+ },
+ "fr0095": {
+  "file": "fr0095.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0095/00.wav"
+  ]
+ },
+ "fr0097": {
+  "file": "fr0097.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.46,
+  "pieces": [
+   ".audio-pieces/fr0097/00.wav"
+  ]
+ },
+ "fr0098": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "être",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0098.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.5,
+  "pieces": [
+   ".audio-pieces/fr0098/00.wav"
+  ]
+ },
+ "fr0096": {
+  "file": "fr0096.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.51,
+  "pieces": [
+   ".audio-pieces/fr0096/00.wav"
+  ]
+ },
+ "fr0101": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "où",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0101.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.26,
+  "pieces": [
+   ".audio-pieces/fr0101/00.wav"
+  ]
+ },
+ "fr0100": {
+  "file": "fr0100.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.48,
+  "pieces": [
+   ".audio-pieces/fr0100/00.wav"
+  ]
+ },
+ "fr0099": {
+  "file": "fr0099.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0099/00.wav"
+  ]
+ },
+ "fr0102": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "de",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0102.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.43,
+  "pieces": [
+   ".audio-pieces/fr0102/00.wav"
+  ]
+ },
+ "fr0103": {
+  "file": "fr0103.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0103/00.wav"
+  ]
+ },
+ "fr0104": {
+  "file": "fr0104.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0104/00.wav"
+  ]
+ },
+ "fr0105": {
+  "file": "fr0105.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.84,
+  "pieces": [
+   ".audio-pieces/fr0105/00.wav"
+  ]
+ },
+ "fr0106": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "et",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0106.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.25,
+  "pieces": [
+   ".audio-pieces/fr0106/00.wav"
+  ]
+ },
+ "fr0107": {
+  "file": "fr0107.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.58,
+  "pieces": [
+   ".audio-pieces/fr0107/00.wav"
+  ]
+ },
+ "fr0108": {
+  "file": "fr0108.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0108/00.wav"
+  ]
+ },
+ "fr0109": {
+  "file": "fr0109.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0109/00.wav"
+  ]
+ },
+ "fr0113": {
+  "file": "fr0113.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0113/00.wav"
+  ]
+ },
+ "fr0111": {
+  "file": "fr0111.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0111/00.wav"
+  ]
+ },
+ "fr0114": {
+  "file": "fr0114.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.56,
+  "pieces": [
+   ".audio-pieces/fr0114/00.wav"
+  ]
+ },
+ "fr0112": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le Pakistan",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0112.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0112/00.wav"
+  ]
+ },
+ "fr0110": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "pakistanais, pakistanaise",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0110.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.36,
+  "pieces": [
+   ".audio-pieces/fr0110/00.wav"
+  ]
+ },
+ "fr0115": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'ourdou",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0115.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.64,
+  "pieces": [
+   ".audio-pieces/fr0115/00.wav"
+  ]
+ },
+ "fr0116": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'anglais",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0116.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.64,
+  "pieces": [
+   ".audio-pieces/fr0116/00.wav"
+  ]
+ },
+ "fr0117": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'arabe",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0117.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.69,
+  "pieces": [
+   ".audio-pieces/fr0117/00.wav"
+  ]
+ },
+ "fr0122": {
+  "file": "fr0122.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0122/00.wav"
+  ]
+ },
+ "fr0118": {
+  "file": "fr0118.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.11,
+  "pieces": [
+   ".audio-pieces/fr0118/00.wav"
+  ]
+ },
+ "fr0120": {
+  "file": "fr0120.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.13,
+  "pieces": [
+   ".audio-pieces/fr0120/00.wav"
+  ]
+ },
+ "fr0119": {
+  "file": "fr0119.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.46,
+  "pieces": [
+   ".audio-pieces/fr0119/00.wav"
+  ]
+ },
+ "fr0123": {
+  "file": "fr0123.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0123/00.wav"
+  ]
+ },
+ "fr0121": {
+  "file": "fr0121.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.71,
+  "pieces": [
+   ".audio-pieces/fr0121/00.wav"
+  ]
+ },
+ "fr0125": {
+  "file": "fr0125.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.64,
+  "pieces": [
+   ".audio-pieces/fr0125/00.wav"
+  ]
+ },
+ "fr0124": {
+  "file": "fr0124.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.74,
+  "pieces": [
+   ".audio-pieces/fr0124/00.wav"
+  ]
+ },
+ "fr0126": {
+  "file": "fr0126.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.26,
+  "pieces": [
+   ".audio-pieces/fr0126/00.wav"
+  ]
+ },
+ "fr0127": {
+  "file": "fr0127.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.12,
+  "pieces": [
+   ".audio-pieces/fr0127/00.wav"
+  ]
+ },
+ "fr0133": {
+  "file": "fr0133.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.06,
+  "pieces": [
+   ".audio-pieces/fr0133/00.wav"
+  ]
+ },
+ "fr0130": {
+  "file": "fr0130.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.02,
+  "pieces": [
+   ".audio-pieces/fr0130/00.wav"
+  ]
+ },
+ "fr0132": {
+  "file": "fr0132.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.12,
+  "pieces": [
+   ".audio-pieces/fr0132/00.wav"
+  ]
+ },
+ "fr0128": {
+  "file": "fr0128.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.81,
+  "pieces": [
+   ".audio-pieces/fr0128/00.wav"
+  ]
+ },
+ "fr0134": {
+  "file": "fr0134.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0134/00.wav"
+  ]
+ },
+ "fr0131": {
+  "file": "fr0131.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0131/00.wav"
+  ]
+ },
+ "fr0138": {
+  "file": "fr0138.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0138/00.wav"
+  ]
+ },
+ "fr0137": {
+  "file": "fr0137.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.26,
+  "pieces": [
+   ".audio-pieces/fr0137/00.wav"
+  ]
+ },
+ "fr0135": {
+  "file": "fr0135.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.94,
+  "pieces": [
+   ".audio-pieces/fr0135/00.wav"
+  ]
+ },
+ "fr0139": {
+  "file": "fr0139.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.7,
+  "pieces": [
+   ".audio-pieces/fr0139/00.wav"
+  ]
+ },
+ "fr0140": {
+  "file": "fr0140.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.4,
+  "pieces": [
+   ".audio-pieces/fr0140/00.wav"
+  ]
+ },
+ "fr0129": {
+  "file": "fr0129.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.95,
+  "pieces": [
+   ".audio-pieces/fr0129/00.wav"
+  ]
+ },
+ "fr0136": {
+  "file": "fr0136.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.92,
+  "pieces": [
+   ".audio-pieces/fr0136/00.wav"
+  ]
+ },
+ "fr0144": {
+  "file": "fr0144.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.35,
+  "pieces": [
+   ".audio-pieces/fr0144/00.wav"
+  ]
+ },
+ "fr0142": {
+  "file": "fr0142.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.44,
+  "pieces": [
+   ".audio-pieces/fr0142/00.wav"
+  ]
+ },
+ "fr0141": {
+  "file": "fr0141.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.7,
+  "pieces": [
+   ".audio-pieces/fr0141/00.wav"
+  ]
+ },
+ "fr0146": {
+  "file": "fr0146.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.81,
+  "pieces": [
+   ".audio-pieces/fr0146/00.wav"
+  ]
+ },
+ "fr0145": {
+  "file": "fr0145.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.09,
+  "pieces": [
+   ".audio-pieces/fr0145/00.wav"
+  ]
+ },
+ "fr0143": {
+  "file": "fr0143.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.41,
+  "pieces": [
+   ".audio-pieces/fr0143/00.wav"
+  ]
+ },
+ "fr0148": {
+  "file": "fr0148.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.3,
+  "pieces": [
+   ".audio-pieces/fr0148/00.wav"
+  ]
+ },
+ "fr0150": {
+  "file": "fr0150.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.75,
+  "pieces": [
+   ".audio-pieces/fr0150/00.wav"
+  ]
+ },
+ "fr0152": {
+  "file": "fr0152.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0152/00.wav"
+  ]
+ },
+ "fr0149": {
+  "file": "fr0149.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.58,
+  "pieces": [
+   ".audio-pieces/fr0149/00.wav"
+  ]
+ },
+ "fr0154": {
+  "file": "fr0154.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.23,
+  "pieces": [
+   ".audio-pieces/fr0154/00.wav"
+  ]
+ },
+ "fr0153": {
+  "file": "fr0153.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.08,
+  "pieces": [
+   ".audio-pieces/fr0153/00.wav"
+  ]
+ },
+ "fr0155": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Je suis pakistanaise. Je suis de Lahore.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0155.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.36,
+  "pieces": [
+   ".audio-pieces/fr0155/00.wav"
+  ]
+ },
+ "fr0156": {
+  "file": "fr0156.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.46,
+  "pieces": [
+   ".audio-pieces/fr0156/00.wav"
+  ]
+ },
+ "fr0157": {
+  "file": "fr0157.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0157/00.wav"
+  ]
+ },
+ "fr0147": {
+  "file": "fr0147.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.48,
+  "pieces": [
+   ".audio-pieces/fr0147/00.wav"
+  ]
+ },
+ "fr0151": {
+  "file": "fr0151.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.7,
+  "pieces": [
+   ".audio-pieces/fr0151/00.wav"
+  ]
+ },
+ "fr0159": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "avoir",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0159.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.66,
+  "pieces": [
+   ".audio-pieces/fr0159/00.wav"
+  ]
+ },
+ "fr0158": {
+  "file": "fr0158.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.46,
+  "pieces": [
+   ".audio-pieces/fr0158/00.wav"
+  ]
+ },
+ "fr0160": {
+  "file": "fr0160.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0160/00.wav"
+  ]
+ },
+ "fr0162": {
+  "file": "fr0162.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.85,
+  "pieces": [
+   ".audio-pieces/fr0162/00.wav"
+  ]
+ },
+ "fr0161": {
+  "file": "fr0161.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0161/00.wav"
+  ]
+ },
+ "fr0163": {
+  "file": "fr0163.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.93,
+  "pieces": [
+   ".audio-pieces/fr0163/00.wav"
+  ]
+ },
+ "fr0164": {
+  "file": "fr0164.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0164/00.wav"
+  ]
+ },
+ "fr0165": {
+  "file": "fr0165.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0165/00.wav"
+  ]
+ },
+ "fr0166": {
+  "file": "fr0166.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0166/00.wav"
+  ]
+ },
+ "fr0167": {
+  "file": "fr0167.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0167/00.wav"
+  ]
+ },
+ "fr0168": {
+  "file": "fr0168.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0168/00.wav"
+  ]
+ },
+ "fr0169": {
+  "file": "fr0169.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0169/00.wav"
+  ]
+ },
+ "fr0170": {
+  "file": "fr0170.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0170/00.wav"
+  ]
+ },
+ "fr0171": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "une",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0171.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.43,
+  "pieces": [
+   ".audio-pieces/fr0171/00.wav"
+  ]
+ },
+ "fr0172": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "des",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0172.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0172/00.wav"
+  ]
+ },
+ "fr0173": {
+  "file": "fr0173.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0173/00.wav"
+  ]
+ },
+ "fr0174": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0174.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0174/00.wav"
+  ]
+ },
+ "fr0175": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "les",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0175.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.37,
+  "pieces": [
+   ".audio-pieces/fr0175/00.wav"
+  ]
+ },
+ "fr0176": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "mon",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0176.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.39,
+  "pieces": [
+   ".audio-pieces/fr0176/00.wav"
+  ]
+ },
+ "fr0178": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "mes",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0178.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.38,
+  "pieces": [
+   ".audio-pieces/fr0178/00.wav"
+  ]
+ },
+ "fr0177": {
+  "file": "fr0177.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.54,
+  "pieces": [
+   ".audio-pieces/fr0177/00.wav"
+  ]
+ },
+ "fr0179": {
+  "file": "fr0179.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.68,
+  "pieces": [
+   ".audio-pieces/fr0179/00.wav"
+  ]
+ },
+ "fr0180": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "vos",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0180.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.43,
+  "pieces": [
+   ".audio-pieces/fr0180/00.wav"
+  ]
+ },
+ "fr0183": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'âge",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0183.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.55,
+  "pieces": [
+   ".audio-pieces/fr0183/00.wav"
+  ]
+ },
+ "fr0181": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'an",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0181.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0181/00.wav"
+  ]
+ },
+ "fr0182": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "quel, quelle",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0182.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.27,
+  "pieces": [
+   ".audio-pieces/fr0182/00.wav"
+  ]
+ },
+ "fr0185": {
+  "file": "fr0185.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0185/00.wav"
+  ]
+ },
+ "fr0186": {
+  "file": "fr0186.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.69,
+  "pieces": [
+   ".audio-pieces/fr0186/00.wav"
+  ]
+ },
+ "fr0184": {
+  "file": "fr0184.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0184/00.wav"
+  ]
+ },
+ "fr0187": {
+  "file": "fr0187.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0187/00.wav"
+  ]
+ },
+ "fr0188": {
+  "file": "fr0188.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0188/00.wav"
+  ]
+ },
+ "fr0189": {
+  "file": "fr0189.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0189/00.wav"
+  ]
+ },
+ "fr0190": {
+  "file": "fr0190.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0190/00.wav"
+  ]
+ },
+ "fr0191": {
+  "file": "fr0191.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.89,
+  "pieces": [
+   ".audio-pieces/fr0191/00.wav"
+  ]
+ },
+ "fr0193": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "vingt",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0193.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0193/00.wav"
+  ]
+ },
+ "fr0192": {
+  "file": "fr0192.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0192/00.wav"
+  ]
+ },
+ "fr0194": {
+  "file": "fr0194.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0194/00.wav"
+  ]
+ },
+ "fr0195": {
+  "file": "fr0195.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0195/00.wav"
+  ]
+ },
+ "fr0196": {
+  "file": "fr0196.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0196/00.wav"
+  ]
+ },
+ "fr0198": {
+  "file": "fr0198.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.94,
+  "pieces": [
+   ".audio-pieces/fr0198/00.wav"
+  ]
+ },
+ "fr0197": {
+  "file": "fr0197.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0197/00.wav"
+  ]
+ },
+ "fr0201": {
+  "file": "fr0201.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.98,
+  "pieces": [
+   ".audio-pieces/fr0201/00.wav"
+  ]
+ },
+ "fr0199": {
+  "file": "fr0199.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.02,
+  "pieces": [
+   ".audio-pieces/fr0199/00.wav"
+  ]
+ },
+ "fr0200": {
+  "file": "fr0200.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.34,
+  "pieces": [
+   ".audio-pieces/fr0200/00.wav"
+  ]
+ },
+ "fr0203": {
+  "file": "fr0203.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.06,
+  "pieces": [
+   ".audio-pieces/fr0203/00.wav"
+  ]
+ },
+ "fr0202": {
+  "file": "fr0202.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.06,
+  "pieces": [
+   ".audio-pieces/fr0202/00.wav"
+  ]
+ },
+ "fr0207": {
+  "file": "fr0207.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.23,
+  "pieces": [
+   ".audio-pieces/fr0207/00.wav"
+  ]
+ },
+ "fr0205": {
+  "file": "fr0205.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.38,
+  "pieces": [
+   ".audio-pieces/fr0205/00.wav"
+  ]
+ },
+ "fr0209": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Sara a quel âge ?",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0209.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.21,
+  "pieces": [
+   ".audio-pieces/fr0209/00.wav"
+  ]
+ },
+ "fr0211": {
+  "file": "fr0211.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.58,
+  "pieces": [
+   ".audio-pieces/fr0211/00.wav"
+  ]
+ },
+ "fr0204": {
+  "file": "fr0204.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.84,
+  "pieces": [
+   ".audio-pieces/fr0204/00.wav"
+  ]
+ },
+ "fr0213": {
+  "file": "fr0213.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0213/00.wav"
+  ]
+ },
+ "fr0214": {
+  "file": "fr0214.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 3.0,
+  "pieces": [
+   ".audio-pieces/fr0214/00.wav"
+  ]
+ },
+ "fr0208": {
+  "file": "fr0208.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.25,
+  "pieces": [
+   ".audio-pieces/fr0208/00.wav"
+  ]
+ },
+ "fr0212": {
+  "file": "fr0212.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.35,
+  "pieces": [
+   ".audio-pieces/fr0212/00.wav"
+  ]
+ },
+ "fr0215": {
+  "file": "fr0215.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.7,
+  "pieces": [
+   ".audio-pieces/fr0215/00.wav"
+  ]
+ },
+ "fr0216": {
+  "file": "fr0216.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 3.96,
+  "pieces": [
+   ".audio-pieces/fr0216/00.wav"
+  ]
+ },
+ "fr0206": {
+  "file": "fr0206.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.65,
+  "pieces": [
+   ".audio-pieces/fr0206/00.wav"
+  ]
+ },
+ "fr0217": {
+  "file": "fr0217.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.44,
+  "pieces": [
+   ".audio-pieces/fr0217/00.wav"
+  ]
+ },
+ "fr0218": {
+  "file": "fr0218.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0218/00.wav"
+  ]
+ },
+ "fr0210": {
+  "file": "fr0210.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.97,
+  "pieces": [
+   ".audio-pieces/fr0210/00.wav"
+  ]
+ },
+ "fr0219": {
+  "file": "fr0219.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.53,
+  "pieces": [
+   ".audio-pieces/fr0219/00.wav"
+  ]
+ },
+ "fr0223": {
+  "file": "fr0223.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0223/00.wav"
+  ]
+ },
+ "fr0222": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Sara a quel âge ?",
+    "pitch": "+50Hz",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0222.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.21,
+  "pieces": [
+   ".audio-pieces/fr0222/00.wav"
+  ]
+ },
+ "fr0220": {
+  "file": "fr0220.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.4,
+  "pieces": [
+   ".audio-pieces/fr0220/00.wav"
+  ]
+ },
+ "fr0221": {
+  "file": "fr0221.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.61,
+  "pieces": [
+   ".audio-pieces/fr0221/00.wav"
+  ]
+ },
+ "fr0224": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Et Hamza ?",
+    "pitch": "+50Hz",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0224.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0224/00.wav"
+  ]
+ },
+ "fr0225": {
+  "file": "fr0225.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0225/00.wav"
+  ]
+ },
+ "fr0226": {
+  "file": "fr0226.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0226/00.wav"
+  ]
+ },
+ "fr0229": {
+  "file": "fr0229.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0229/00.wav"
+  ]
+ },
+ "fr0230": {
+  "file": "fr0230.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.34,
+  "pieces": [
+   ".audio-pieces/fr0230/00.wav"
+  ]
+ },
+ "fr0227": {
+  "file": "fr0227.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.48,
+  "pieces": [
+   ".audio-pieces/fr0227/00.wav"
+  ]
+ },
+ "fr0231": {
+  "file": "fr0231.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0231/00.wav"
+  ]
+ },
+ "fr0232": {
+  "file": "fr0232.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.18,
+  "pieces": [
+   ".audio-pieces/fr0232/00.wav"
+  ]
+ },
+ "fr0228": {
+  "file": "fr0228.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.71,
+  "pieces": [
+   ".audio-pieces/fr0228/00.wav"
+  ]
+ },
+ "fr0234": {
+  "file": "fr0234.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0234/00.wav"
+  ]
+ },
+ "fr0233": {
+  "file": "fr0233.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.97,
+  "pieces": [
+   ".audio-pieces/fr0233/00.wav"
+  ]
+ },
+ "fr0236": {
+  "file": "fr0236.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0236/00.wav"
+  ]
+ },
+ "fr0235": {
+  "file": "fr0235.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.7,
+  "pieces": [
+   ".audio-pieces/fr0235/00.wav"
+  ]
+ },
+ "fr0237": {
+  "file": "fr0237.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0237/00.wav"
+  ]
+ },
+ "fr0238": {
+  "file": "fr0238.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.05,
+  "pieces": [
+   ".audio-pieces/fr0238/00.wav"
+  ]
+ },
+ "fr0240": {
+  "file": "fr0240.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0240/00.wav"
+  ]
+ },
+ "fr0239": {
+  "file": "fr0239.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.05,
+  "pieces": [
+   ".audio-pieces/fr0239/00.wav"
+  ]
+ },
+ "fr0241": {
+  "file": "fr0241.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.27,
+  "pieces": [
+   ".audio-pieces/fr0241/00.wav"
+  ]
+ },
+ "fr0242": {
+  "file": "fr0242.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.1,
+  "pieces": [
+   ".audio-pieces/fr0242/00.wav"
+  ]
+ },
+ "fr0245": {
+  "file": "fr0245.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.18,
+  "pieces": [
+   ".audio-pieces/fr0245/00.wav"
+  ]
+ },
+ "fr0246": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'université",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0246.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0246/00.wav"
+  ]
+ },
+ "fr0243": {
+  "file": "fr0243.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.41,
+  "pieces": [
+   ".audio-pieces/fr0243/00.wav"
+  ]
+ },
+ "fr0247": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "à",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0247.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.29,
+  "pieces": [
+   ".audio-pieces/fr0247/00.wav"
+  ]
+ },
+ "fr0248": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "en",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0248.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.26,
+  "pieces": [
+   ".audio-pieces/fr0248/00.wav"
+  ]
+ },
+ "fr0244": {
+  "file": "fr0244.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.13,
+  "pieces": [
+   ".audio-pieces/fr0244/00.wav"
+  ]
+ },
+ "fr0249": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "au",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0249.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.25,
+  "pieces": [
+   ".audio-pieces/fr0249/00.wav"
+  ]
+ },
+ "fr0250": {
+  "file": "fr0250.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.69,
+  "pieces": [
+   ".audio-pieces/fr0250/00.wav"
+  ]
+ },
+ "fr0253": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "trente",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0253.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0253/00.wav"
+  ]
+ },
+ "fr0251": {
+  "file": "fr0251.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0251/00.wav"
+  ]
+ },
+ "fr0254": {
+  "file": "fr0254.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0254/00.wav"
+  ]
+ },
+ "fr0256": {
+  "file": "fr0256.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0256/00.wav"
+  ]
+ },
+ "fr0255": {
+  "file": "fr0255.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0255/00.wav"
+  ]
+ },
+ "fr0252": {
+  "file": "fr0252.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0252/00.wav"
+  ]
+ },
+ "fr0257": {
+  "file": "fr0257.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.26,
+  "pieces": [
+   ".audio-pieces/fr0257/00.wav"
+  ]
+ },
+ "fr0260": {
+  "file": "fr0260.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.7,
+  "pieces": [
+   ".audio-pieces/fr0260/00.wav"
+  ]
+ },
+ "fr0258": {
+  "file": "fr0258.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.96,
+  "pieces": [
+   ".audio-pieces/fr0258/00.wav"
+  ]
+ },
+ "fr0259": {
+  "file": "fr0259.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.54,
+  "pieces": [
+   ".audio-pieces/fr0259/00.wav"
+  ]
+ },
+ "fr0261": {
+  "file": "fr0261.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0261/00.wav"
+  ]
+ },
+ "fr0264": {
+  "file": "fr0264.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.34,
+  "pieces": [
+   ".audio-pieces/fr0264/00.wav"
+  ]
+ },
+ "fr0265": {
+  "file": "fr0265.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0265/00.wav"
+  ]
+ },
+ "fr0262": {
+  "file": "fr0262.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0262/00.wav"
+  ]
+ },
+ "fr0263": {
+  "file": "fr0263.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.39,
+  "pieces": [
+   ".audio-pieces/fr0263/00.wav"
+  ]
+ },
+ "fr0267": {
+  "file": "fr0267.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.94,
+  "pieces": [
+   ".audio-pieces/fr0267/00.wav"
+  ]
+ },
+ "fr0268": {
+  "file": "fr0268.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.31,
+  "pieces": [
+   ".audio-pieces/fr0268/00.wav"
+  ]
+ },
+ "fr0269": {
+  "file": "fr0269.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.73,
+  "pieces": [
+   ".audio-pieces/fr0269/00.wav"
+  ]
+ },
+ "fr0272": {
+  "file": "fr0272.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.64,
+  "pieces": [
+   ".audio-pieces/fr0272/00.wav"
+  ]
+ },
+ "fr0266": {
+  "file": "fr0266.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.23,
+  "pieces": [
+   ".audio-pieces/fr0266/00.wav"
+  ]
+ },
+ "fr0271": {
+  "asked": [
+   {
+    "voice": "fr-BE-GerardNeural",
+    "text": "L'informatique ! Et elle habite à Lyon ?",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0271.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.1,
+  "pieces": [
+   ".audio-pieces/fr0271/00.wav"
+  ]
+ },
+ "fr0270": {
+  "file": "fr0270.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.58,
+  "pieces": [
+   ".audio-pieces/fr0270/00.wav"
+  ]
+ },
+ "fr0273": {
+  "file": "fr0273.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.67,
+  "pieces": [
+   ".audio-pieces/fr0273/00.wav"
+  ]
+ },
+ "fr0275": {
+  "file": "fr0275.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 4.54,
+  "pieces": [
+   ".audio-pieces/fr0275/00.wav"
+  ]
+ },
+ "fr0276": {
+  "file": "fr0276.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr0276/00.wav"
+  ]
+ },
+ "fr0277": {
+  "file": "fr0277.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.93,
+  "pieces": [
+   ".audio-pieces/fr0277/00.wav"
+  ]
+ },
+ "fr0274": {
+  "file": "fr0274.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.08,
+  "pieces": [
+   ".audio-pieces/fr0274/00.wav"
+  ]
+ },
+ "fr0278": {
+  "file": "fr0278.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.46,
+  "pieces": [
+   ".audio-pieces/fr0278/00.wav"
+  ]
+ },
+ "fr0280": {
+  "file": "fr0280.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0280/00.wav"
+  ]
+ },
+ "fr0286": {
+  "file": "fr0286.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0286/00.wav"
+  ]
+ },
+ "fr0283": {
+  "file": "fr0283.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0283/00.wav"
+  ]
+ },
+ "fr0282": {
+  "file": "fr0282.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.14,
+  "pieces": [
+   ".audio-pieces/fr0282/00.wav"
+  ]
+ },
+ "fr0284": {
+  "file": "fr0284.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0284/00.wav"
+  ]
+ },
+ "fr0290": {
+  "file": "fr0290.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0290/00.wav"
+  ]
+ },
+ "fr0291": {
+  "file": "fr0291.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.1,
+  "pieces": [
+   ".audio-pieces/fr0291/00.wav"
+  ]
+ },
+ "fr0287": {
+  "file": "fr0287.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.95,
+  "pieces": [
+   ".audio-pieces/fr0287/00.wav"
+  ]
+ },
+ "fr0288": {
+  "file": "fr0288.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.98,
+  "pieces": [
+   ".audio-pieces/fr0288/00.wav"
+  ]
+ },
+ "fr0292": {
+  "file": "fr0292.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.06,
+  "pieces": [
+   ".audio-pieces/fr0292/00.wav"
+  ]
+ },
+ "fr0294": {
+  "file": "fr0294.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0294/00.wav"
+  ]
+ },
+ "fr0293": {
+  "file": "fr0293.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.4,
+  "pieces": [
+   ".audio-pieces/fr0293/00.wav"
+  ]
+ },
+ "fr0281": {
+  "file": "fr0281.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.02,
+  "pieces": [
+   ".audio-pieces/fr0281/00.wav"
+  ]
+ },
+ "fr0279": {
+  "file": "fr0279.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.12,
+  "pieces": [
+   ".audio-pieces/fr0279/00.wav"
+  ]
+ },
+ "fr0295": {
+  "file": "fr0295.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.85,
+  "pieces": [
+   ".audio-pieces/fr0295/00.wav"
+  ]
+ },
+ "fr0296": {
+  "file": "fr0296.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0296/00.wav"
+  ]
+ },
+ "fr0297": {
+  "file": "fr0297.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0297/00.wav"
+  ]
+ },
+ "fr0300": {
+  "file": "fr0300.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0300/00.wav"
+  ]
+ },
+ "fr0299": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'heure",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0299.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.54,
+  "pieces": [
+   ".audio-pieces/fr0299/00.wav"
+  ]
+ },
+ "fr0302": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le quart",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0302.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0302/00.wav"
+  ]
+ },
+ "fr0301": {
+  "file": "fr0301.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0301/00.wav"
+  ]
+ },
+ "fr0298": {
+  "file": "fr0298.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.51,
+  "pieces": [
+   ".audio-pieces/fr0298/00.wav"
+  ]
+ },
+ "fr0303": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "moins",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0303.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.45,
+  "pieces": [
+   ".audio-pieces/fr0303/00.wav"
+  ]
+ },
+ "fr0305": {
+  "file": "fr0305.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.07,
+  "pieces": [
+   ".audio-pieces/fr0305/00.wav"
+  ]
+ },
+ "fr0304": {
+  "file": "fr0304.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0304/00.wav"
+  ]
+ },
+ "fr0306": {
+  "file": "fr0306.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0306/00.wav"
+  ]
+ },
+ "fr0307": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la nuit",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0307.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0307/00.wav"
+  ]
+ },
+ "fr0308": {
+  "file": "fr0308.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0308/00.wav"
+  ]
+ },
+ "fr0309": {
+  "file": "fr0309.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0309/00.wav"
+  ]
+ },
+ "fr0310": {
+  "file": "fr0310.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0310/00.wav"
+  ]
+ },
+ "fr0311": {
+  "file": "fr0311.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.46,
+  "pieces": [
+   ".audio-pieces/fr0311/00.wav"
+  ]
+ },
+ "fr0312": {
+  "file": "fr0312.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.29,
+  "pieces": [
+   ".audio-pieces/fr0312/00.wav"
+  ]
+ },
+ "fr0313": {
+  "file": "fr0313.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0313/00.wav"
+  ]
+ },
+ "fr0314": {
+  "file": "fr0314.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.76,
+  "pieces": [
+   ".audio-pieces/fr0314/00.wav"
+  ]
+ },
+ "fr0315": {
+  "file": "fr0315.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0315/00.wav"
+  ]
+ },
+ "fr0317": {
+  "file": "fr0317.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.16,
+  "pieces": [
+   ".audio-pieces/fr0317/00.wav"
+  ]
+ },
+ "fr0318": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "quatre-vingts",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0318.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0318/00.wav"
+  ]
+ },
+ "fr0316": {
+  "file": "fr0316.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0316/00.wav"
+  ]
+ },
+ "fr0319": {
+  "file": "fr0319.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.23,
+  "pieces": [
+   ".audio-pieces/fr0319/00.wav"
+  ]
+ },
+ "fr0285": {
+  "file": "fr0285.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.29,
+  "pieces": [
+   ".audio-pieces/fr0285/00.wav"
+  ]
+ },
+ "fr0320": {
+  "file": "fr0320.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.53,
+  "pieces": [
+   ".audio-pieces/fr0320/00.wav"
+  ]
+ },
+ "fr0321": {
+  "file": "fr0321.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0321/00.wav"
+  ]
+ },
+ "fr0322": {
+  "file": "fr0322.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.18,
+  "pieces": [
+   ".audio-pieces/fr0322/00.wav"
+  ]
+ },
+ "fr0323": {
+  "file": "fr0323.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0323/00.wav"
+  ]
+ },
+ "fr0324": {
+  "file": "fr0324.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.58,
+  "pieces": [
+   ".audio-pieces/fr0324/00.wav"
+  ]
+ },
+ "fr0325": {
+  "file": "fr0325.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.77,
+  "pieces": [
+   ".audio-pieces/fr0325/00.wav"
+  ]
+ },
+ "fr0326": {
+  "file": "fr0326.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.16,
+  "pieces": [
+   ".audio-pieces/fr0326/00.wav"
+  ]
+ },
+ "fr0331": {
+  "file": "fr0331.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0331/00.wav"
+  ]
+ },
+ "fr0328": {
+  "file": "fr0328.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.91,
+  "pieces": [
+   ".audio-pieces/fr0328/00.wav"
+  ]
+ },
+ "fr0327": {
+  "file": "fr0327.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.14,
+  "pieces": [
+   ".audio-pieces/fr0327/00.wav"
+  ]
+ },
+ "fr0329": {
+  "file": "fr0329.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0329/00.wav"
+  ]
+ },
+ "fr0330": {
+  "file": "fr0330.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.08,
+  "pieces": [
+   ".audio-pieces/fr0330/00.wav"
+  ]
+ },
+ "fr0332": {
+  "file": "fr0332.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.39,
+  "pieces": [
+   ".audio-pieces/fr0332/00.wav"
+  ]
+ },
+ "fr0334": {
+  "file": "fr0334.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0334/00.wav"
+  ]
+ },
+ "fr0333": {
+  "file": "fr0333.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.55,
+  "pieces": [
+   ".audio-pieces/fr0333/00.wav"
+  ]
+ },
+ "fr0337": {
+  "file": "fr0337.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.11,
+  "pieces": [
+   ".audio-pieces/fr0337/00.wav"
+  ]
+ },
+ "fr0336": {
+  "file": "fr0336.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0336/00.wav"
+  ]
+ },
+ "fr0335": {
+  "file": "fr0335.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.86,
+  "pieces": [
+   ".audio-pieces/fr0335/00.wav"
+  ]
+ },
+ "fr0338": {
+  "file": "fr0338.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.47,
+  "pieces": [
+   ".audio-pieces/fr0338/00.wav"
+  ]
+ },
+ "fr0289": {
+  "file": "fr0289.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.99,
+  "pieces": [
+   ".audio-pieces/fr0289/00.wav"
+  ]
+ },
+ "fr0341": {
+  "file": "fr0341.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.95,
+  "pieces": [
+   ".audio-pieces/fr0341/00.wav"
+  ]
+ },
+ "fr0340": {
+  "file": "fr0340.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.63,
+  "pieces": [
+   ".audio-pieces/fr0340/00.wav"
+  ]
+ },
+ "fr0339": {
+  "file": "fr0339.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.86,
+  "pieces": [
+   ".audio-pieces/fr0339/00.wav"
+  ]
+ },
+ "fr0342": {
+  "file": "fr0342.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.99,
+  "pieces": [
+   ".audio-pieces/fr0342/00.wav"
+  ]
+ },
+ "fr0346": {
+  "file": "fr0346.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0346/00.wav"
+  ]
+ },
+ "fr0348": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Il est quelle heure ?",
+    "pitch": "+50Hz",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0348.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0348/00.wav"
+  ]
+ },
+ "fr0344": {
+  "file": "fr0344.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 4.48,
+  "pieces": [
+   ".audio-pieces/fr0344/00.wav"
+  ]
+ },
+ "fr0350": {
+  "file": "fr0350.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.46,
+  "pieces": [
+   ".audio-pieces/fr0350/00.wav"
+  ]
+ },
+ "fr0353": {
+  "file": "fr0353.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.32,
+  "pieces": [
+   ".audio-pieces/fr0353/00.wav"
+  ]
+ },
+ "fr0352": {
+  "file": "fr0352.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 0.78,
+  "pieces": [
+   ".audio-pieces/fr0352/00.wav"
+  ]
+ },
+ "fr0354": {
+  "file": "fr0354.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.36,
+  "pieces": [
+   ".audio-pieces/fr0354/00.wav"
+  ]
+ },
+ "fr0349": {
+  "file": "fr0349.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.32,
+  "pieces": [
+   ".audio-pieces/fr0349/00.wav"
+  ]
+ },
+ "fr0343": {
+  "file": "fr0343.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.68,
+  "pieces": [
+   ".audio-pieces/fr0343/00.wav"
+  ]
+ },
+ "fr0347": {
+  "file": "fr0347.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.19,
+  "pieces": [
+   ".audio-pieces/fr0347/00.wav"
+  ]
+ },
+ "fr0357": {
+  "file": "fr0357.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.24,
+  "pieces": [
+   ".audio-pieces/fr0357/00.wav"
+  ]
+ },
+ "fr0356": {
+  "file": "fr0356.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.29,
+  "pieces": [
+   ".audio-pieces/fr0356/00.wav"
+  ]
+ },
+ "fr0358": {
+  "file": "fr0358.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0358/00.wav"
+  ]
+ },
+ "fr0355": {
+  "file": "fr0355.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.54,
+  "pieces": [
+   ".audio-pieces/fr0355/00.wav"
+  ]
+ },
+ "fr0359": {
+  "file": "fr0359.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.81,
+  "pieces": [
+   ".audio-pieces/fr0359/00.wav"
+  ]
+ },
+ "fr0345": {
+  "file": "fr0345.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.23,
+  "pieces": [
+   ".audio-pieces/fr0345/00.wav"
+  ]
+ },
+ "fr0360": {
+  "file": "fr0360.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.99,
+  "pieces": [
+   ".audio-pieces/fr0360/00.wav"
+  ]
+ },
+ "fr0361": {
+  "file": "fr0361.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.87,
+  "pieces": [
+   ".audio-pieces/fr0361/00.wav"
+  ]
+ },
+ "fr0362": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "lundi",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0362.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0362/00.wav"
+  ]
+ },
+ "fr0363": {
+  "file": "fr0363.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.76,
+  "pieces": [
+   ".audio-pieces/fr0363/00.wav"
+  ]
+ },
+ "fr0364": {
+  "file": "fr0364.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.85,
+  "pieces": [
+   ".audio-pieces/fr0364/00.wav"
+  ]
+ },
+ "fr0365": {
+  "file": "fr0365.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0365/00.wav"
+  ]
+ },
+ "fr0366": {
+  "file": "fr0366.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0366/00.wav"
+  ]
+ },
+ "fr0367": {
+  "file": "fr0367.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0367/00.wav"
+  ]
+ },
+ "fr0368": {
+  "file": "fr0368.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0368/00.wav"
+  ]
+ },
+ "fr0369": {
+  "file": "fr0369.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0369/00.wav"
+  ]
+ },
+ "fr0370": {
+  "file": "fr0370.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0370/00.wav"
+  ]
+ },
+ "fr0372": {
+  "file": "fr0372.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0372/00.wav"
+  ]
+ },
+ "fr0371": {
+  "file": "fr0371.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.66,
+  "pieces": [
+   ".audio-pieces/fr0371/00.wav"
+  ]
+ },
+ "fr0351": {
+  "file": "fr0351.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.22,
+  "pieces": [
+   ".audio-pieces/fr0351/00.wav"
+  ]
+ },
+ "fr0374": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "juin",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0374.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.5,
+  "pieces": [
+   ".audio-pieces/fr0374/00.wav"
+  ]
+ },
+ "fr0373": {
+  "file": "fr0373.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.56,
+  "pieces": [
+   ".audio-pieces/fr0373/00.wav"
+  ]
+ },
+ "fr0375": {
+  "file": "fr0375.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0375/00.wav"
+  ]
+ },
+ "fr0376": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "août",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0376.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.45,
+  "pieces": [
+   ".audio-pieces/fr0376/00.wav"
+  ]
+ },
+ "fr0377": {
+  "file": "fr0377.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0377/00.wav"
+  ]
+ },
+ "fr0378": {
+  "file": "fr0378.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0378/00.wav"
+  ]
+ },
+ "fr0379": {
+  "file": "fr0379.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0379/00.wav"
+  ]
+ },
+ "fr0380": {
+  "file": "fr0380.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0380/00.wav"
+  ]
+ },
+ "fr0381": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la semaine",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0381.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0381/00.wav"
+  ]
+ },
+ "fr0382": {
+  "file": "fr0382.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0382/00.wav"
+  ]
+ },
+ "fr0383": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'année",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0383.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.56,
+  "pieces": [
+   ".audio-pieces/fr0383/00.wav"
+  ]
+ },
+ "fr0384": {
+  "file": "fr0384.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.14,
+  "pieces": [
+   ".audio-pieces/fr0384/00.wav"
+  ]
+ },
+ "fr0385": {
+  "file": "fr0385.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.84,
+  "pieces": [
+   ".audio-pieces/fr0385/00.wav"
+  ]
+ },
+ "fr0386": {
+  "file": "fr0386.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.55,
+  "pieces": [
+   ".audio-pieces/fr0386/00.wav"
+  ]
+ },
+ "fr0387": {
+  "file": "fr0387.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0387/00.wav"
+  ]
+ },
+ "fr0388": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "beau",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0388.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.41,
+  "pieces": [
+   ".audio-pieces/fr0388/00.wav"
+  ]
+ },
+ "fr0390": {
+  "file": "fr0390.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0390/00.wav"
+  ]
+ },
+ "fr0389": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "pleuvoir",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0389.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0389/00.wav"
+  ]
+ },
+ "fr0391": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'été",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0391.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0391/00.wav"
+  ]
+ },
+ "fr0392": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'automne",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0392.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0392/00.wav"
+  ]
+ },
+ "fr0393": {
+  "file": "fr0393.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0393/00.wav"
+  ]
+ },
+ "fr0395": {
+  "file": "fr0395.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.83,
+  "pieces": [
+   ".audio-pieces/fr0395/00.wav"
+  ]
+ },
+ "fr0394": {
+  "file": "fr0394.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0394/00.wav"
+  ]
+ },
+ "fr0396": {
+  "file": "fr0396.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.55,
+  "pieces": [
+   ".audio-pieces/fr0396/00.wav"
+  ]
+ },
+ "fr0397": {
+  "file": "fr0397.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.87,
+  "pieces": [
+   ".audio-pieces/fr0397/00.wav"
+  ]
+ },
+ "fr0401": {
+  "file": "fr0401.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.61,
+  "pieces": [
+   ".audio-pieces/fr0401/00.wav"
+  ]
+ },
+ "fr0398": {
+  "file": "fr0398.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.3,
+  "pieces": [
+   ".audio-pieces/fr0398/00.wav"
+  ]
+ },
+ "fr0399": {
+  "file": "fr0399.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0399/00.wav"
+  ]
+ },
+ "fr0400": {
+  "file": "fr0400.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.29,
+  "pieces": [
+   ".audio-pieces/fr0400/00.wav"
+  ]
+ },
+ "fr0402": {
+  "file": "fr0402.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0402/00.wav"
+  ]
+ },
+ "fr0403": {
+  "file": "fr0403.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.73,
+  "pieces": [
+   ".audio-pieces/fr0403/00.wav"
+  ]
+ },
+ "fr0404": {
+  "file": "fr0404.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.69,
+  "pieces": [
+   ".audio-pieces/fr0404/00.wav"
+  ]
+ },
+ "fr0408": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "À Lyon, en août, il fait beau.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0408.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.96,
+  "pieces": [
+   ".audio-pieces/fr0408/00.wav"
+  ]
+ },
+ "fr0410": {
+  "file": "fr0410.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.64,
+  "pieces": [
+   ".audio-pieces/fr0410/00.wav"
+  ]
+ },
+ "fr0406": {
+  "file": "fr0406.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.5,
+  "pieces": [
+   ".audio-pieces/fr0406/00.wav"
+  ]
+ },
+ "fr0412": {
+  "file": "fr0412.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.31,
+  "pieces": [
+   ".audio-pieces/fr0412/00.wav"
+  ]
+ },
+ "fr0411": {
+  "asked": [
+   {
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Et Léa ?",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0411.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0411/00.wav"
+  ]
+ },
+ "fr0405": {
+  "file": "fr0405.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.11,
+  "pieces": [
+   ".audio-pieces/fr0405/00.wav"
+  ]
+ },
+ "fr0414": {
+  "file": "fr0414.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.76,
+  "pieces": [
+   ".audio-pieces/fr0414/00.wav"
+  ]
+ },
+ "fr0415": {
+  "file": "fr0415.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.04,
+  "pieces": [
+   ".audio-pieces/fr0415/00.wav"
+  ]
+ },
+ "fr0416": {
+  "file": "fr0416.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.98,
+  "pieces": [
+   ".audio-pieces/fr0416/00.wav"
+  ]
+ },
+ "fr0407": {
+  "file": "fr0407.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.05,
+  "pieces": [
+   ".audio-pieces/fr0407/00.wav"
+  ]
+ },
+ "fr0413": {
+  "file": "fr0413.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.33,
+  "pieces": [
+   ".audio-pieces/fr0413/00.wav"
+  ]
+ },
+ "fr0417": {
+  "file": "fr0417.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.83,
+  "pieces": [
+   ".audio-pieces/fr0417/00.wav"
+  ]
+ },
+ "fr0418": {
+  "file": "fr0418.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.69,
+  "pieces": [
+   ".audio-pieces/fr0418/00.wav"
+  ]
+ },
+ "fr0420": {
+  "file": "fr0420.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 6.3,
+  "pieces": [
+   ".audio-pieces/fr0420/00.wav"
+  ]
+ },
+ "fr0419": {
+  "file": "fr0419.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.88,
+  "pieces": [
+   ".audio-pieces/fr0419/00.wav"
+  ]
+ },
+ "fr0422": {
+  "file": "fr0422.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.57,
+  "pieces": [
+   ".audio-pieces/fr0422/00.wav"
+  ]
+ },
+ "fr0409": {
+  "file": "fr0409.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.67,
+  "pieces": [
+   ".audio-pieces/fr0409/00.wav"
+  ]
+ },
+ "fr0421": {
+  "file": "fr0421.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0421/00.wav"
+  ]
+ },
+ "fr0423": {
+  "file": "fr0423.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.64,
+  "pieces": [
+   ".audio-pieces/fr0423/00.wav"
+  ]
+ },
+ "fr0424": {
+  "file": "fr0424.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.18,
+  "pieces": [
+   ".audio-pieces/fr0424/00.wav"
+  ]
+ },
+ "fr0425": {
+  "file": "fr0425.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0425/00.wav"
+  ]
+ },
+ "fr0426": {
+  "file": "fr0426.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.3,
+  "pieces": [
+   ".audio-pieces/fr0426/00.wav"
+  ]
+ },
+ "fr0429": {
+  "file": "fr0429.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.83,
+  "pieces": [
+   ".audio-pieces/fr0429/00.wav"
+  ]
+ },
+ "fr0428": {
+  "file": "fr0428.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.62,
+  "pieces": [
+   ".audio-pieces/fr0428/00.wav"
+  ]
+ },
+ "fr0432": {
+  "file": "fr0432.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0432/00.wav"
+  ]
+ },
+ "fr0431": {
+  "file": "fr0431.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0431/00.wav"
+  ]
+ },
+ "fr0427": {
+  "file": "fr0427.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0427/00.wav"
+  ]
+ },
+ "fr0430": {
+  "file": "fr0430.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.64,
+  "pieces": [
+   ".audio-pieces/fr0430/00.wav"
+  ]
+ },
+ "fr0433": {
+  "file": "fr0433.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0433/00.wav"
+  ]
+ },
+ "fr0434": {
+  "file": "fr0434.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.09,
+  "pieces": [
+   ".audio-pieces/fr0434/00.wav"
+  ]
+ },
+ "fr0435": {
+  "file": "fr0435.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0435/00.wav"
+  ]
+ },
+ "fr0436": {
+  "file": "fr0436.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.89,
+  "pieces": [
+   ".audio-pieces/fr0436/00.wav"
+  ]
+ },
+ "fr0438": {
+  "file": "fr0438.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.17,
+  "pieces": [
+   ".audio-pieces/fr0438/00.wav"
+  ]
+ },
+ "fr0439": {
+  "file": "fr0439.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0439/00.wav"
+  ]
+ },
+ "fr0437": {
+  "file": "fr0437.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0437/00.wav"
+  ]
+ },
+ "fr0441": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "y",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0441.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0441/00.wav"
+  ]
+ },
+ "fr0442": {
+  "file": "fr0442.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0442/00.wav"
+  ]
+ },
+ "fr0440": {
+  "file": "fr0440.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0440/00.wav"
+  ]
+ },
+ "fr0443": {
+  "file": "fr0443.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0443/00.wav"
+  ]
+ },
+ "fr0444": {
+  "file": "fr0444.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0444/00.wav"
+  ]
+ },
+ "fr0446": {
+  "file": "fr0446.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0446/00.wav"
+  ]
+ },
+ "fr0445": {
+  "file": "fr0445.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0445/00.wav"
+  ]
+ },
+ "fr0447": {
+  "file": "fr0447.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0447/00.wav"
+  ]
+ },
+ "fr0448": {
+  "file": "fr0448.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0448/00.wav"
+  ]
+ },
+ "fr0450": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "droit",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0450.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0450/00.wav"
+  ]
+ },
+ "fr0449": {
+  "file": "fr0449.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.36,
+  "pieces": [
+   ".audio-pieces/fr0449/00.wav"
+  ]
+ },
+ "fr0451": {
+  "file": "fr0451.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0451/00.wav"
+  ]
+ },
+ "fr0452": {
+  "file": "fr0452.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.09,
+  "pieces": [
+   ".audio-pieces/fr0452/00.wav"
+  ]
+ },
+ "fr0453": {
+  "file": "fr0453.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.46,
+  "pieces": [
+   ".audio-pieces/fr0453/00.wav"
+  ]
+ },
+ "fr0455": {
+  "file": "fr0455.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.95,
+  "pieces": [
+   ".audio-pieces/fr0455/00.wav"
+  ]
+ },
+ "fr0454": {
+  "file": "fr0454.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.75,
+  "pieces": [
+   ".audio-pieces/fr0454/00.wav"
+  ]
+ },
+ "fr0456": {
+  "file": "fr0456.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.5,
+  "pieces": [
+   ".audio-pieces/fr0456/00.wav"
+  ]
+ },
+ "fr0458": {
+  "file": "fr0458.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0458/00.wav"
+  ]
+ },
+ "fr0459": {
+  "file": "fr0459.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0459/00.wav"
+  ]
+ },
+ "fr0457": {
+  "file": "fr0457.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0457/00.wav"
+  ]
+ },
+ "fr0460": {
+  "file": "fr0460.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.44,
+  "pieces": [
+   ".audio-pieces/fr0460/00.wav"
+  ]
+ },
+ "fr0462": {
+  "file": "fr0462.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.65,
+  "pieces": [
+   ".audio-pieces/fr0462/00.wav"
+  ]
+ },
+ "fr0466": {
+  "file": "fr0466.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.35,
+  "pieces": [
+   ".audio-pieces/fr0466/00.wav"
+  ]
+ },
+ "fr0464": {
+  "file": "fr0464.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 4.17,
+  "pieces": [
+   ".audio-pieces/fr0464/00.wav"
+  ]
+ },
+ "fr0468": {
+  "file": "fr0468.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 5.02,
+  "pieces": [
+   ".audio-pieces/fr0468/00.wav"
+  ]
+ },
+ "fr0470": {
+  "file": "fr0470.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0470/00.wav"
+  ]
+ },
+ "fr0463": {
+  "file": "fr0463.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.24,
+  "pieces": [
+   ".audio-pieces/fr0463/00.wav"
+  ]
+ },
+ "fr0471": {
+  "file": "fr0471.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.23,
+  "pieces": [
+   ".audio-pieces/fr0471/00.wav"
+  ]
+ },
+ "fr0472": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Oui. J'habite rue Victor-Hugo, à côté du parc.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0472.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.13,
+  "pieces": [
+   ".audio-pieces/fr0472/00.wav"
+  ]
+ },
+ "fr0473": {
+  "file": "fr0473.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.64,
+  "pieces": [
+   ".audio-pieces/fr0473/00.wav"
+  ]
+ },
+ "fr0467": {
+  "file": "fr0467.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.13,
+  "pieces": [
+   ".audio-pieces/fr0467/00.wav"
+  ]
+ },
+ "fr0474": {
+  "file": "fr0474.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.86,
+  "pieces": [
+   ".audio-pieces/fr0474/00.wav"
+  ]
+ },
+ "fr0475": {
+  "file": "fr0475.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.17,
+  "pieces": [
+   ".audio-pieces/fr0475/00.wav"
+  ]
+ },
+ "fr0477": {
+  "file": "fr0477.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.7,
+  "pieces": [
+   ".audio-pieces/fr0477/00.wav"
+  ]
+ },
+ "fr0479": {
+  "file": "fr0479.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.53,
+  "pieces": [
+   ".audio-pieces/fr0479/00.wav"
+  ]
+ },
+ "fr0476": {
+  "file": "fr0476.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.41,
+  "pieces": [
+   ".audio-pieces/fr0476/00.wav"
+  ]
+ },
+ "fr0478": {
+  "file": "fr0478.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.26,
+  "pieces": [
+   ".audio-pieces/fr0478/00.wav"
+  ]
+ },
+ "fr0480": {
+  "file": "fr0480.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.48,
+  "pieces": [
+   ".audio-pieces/fr0480/00.wav"
+  ]
+ },
+ "fr0461": {
+  "file": "fr0461.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.19,
+  "pieces": [
+   ".audio-pieces/fr0461/00.wav"
+  ]
+ },
+ "fr0483": {
+  "file": "fr0483.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0483/00.wav"
+  ]
+ },
+ "fr0469": {
+  "file": "fr0469.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0469/00.wav"
+  ]
+ },
+ "fr0481": {
+  "file": "fr0481.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.49,
+  "pieces": [
+   ".audio-pieces/fr0481/00.wav"
+  ]
+ },
+ "fr0482": {
+  "file": "fr0482.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.75,
+  "pieces": [
+   ".audio-pieces/fr0482/00.wav"
+  ]
+ },
+ "fr0786": {
+  "file": "fr0786.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.96,
+  "pieces": [
+   ".audio-pieces/fr0786/00.wav"
+  ]
+ },
+ "fr0485": {
+  "file": "fr0485.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.4,
+  "pieces": [
+   ".audio-pieces/fr0485/00.wav"
+  ]
+ },
+ "fr0486": {
+  "file": "fr0486.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.14,
+  "pieces": [
+   ".audio-pieces/fr0486/00.wav"
+  ]
+ },
+ "fr0490": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "prendre",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0490.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0490/00.wav"
+  ]
+ },
+ "fr0487": {
+  "file": "fr0487.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.89,
+  "pieces": [
+   ".audio-pieces/fr0487/00.wav"
+  ]
+ },
+ "fr0488": {
+  "file": "fr0488.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.79,
+  "pieces": [
+   ".audio-pieces/fr0488/00.wav"
+  ]
+ },
+ "fr0491": {
+  "file": "fr0491.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0491/00.wav"
+  ]
+ },
+ "fr0489": {
+  "file": "fr0489.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.33,
+  "pieces": [
+   ".audio-pieces/fr0489/00.wav"
+  ]
+ },
+ "fr0492": {
+  "file": "fr0492.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0492/00.wav"
+  ]
+ },
+ "fr0493": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le train",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0493.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0493/00.wav"
+  ]
+ },
+ "fr0495": {
+  "file": "fr0495.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0495/00.wav"
+  ]
+ },
+ "fr0494": {
+  "file": "fr0494.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0494/00.wav"
+  ]
+ },
+ "fr0496": {
+  "file": "fr0496.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0496/00.wav"
+  ]
+ },
+ "fr0497": {
+  "file": "fr0497.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0497/00.wav"
+  ]
+ },
+ "fr0498": {
+  "file": "fr0498.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0498/00.wav"
+  ]
+ },
+ "fr0500": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "quand",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0500.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.36,
+  "pieces": [
+   ".audio-pieces/fr0500/00.wav"
+  ]
+ },
+ "fr0499": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'arrêt",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0499.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.56,
+  "pieces": [
+   ".audio-pieces/fr0499/00.wav"
+  ]
+ },
+ "fr0501": {
+  "file": "fr0501.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.66,
+  "pieces": [
+   ".audio-pieces/fr0501/00.wav"
+  ]
+ },
+ "fr0502": {
+  "file": "fr0502.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0502/00.wav"
+  ]
+ },
+ "fr0503": {
+  "file": "fr0503.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0503/00.wav"
+  ]
+ },
+ "fr0465": {
+  "file": "fr0465.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.91,
+  "pieces": [
+   ".audio-pieces/fr0465/00.wav"
+  ]
+ },
+ "fr0504": {
+  "file": "fr0504.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0504/00.wav"
+  ]
+ },
+ "fr0506": {
+  "file": "fr0506.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0506/00.wav"
+  ]
+ },
+ "fr0505": {
+  "file": "fr0505.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0505/00.wav"
+  ]
+ },
+ "fr0507": {
+  "file": "fr0507.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.09,
+  "pieces": [
+   ".audio-pieces/fr0507/00.wav"
+  ]
+ },
+ "fr0509": {
+  "file": "fr0509.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.54,
+  "pieces": [
+   ".audio-pieces/fr0509/00.wav"
+  ]
+ },
+ "fr0787": {
+  "file": "fr0787.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.27,
+  "pieces": [
+   ".audio-pieces/fr0787/00.wav"
+  ]
+ },
+ "fr0508": {
+  "file": "fr0508.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.28,
+  "pieces": [
+   ".audio-pieces/fr0508/00.wav"
+  ]
+ },
+ "fr0511": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Karim va au travail à vélo.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0511.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.72,
+  "pieces": [
+   ".audio-pieces/fr0511/00.wav"
+  ]
+ },
+ "fr0512": {
+  "file": "fr0512.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.38,
+  "pieces": [
+   ".audio-pieces/fr0512/00.wav"
+  ]
+ },
+ "fr0513": {
+  "file": "fr0513.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.36,
+  "pieces": [
+   ".audio-pieces/fr0513/00.wav"
+  ]
+ },
+ "fr0514": {
+  "file": "fr0514.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.7,
+  "pieces": [
+   ".audio-pieces/fr0514/00.wav"
+  ]
+ },
+ "fr0517": {
+  "file": "fr0517.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.62,
+  "pieces": [
+   ".audio-pieces/fr0517/00.wav"
+  ]
+ },
+ "fr0519": {
+  "file": "fr0519.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0519/00.wav"
+  ]
+ },
+ "fr0518": {
+  "file": "fr0518.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0518/00.wav"
+  ]
+ },
+ "fr0520": {
+  "file": "fr0520.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 4.17,
+  "pieces": [
+   ".audio-pieces/fr0520/00.wav"
+  ]
+ },
+ "fr0515": {
+  "file": "fr0515.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.16,
+  "pieces": [
+   ".audio-pieces/fr0515/00.wav"
+  ]
+ },
+ "fr0522": {
+  "file": "fr0522.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.06,
+  "pieces": [
+   ".audio-pieces/fr0522/00.wav"
+  ]
+ },
+ "fr0521": {
+  "file": "fr0521.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.45,
+  "pieces": [
+   ".audio-pieces/fr0521/00.wav"
+  ]
+ },
+ "fr0524": {
+  "file": "fr0524.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0524/00.wav"
+  ]
+ },
+ "fr0516": {
+  "file": "fr0516.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.95,
+  "pieces": [
+   ".audio-pieces/fr0516/00.wav"
+  ]
+ },
+ "fr0528": {
+  "file": "fr0528.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.69,
+  "pieces": [
+   ".audio-pieces/fr0528/00.wav"
+  ]
+ },
+ "fr0527": {
+  "file": "fr0527.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 0.54,
+  "pieces": [
+   ".audio-pieces/fr0527/00.wav"
+  ]
+ },
+ "fr0526": {
+  "file": "fr0526.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.37,
+  "pieces": [
+   ".audio-pieces/fr0526/00.wav"
+  ]
+ },
+ "fr0525": {
+  "file": "fr0525.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.0,
+  "pieces": [
+   ".audio-pieces/fr0525/00.wav"
+  ]
+ },
+ "fr0530": {
+  "file": "fr0530.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.06,
+  "pieces": [
+   ".audio-pieces/fr0530/00.wav"
+  ]
+ },
+ "fr0532": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Et dimanche, le train pour Lyon part quand ?",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0532.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.38,
+  "pieces": [
+   ".audio-pieces/fr0532/00.wav"
+  ]
+ },
+ "fr0531": {
+  "file": "fr0531.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0531/00.wav"
+  ]
+ },
+ "fr0534": {
+  "file": "fr0534.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.12,
+  "pieces": [
+   ".audio-pieces/fr0534/00.wav"
+  ]
+ },
+ "fr0536": {
+  "file": "fr0536.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.88,
+  "pieces": [
+   ".audio-pieces/fr0536/00.wav"
+  ]
+ },
+ "fr0533": {
+  "file": "fr0533.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.29,
+  "pieces": [
+   ".audio-pieces/fr0533/00.wav"
+  ]
+ },
+ "fr0529": {
+  "file": "fr0529.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.92,
+  "pieces": [
+   ".audio-pieces/fr0529/00.wav"
+  ]
+ },
+ "fr0788": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Karim va au travail à vélo.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0788.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.72,
+  "pieces": [
+   ".audio-pieces/fr0788/00.wav"
+  ]
+ },
+ "fr0523": {
+  "file": "fr0523.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.13,
+  "pieces": [
+   ".audio-pieces/fr0523/00.wav"
+  ]
+ },
+ "fr0535": {
+  "file": "fr0535.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0535/00.wav"
+  ]
+ },
+ "fr0539": {
+  "file": "fr0539.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.74,
+  "pieces": [
+   ".audio-pieces/fr0539/00.wav"
+  ]
+ },
+ "fr0540": {
+  "file": "fr0540.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.25,
+  "pieces": [
+   ".audio-pieces/fr0540/00.wav"
+  ]
+ },
+ "fr0538": {
+  "file": "fr0538.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.08,
+  "pieces": [
+   ".audio-pieces/fr0538/00.wav"
+  ]
+ },
+ "fr0541": {
+  "file": "fr0541.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.31,
+  "pieces": [
+   ".audio-pieces/fr0541/00.wav"
+  ]
+ },
+ "fr0542": {
+  "file": "fr0542.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.43,
+  "pieces": [
+   ".audio-pieces/fr0542/00.wav"
+  ]
+ },
+ "fr0543": {
+  "file": "fr0543.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.21,
+  "pieces": [
+   ".audio-pieces/fr0543/00.wav"
+  ]
+ },
+ "fr0545": {
+  "file": "fr0545.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0545/00.wav"
+  ]
+ },
+ "fr0546": {
+  "file": "fr0546.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.58,
+  "pieces": [
+   ".audio-pieces/fr0546/00.wav"
+  ]
+ },
+ "fr0549": {
+  "file": "fr0549.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.68,
+  "pieces": [
+   ".audio-pieces/fr0549/00.wav"
+  ]
+ },
+ "fr0548": {
+  "file": "fr0548.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0548/00.wav"
+  ]
+ },
+ "fr0544": {
+  "file": "fr0544.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.42,
+  "pieces": [
+   ".audio-pieces/fr0544/00.wav"
+  ]
+ },
+ "fr0547": {
+  "file": "fr0547.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0547/00.wav"
+  ]
+ },
+ "fr0550": {
+  "file": "fr0550.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0550/00.wav"
+  ]
+ },
+ "fr0551": {
+  "file": "fr0551.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0551/00.wav"
+  ]
+ },
+ "fr0552": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'agneau",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0552.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0552/00.wav"
+  ]
+ },
+ "fr0553": {
+  "file": "fr0553.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0553/00.wav"
+  ]
+ },
+ "fr0554": {
+  "file": "fr0554.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0554/00.wav"
+  ]
+ },
+ "fr0557": {
+  "file": "fr0557.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0557/00.wav"
+  ]
+ },
+ "fr0556": {
+  "file": "fr0556.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0556/00.wav"
+  ]
+ },
+ "fr0555": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le fruit",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0555.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.71,
+  "pieces": [
+   ".audio-pieces/fr0555/00.wav"
+  ]
+ },
+ "fr0559": {
+  "file": "fr0559.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0559/00.wav"
+  ]
+ },
+ "fr0558": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'oignon",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0558.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.59,
+  "pieces": [
+   ".audio-pieces/fr0558/00.wav"
+  ]
+ },
+ "fr0560": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'eau",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0560.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0560/00.wav"
+  ]
+ },
+ "fr0561": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'œuf",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0561.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0561/00.wav"
+  ]
+ },
+ "fr0562": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "halal",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0562.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.58,
+  "pieces": [
+   ".audio-pieces/fr0562/00.wav"
+  ]
+ },
+ "fr0563": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le kilo",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0563.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.71,
+  "pieces": [
+   ".audio-pieces/fr0563/00.wav"
+  ]
+ },
+ "fr0565": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'euro",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0565.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.54,
+  "pieces": [
+   ".audio-pieces/fr0565/00.wav"
+  ]
+ },
+ "fr0564": {
+  "file": "fr0564.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0564/00.wav"
+  ]
+ },
+ "fr0566": {
+  "file": "fr0566.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0566/00.wav"
+  ]
+ },
+ "fr0567": {
+  "file": "fr0567.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0567/00.wav"
+  ]
+ },
+ "fr0568": {
+  "file": "fr0568.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0568/00.wav"
+  ]
+ },
+ "fr0569": {
+  "file": "fr0569.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.8,
+  "pieces": [
+   ".audio-pieces/fr0569/00.wav"
+  ]
+ },
+ "fr0571": {
+  "file": "fr0571.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0571/00.wav"
+  ]
+ },
+ "fr0570": {
+  "file": "fr0570.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0570/00.wav"
+  ]
+ },
+ "fr0574": {
+  "file": "fr0574.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.64,
+  "pieces": [
+   ".audio-pieces/fr0574/00.wav"
+  ]
+ },
+ "fr0573": {
+  "file": "fr0573.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0573/00.wav"
+  ]
+ },
+ "fr0575": {
+  "file": "fr0575.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.95,
+  "pieces": [
+   ".audio-pieces/fr0575/00.wav"
+  ]
+ },
+ "fr0572": {
+  "file": "fr0572.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.32,
+  "pieces": [
+   ".audio-pieces/fr0572/00.wav"
+  ]
+ },
+ "fr0576": {
+  "file": "fr0576.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.92,
+  "pieces": [
+   ".audio-pieces/fr0576/00.wav"
+  ]
+ },
+ "fr0577": {
+  "file": "fr0577.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.28,
+  "pieces": [
+   ".audio-pieces/fr0577/00.wav"
+  ]
+ },
+ "fr0580": {
+  "file": "fr0580.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.26,
+  "pieces": [
+   ".audio-pieces/fr0580/00.wav"
+  ]
+ },
+ "fr0583": {
+  "file": "fr0583.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.53,
+  "pieces": [
+   ".audio-pieces/fr0583/00.wav"
+  ]
+ },
+ "fr0579": {
+  "file": "fr0579.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.08,
+  "pieces": [
+   ".audio-pieces/fr0579/00.wav"
+  ]
+ },
+ "fr0586": {
+  "file": "fr0586.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0586/00.wav"
+  ]
+ },
+ "fr0581": {
+  "file": "fr0581.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 4.13,
+  "pieces": [
+   ".audio-pieces/fr0581/00.wav"
+  ]
+ },
+ "fr0585": {
+  "file": "fr0585.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.88,
+  "pieces": [
+   ".audio-pieces/fr0585/00.wav"
+  ]
+ },
+ "fr0588": {
+  "file": "fr0588.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.21,
+  "pieces": [
+   ".audio-pieces/fr0588/00.wav"
+  ]
+ },
+ "fr0589": {
+  "file": "fr0589.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.99,
+  "pieces": [
+   ".audio-pieces/fr0589/00.wav"
+  ]
+ },
+ "fr0584": {
+  "file": "fr0584.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0584/00.wav"
+  ]
+ },
+ "fr0590": {
+  "file": "fr0590.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.69,
+  "pieces": [
+   ".audio-pieces/fr0590/00.wav"
+  ]
+ },
+ "fr0592": {
+  "file": "fr0592.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.39,
+  "pieces": [
+   ".audio-pieces/fr0592/00.wav"
+  ]
+ },
+ "fr0594": {
+  "file": "fr0594.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.11,
+  "pieces": [
+   ".audio-pieces/fr0594/00.wav"
+  ]
+ },
+ "fr0578": {
+  "file": "fr0578.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.12,
+  "pieces": [
+   ".audio-pieces/fr0578/00.wav"
+  ]
+ },
+ "fr0587": {
+  "file": "fr0587.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.89,
+  "pieces": [
+   ".audio-pieces/fr0587/00.wav"
+  ]
+ },
+ "fr0582": {
+  "file": "fr0582.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.85,
+  "pieces": [
+   ".audio-pieces/fr0582/00.wav"
+  ]
+ },
+ "fr0596": {
+  "file": "fr0596.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0596/00.wav"
+  ]
+ },
+ "fr0591": {
+  "file": "fr0591.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.69,
+  "pieces": [
+   ".audio-pieces/fr0591/00.wav"
+  ]
+ },
+ "fr0598": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Et le poulet ? Il y a une boucherie halal en face.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0598.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.52,
+  "pieces": [
+   ".audio-pieces/fr0598/00.wav"
+  ]
+ },
+ "fr0600": {
+  "file": "fr0600.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0600/00.wav"
+  ]
+ },
+ "fr0599": {
+  "file": "fr0599.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.7,
+  "pieces": [
+   ".audio-pieces/fr0599/00.wav"
+  ]
+ },
+ "fr0601": {
+  "file": "fr0601.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.4,
+  "pieces": [
+   ".audio-pieces/fr0601/00.wav"
+  ]
+ },
+ "fr0602": {
+  "file": "fr0602.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.16,
+  "pieces": [
+   ".audio-pieces/fr0602/00.wav"
+  ]
+ },
+ "fr0603": {
+  "file": "fr0603.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0603/00.wav"
+  ]
+ },
+ "fr0595": {
+  "file": "fr0595.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.63,
+  "pieces": [
+   ".audio-pieces/fr0595/00.wav"
+  ]
+ },
+ "fr0606": {
+  "file": "fr0606.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0606/00.wav"
+  ]
+ },
+ "fr0607": {
+  "file": "fr0607.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0607/00.wav"
+  ]
+ },
+ "fr0604": {
+  "file": "fr0604.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0604/00.wav"
+  ]
+ },
+ "fr0597": {
+  "file": "fr0597.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.04,
+  "pieces": [
+   ".audio-pieces/fr0597/00.wav"
+  ]
+ },
+ "fr0608": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le jus",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0608.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0608/00.wav"
+  ]
+ },
+ "fr0609": {
+  "file": "fr0609.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0609/00.wav"
+  ]
+ },
+ "fr0610": {
+  "file": "fr0610.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0610/00.wav"
+  ]
+ },
+ "fr0612": {
+  "file": "fr0612.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0612/00.wav"
+  ]
+ },
+ "fr0611": {
+  "file": "fr0611.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0611/00.wav"
+  ]
+ },
+ "fr0613": {
+  "file": "fr0613.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0613/00.wav"
+  ]
+ },
+ "fr0605": {
+  "file": "fr0605.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.17,
+  "pieces": [
+   ".audio-pieces/fr0605/00.wav"
+  ]
+ },
+ "fr0614": {
+  "file": "fr0614.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0614/00.wav"
+  ]
+ },
+ "fr0615": {
+  "file": "fr0615.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0615/00.wav"
+  ]
+ },
+ "fr0616": {
+  "file": "fr0616.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.53,
+  "pieces": [
+   ".audio-pieces/fr0616/00.wav"
+  ]
+ },
+ "fr0618": {
+  "file": "fr0618.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0618/00.wav"
+  ]
+ },
+ "fr0617": {
+  "file": "fr0617.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.68,
+  "pieces": [
+   ".audio-pieces/fr0617/00.wav"
+  ]
+ },
+ "fr0619": {
+  "file": "fr0619.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0619/00.wav"
+  ]
+ },
+ "fr0620": {
+  "file": "fr0620.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.28,
+  "pieces": [
+   ".audio-pieces/fr0620/00.wav"
+  ]
+ },
+ "fr0621": {
+  "file": "fr0621.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.71,
+  "pieces": [
+   ".audio-pieces/fr0621/00.wav"
+  ]
+ },
+ "fr0623": {
+  "file": "fr0623.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.38,
+  "pieces": [
+   ".audio-pieces/fr0623/00.wav"
+  ]
+ },
+ "fr0593": {
+  "file": "fr0593.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.35,
+  "pieces": [
+   ".audio-pieces/fr0593/00.wav"
+  ]
+ },
+ "fr0625": {
+  "file": "fr0625.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.68,
+  "pieces": [
+   ".audio-pieces/fr0625/00.wav"
+  ]
+ },
+ "fr0622": {
+  "file": "fr0622.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr0622/00.wav"
+  ]
+ },
+ "fr0624": {
+  "file": "fr0624.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.1,
+  "pieces": [
+   ".audio-pieces/fr0624/00.wav"
+  ]
+ },
+ "fr0626": {
+  "file": "fr0626.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0626/00.wav"
+  ]
+ },
+ "fr0627": {
+  "file": "fr0627.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.23,
+  "pieces": [
+   ".audio-pieces/fr0627/00.wav"
+  ]
+ },
+ "fr0629": {
+  "file": "fr0629.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0629/00.wav"
+  ]
+ },
+ "fr0628": {
+  "file": "fr0628.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.91,
+  "pieces": [
+   ".audio-pieces/fr0628/00.wav"
+  ]
+ },
+ "fr0631": {
+  "file": "fr0631.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0631/00.wav"
+  ]
+ },
+ "fr0630": {
+  "file": "fr0630.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.46,
+  "pieces": [
+   ".audio-pieces/fr0630/00.wav"
+  ]
+ },
+ "fr0633": {
+  "file": "fr0633.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.71,
+  "pieces": [
+   ".audio-pieces/fr0633/00.wav"
+  ]
+ },
+ "fr0632": {
+  "file": "fr0632.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.68,
+  "pieces": [
+   ".audio-pieces/fr0632/00.wav"
+  ]
+ },
+ "fr0635": {
+  "file": "fr0635.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.78,
+  "pieces": [
+   ".audio-pieces/fr0635/00.wav"
+  ]
+ },
+ "fr0634": {
+  "file": "fr0634.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.53,
+  "pieces": [
+   ".audio-pieces/fr0634/00.wav"
+  ]
+ },
+ "fr0637": {
+  "file": "fr0637.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.56,
+  "pieces": [
+   ".audio-pieces/fr0637/00.wav"
+  ]
+ },
+ "fr0639": {
+  "file": "fr0639.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.89,
+  "pieces": [
+   ".audio-pieces/fr0639/00.wav"
+  ]
+ },
+ "fr0640": {
+  "file": "fr0640.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.21,
+  "pieces": [
+   ".audio-pieces/fr0640/00.wav"
+  ]
+ },
+ "fr0642": {
+  "file": "fr0642.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.43,
+  "pieces": [
+   ".audio-pieces/fr0642/00.wav"
+  ]
+ },
+ "fr0636": {
+  "file": "fr0636.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.04,
+  "pieces": [
+   ".audio-pieces/fr0636/00.wav"
+  ]
+ },
+ "fr0638": {
+  "file": "fr0638.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 0.73,
+  "pieces": [
+   ".audio-pieces/fr0638/00.wav"
+  ]
+ },
+ "fr0641": {
+  "file": "fr0641.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.2,
+  "pieces": [
+   ".audio-pieces/fr0641/00.wav"
+  ]
+ },
+ "fr0644": {
+  "file": "fr0644.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.78,
+  "pieces": [
+   ".audio-pieces/fr0644/00.wav"
+  ]
+ },
+ "fr0646": {
+  "file": "fr0646.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.48,
+  "pieces": [
+   ".audio-pieces/fr0646/00.wav"
+  ]
+ },
+ "fr0647": {
+  "file": "fr0647.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0647/00.wav"
+  ]
+ },
+ "fr0648": {
+  "file": "fr0648.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.6,
+  "pieces": [
+   ".audio-pieces/fr0648/00.wav"
+  ]
+ },
+ "fr0650": {
+  "file": "fr0650.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.86,
+  "pieces": [
+   ".audio-pieces/fr0650/00.wav"
+  ]
+ },
+ "fr0652": {
+  "file": "fr0652.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.85,
+  "pieces": [
+   ".audio-pieces/fr0652/00.wav"
+  ]
+ },
+ "fr0645": {
+  "file": "fr0645.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.61,
+  "pieces": [
+   ".audio-pieces/fr0645/00.wav"
+  ]
+ },
+ "fr0654": {
+  "file": "fr0654.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0654/00.wav"
+  ]
+ },
+ "fr0651": {
+  "file": "fr0651.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.47,
+  "pieces": [
+   ".audio-pieces/fr0651/00.wav"
+  ]
+ },
+ "fr0656": {
+  "file": "fr0656.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0656/00.wav"
+  ]
+ },
+ "fr0643": {
+  "file": "fr0643.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.25,
+  "pieces": [
+   ".audio-pieces/fr0643/00.wav"
+  ]
+ },
+ "fr0655": {
+  "file": "fr0655.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.39,
+  "pieces": [
+   ".audio-pieces/fr0655/00.wav"
+  ]
+ },
+ "fr0657": {
+  "file": "fr0657.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.22,
+  "pieces": [
+   ".audio-pieces/fr0657/00.wav"
+  ]
+ },
+ "fr0658": {
+  "file": "fr0658.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0658/00.wav"
+  ]
+ },
+ "fr0649": {
+  "file": "fr0649.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.89,
+  "pieces": [
+   ".audio-pieces/fr0649/00.wav"
+  ]
+ },
+ "fr0659": {
+  "file": "fr0659.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0659/00.wav"
+  ]
+ },
+ "fr0660": {
+  "file": "fr0660.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.46,
+  "pieces": [
+   ".audio-pieces/fr0660/00.wav"
+  ]
+ },
+ "fr0661": {
+  "file": "fr0661.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.79,
+  "pieces": [
+   ".audio-pieces/fr0661/00.wav"
+  ]
+ },
+ "fr0663": {
+  "file": "fr0663.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.05,
+  "pieces": [
+   ".audio-pieces/fr0663/00.wav"
+  ]
+ },
+ "fr0665": {
+  "file": "fr0665.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.85,
+  "pieces": [
+   ".audio-pieces/fr0665/00.wav"
+  ]
+ },
+ "fr0664": {
+  "file": "fr0664.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0664/00.wav"
+  ]
+ },
+ "fr0666": {
+  "file": "fr0666.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0666/00.wav"
+  ]
+ },
+ "fr0667": {
+  "file": "fr0667.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0667/00.wav"
+  ]
+ },
+ "fr0668": {
+  "file": "fr0668.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0668/00.wav"
+  ]
+ },
+ "fr0662": {
+  "file": "fr0662.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.68,
+  "pieces": [
+   ".audio-pieces/fr0662/00.wav"
+  ]
+ },
+ "fr0669": {
+  "file": "fr0669.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0669/00.wav"
+  ]
+ },
+ "fr0670": {
+  "file": "fr0670.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.82,
+  "pieces": [
+   ".audio-pieces/fr0670/00.wav"
+  ]
+ },
+ "fr0673": {
+  "file": "fr0673.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0673/00.wav"
+  ]
+ },
+ "fr0671": {
+  "file": "fr0671.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.57,
+  "pieces": [
+   ".audio-pieces/fr0671/00.wav"
+  ]
+ },
+ "fr0672": {
+  "file": "fr0672.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.65,
+  "pieces": [
+   ".audio-pieces/fr0672/00.wav"
+  ]
+ },
+ "fr0674": {
+  "file": "fr0674.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.22,
+  "pieces": [
+   ".audio-pieces/fr0674/00.wav"
+  ]
+ },
+ "fr0675": {
+  "file": "fr0675.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.54,
+  "pieces": [
+   ".audio-pieces/fr0675/00.wav"
+  ]
+ },
+ "fr0676": {
+  "file": "fr0676.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0676/00.wav"
+  ]
+ },
+ "fr0677": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "trop",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0677.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.48,
+  "pieces": [
+   ".audio-pieces/fr0677/00.wav"
+  ]
+ },
+ "fr0678": {
+  "file": "fr0678.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.44,
+  "pieces": [
+   ".audio-pieces/fr0678/00.wav"
+  ]
+ },
+ "fr0680": {
+  "file": "fr0680.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0680/00.wav"
+  ]
+ },
+ "fr0679": {
+  "file": "fr0679.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.39,
+  "pieces": [
+   ".audio-pieces/fr0679/00.wav"
+  ]
+ },
+ "fr0681": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "ces",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0681.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.44,
+  "pieces": [
+   ".audio-pieces/fr0681/00.wav"
+  ]
+ },
+ "fr0682": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le magasin",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0682.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0682/00.wav"
+  ]
+ },
+ "fr0683": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "essayer",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0683.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0683/00.wav"
+  ]
+ },
+ "fr0684": {
+  "file": "fr0684.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.6,
+  "pieces": [
+   ".audio-pieces/fr0684/00.wav"
+  ]
+ },
+ "fr0686": {
+  "file": "fr0686.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.24,
+  "pieces": [
+   ".audio-pieces/fr0686/00.wav"
+  ]
+ },
+ "fr0685": {
+  "file": "fr0685.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.06,
+  "pieces": [
+   ".audio-pieces/fr0685/00.wav"
+  ]
+ },
+ "fr0688": {
+  "file": "fr0688.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.04,
+  "pieces": [
+   ".audio-pieces/fr0688/00.wav"
+  ]
+ },
+ "fr0687": {
+  "file": "fr0687.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0687/00.wav"
+  ]
+ },
+ "fr0690": {
+  "file": "fr0690.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.3,
+  "pieces": [
+   ".audio-pieces/fr0690/00.wav"
+  ]
+ },
+ "fr0689": {
+  "file": "fr0689.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.43,
+  "pieces": [
+   ".audio-pieces/fr0689/00.wav"
+  ]
+ },
+ "fr0692": {
+  "file": "fr0692.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.37,
+  "pieces": [
+   ".audio-pieces/fr0692/00.wav"
+  ]
+ },
+ "fr0691": {
+  "file": "fr0691.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.28,
+  "pieces": [
+   ".audio-pieces/fr0691/00.wav"
+  ]
+ },
+ "fr0695": {
+  "file": "fr0695.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.68,
+  "pieces": [
+   ".audio-pieces/fr0695/00.wav"
+  ]
+ },
+ "fr0693": {
+  "file": "fr0693.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.54,
+  "pieces": [
+   ".audio-pieces/fr0693/00.wav"
+  ]
+ },
+ "fr0697": {
+  "file": "fr0697.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.84,
+  "pieces": [
+   ".audio-pieces/fr0697/00.wav"
+  ]
+ },
+ "fr0696": {
+  "file": "fr0696.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0696/00.wav"
+  ]
+ },
+ "fr0699": {
+  "file": "fr0699.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0699/00.wav"
+  ]
+ },
+ "fr0701": {
+  "file": "fr0701.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.48,
+  "pieces": [
+   ".audio-pieces/fr0701/00.wav"
+  ]
+ },
+ "fr0703": {
+  "file": "fr0703.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.12,
+  "pieces": [
+   ".audio-pieces/fr0703/00.wav"
+  ]
+ },
+ "fr0705": {
+  "file": "fr0705.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.11,
+  "pieces": [
+   ".audio-pieces/fr0705/00.wav"
+  ]
+ },
+ "fr0706": {
+  "file": "fr0706.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.2,
+  "pieces": [
+   ".audio-pieces/fr0706/00.wav"
+  ]
+ },
+ "fr0707": {
+  "file": "fr0707.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.66,
+  "pieces": [
+   ".audio-pieces/fr0707/00.wav"
+  ]
+ },
+ "fr0700": {
+  "file": "fr0700.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0700/00.wav"
+  ]
+ },
+ "fr0708": {
+  "file": "fr0708.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0708/00.wav"
+  ]
+ },
+ "fr0702": {
+  "file": "fr0702.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.97,
+  "pieces": [
+   ".audio-pieces/fr0702/00.wav"
+  ]
+ },
+ "fr0709": {
+  "file": "fr0709.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.73,
+  "pieces": [
+   ".audio-pieces/fr0709/00.wav"
+  ]
+ },
+ "fr0694": {
+  "file": "fr0694.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.22,
+  "pieces": [
+   ".audio-pieces/fr0694/00.wav"
+  ]
+ },
+ "fr0711": {
+  "file": "fr0711.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0711/00.wav"
+  ]
+ },
+ "fr0710": {
+  "file": "fr0710.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.0,
+  "pieces": [
+   ".audio-pieces/fr0710/00.wav"
+  ]
+ },
+ "fr0653": {
+  "file": "fr0653.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.12,
+  "pieces": [
+   ".audio-pieces/fr0653/00.wav"
+  ]
+ },
+ "fr0713": {
+  "file": "fr0713.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0713/00.wav"
+  ]
+ },
+ "fr0712": {
+  "file": "fr0712.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0712/00.wav"
+  ]
+ },
+ "fr0715": {
+  "file": "fr0715.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0715/00.wav"
+  ]
+ },
+ "fr0714": {
+  "file": "fr0714.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.82,
+  "pieces": [
+   ".audio-pieces/fr0714/00.wav"
+  ]
+ },
+ "fr0717": {
+  "file": "fr0717.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0717/00.wav"
+  ]
+ },
+ "fr0719": {
+  "file": "fr0719.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0719/00.wav"
+  ]
+ },
+ "fr0718": {
+  "file": "fr0718.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.57,
+  "pieces": [
+   ".audio-pieces/fr0718/00.wav"
+  ]
+ },
+ "fr0716": {
+  "file": "fr0716.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.94,
+  "pieces": [
+   ".audio-pieces/fr0716/00.wav"
+  ]
+ },
+ "fr0720": {
+  "file": "fr0720.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.3,
+  "pieces": [
+   ".audio-pieces/fr0720/00.wav"
+  ]
+ },
+ "fr0724": {
+  "file": "fr0724.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0724/00.wav"
+  ]
+ },
+ "fr0721": {
+  "file": "fr0721.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.31,
+  "pieces": [
+   ".audio-pieces/fr0721/00.wav"
+  ]
+ },
+ "fr0722": {
+  "file": "fr0722.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.6,
+  "pieces": [
+   ".audio-pieces/fr0722/00.wav"
+  ]
+ },
+ "fr0698": {
+  "file": "fr0698.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.62,
+  "pieces": [
+   ".audio-pieces/fr0698/00.wav"
+  ]
+ },
+ "fr0725": {
+  "file": "fr0725.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0725/00.wav"
+  ]
+ },
+ "fr0726": {
+  "file": "fr0726.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.89,
+  "pieces": [
+   ".audio-pieces/fr0726/00.wav"
+  ]
+ },
+ "fr0723": {
+  "file": "fr0723.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.04,
+  "pieces": [
+   ".audio-pieces/fr0723/00.wav"
+  ]
+ },
+ "fr0727": {
+  "file": "fr0727.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0727/00.wav"
+  ]
+ },
+ "fr0728": {
+  "file": "fr0728.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0728/00.wav"
+  ]
+ },
+ "fr0729": {
+  "file": "fr0729.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0729/00.wav"
+  ]
+ },
+ "fr0730": {
+  "file": "fr0730.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr0730/00.wav"
+  ]
+ },
+ "fr0731": {
+  "file": "fr0731.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0731/00.wav"
+  ]
+ },
+ "fr0732": {
+  "file": "fr0732.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0732/00.wav"
+  ]
+ },
+ "fr0733": {
+  "file": "fr0733.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0733/00.wav"
+  ]
+ },
+ "fr0734": {
+  "file": "fr0734.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0734/00.wav"
+  ]
+ },
+ "fr0735": {
+  "file": "fr0735.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.88,
+  "pieces": [
+   ".audio-pieces/fr0735/00.wav"
+  ]
+ },
+ "fr0737": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "louer",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0737.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.49,
+  "pieces": [
+   ".audio-pieces/fr0737/00.wav"
+  ]
+ },
+ "fr0736": {
+  "file": "fr0736.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.77,
+  "pieces": [
+   ".audio-pieces/fr0736/00.wav"
+  ]
+ },
+ "fr0738": {
+  "file": "fr0738.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0738/00.wav"
+  ]
+ },
+ "fr0739": {
+  "file": "fr0739.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.81,
+  "pieces": [
+   ".audio-pieces/fr0739/00.wav"
+  ]
+ },
+ "fr0740": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "dans",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0740.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.41,
+  "pieces": [
+   ".audio-pieces/fr0740/00.wav"
+  ]
+ },
+ "fr0741": {
+  "file": "fr0741.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0741/00.wav"
+  ]
+ },
+ "fr0742": {
+  "file": "fr0742.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.51,
+  "pieces": [
+   ".audio-pieces/fr0742/00.wav"
+  ]
+ },
+ "fr0743": {
+  "file": "fr0743.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0743/00.wav"
+  ]
+ },
+ "fr0745": {
+  "file": "fr0745.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0745/00.wav"
+  ]
+ },
+ "fr0746": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "chez",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0746.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.42,
+  "pieces": [
+   ".audio-pieces/fr0746/00.wav"
+  ]
+ },
+ "fr0744": {
+  "file": "fr0744.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.9,
+  "pieces": [
+   ".audio-pieces/fr0744/00.wav"
+  ]
+ },
+ "fr0747": {
+  "file": "fr0747.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.5,
+  "pieces": [
+   ".audio-pieces/fr0747/00.wav"
+  ]
+ },
+ "fr0749": {
+  "file": "fr0749.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.36,
+  "pieces": [
+   ".audio-pieces/fr0749/00.wav"
+  ]
+ },
+ "fr0750": {
+  "file": "fr0750.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.35,
+  "pieces": [
+   ".audio-pieces/fr0750/00.wav"
+  ]
+ },
+ "fr0748": {
+  "file": "fr0748.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.57,
+  "pieces": [
+   ".audio-pieces/fr0748/00.wav"
+  ]
+ },
+ "fr0751": {
+  "file": "fr0751.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.24,
+  "pieces": [
+   ".audio-pieces/fr0751/00.wav"
+  ]
+ },
+ "fr0753": {
+  "file": "fr0753.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.45,
+  "pieces": [
+   ".audio-pieces/fr0753/00.wav"
+  ]
+ },
+ "fr0754": {
+  "file": "fr0754.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.98,
+  "pieces": [
+   ".audio-pieces/fr0754/00.wav"
+  ]
+ },
+ "fr0752": {
+  "file": "fr0752.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.05,
+  "pieces": [
+   ".audio-pieces/fr0752/00.wav"
+  ]
+ },
+ "fr0755": {
+  "file": "fr0755.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.48,
+  "pieces": [
+   ".audio-pieces/fr0755/00.wav"
+  ]
+ },
+ "fr0757": {
+  "file": "fr0757.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.6,
+  "pieces": [
+   ".audio-pieces/fr0757/00.wav"
+  ]
+ },
+ "fr0761": {
+  "file": "fr0761.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.17,
+  "pieces": [
+   ".audio-pieces/fr0761/00.wav"
+  ]
+ },
+ "fr0759": {
+  "file": "fr0759.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.42,
+  "pieces": [
+   ".audio-pieces/fr0759/00.wav"
+  ]
+ },
+ "fr0758": {
+  "file": "fr0758.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.26,
+  "pieces": [
+   ".audio-pieces/fr0758/00.wav"
+  ]
+ },
+ "fr0763": {
+  "file": "fr0763.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.23,
+  "pieces": [
+   ".audio-pieces/fr0763/00.wav"
+  ]
+ },
+ "fr0760": {
+  "file": "fr0760.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.6,
+  "pieces": [
+   ".audio-pieces/fr0760/00.wav"
+  ]
+ },
+ "fr0765": {
+  "file": "fr0765.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.6,
+  "pieces": [
+   ".audio-pieces/fr0765/00.wav"
+  ]
+ },
+ "fr0704": {
+  "file": "fr0704.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.28,
+  "pieces": [
+   ".audio-pieces/fr0704/00.wav"
+  ]
+ },
+ "fr0768": {
+  "file": "fr0768.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.06,
+  "pieces": [
+   ".audio-pieces/fr0768/00.wav"
+  ]
+ },
+ "fr0764": {
+  "file": "fr0764.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.56,
+  "pieces": [
+   ".audio-pieces/fr0764/00.wav"
+  ]
+ },
+ "fr0770": {
+  "file": "fr0770.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.67,
+  "pieces": [
+   ".audio-pieces/fr0770/00.wav"
+  ]
+ },
+ "fr0767": {
+  "file": "fr0767.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 4.02,
+  "pieces": [
+   ".audio-pieces/fr0767/00.wav"
+  ]
+ },
+ "fr0766": {
+  "file": "fr0766.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.07,
+  "pieces": [
+   ".audio-pieces/fr0766/00.wav"
+  ]
+ },
+ "fr0772": {
+  "file": "fr0772.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.52,
+  "pieces": [
+   ".audio-pieces/fr0772/00.wav"
+  ]
+ },
+ "fr0774": {
+  "file": "fr0774.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.42,
+  "pieces": [
+   ".audio-pieces/fr0774/00.wav"
+  ]
+ },
+ "fr0762": {
+  "file": "fr0762.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.43,
+  "pieces": [
+   ".audio-pieces/fr0762/00.wav"
+  ]
+ },
+ "fr0776": {
+  "file": "fr0776.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 3.41,
+  "pieces": [
+   ".audio-pieces/fr0776/00.wav"
+  ]
+ },
+ "fr0756": {
+  "file": "fr0756.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 5.91,
+  "pieces": [
+   ".audio-pieces/fr0756/00.wav"
+  ]
+ },
+ "fr0773": {
+  "file": "fr0773.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.71,
+  "pieces": [
+   ".audio-pieces/fr0773/00.wav"
+  ]
+ },
+ "fr0779": {
+  "file": "fr0779.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.5,
+  "pieces": [
+   ".audio-pieces/fr0779/00.wav"
+  ]
+ },
+ "fr0778": {
+  "file": "fr0778.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.95,
+  "pieces": [
+   ".audio-pieces/fr0778/00.wav"
+  ]
+ },
+ "fr0775": {
+  "file": "fr0775.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.91,
+  "pieces": [
+   ".audio-pieces/fr0775/00.wav"
+  ]
+ },
+ "fr0781": {
+  "file": "fr0781.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.45,
+  "pieces": [
+   ".audio-pieces/fr0781/00.wav"
+  ]
+ },
+ "fr0780": {
+  "file": "fr0780.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.01,
+  "pieces": [
+   ".audio-pieces/fr0780/00.wav"
+  ]
+ },
+ "fr0777": {
+  "file": "fr0777.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.64,
+  "pieces": [
+   ".audio-pieces/fr0777/00.wav"
+  ]
+ },
+ "fr0782": {
+  "file": "fr0782.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.48,
+  "pieces": [
+   ".audio-pieces/fr0782/00.wav"
+  ]
+ },
+ "fr0784": {
+  "file": "fr0784.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.5,
+  "pieces": [
+   ".audio-pieces/fr0784/00.wav"
+  ]
+ },
+ "fr0783": {
+  "file": "fr0783.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.34,
+  "pieces": [
+   ".audio-pieces/fr0783/00.wav"
+  ]
+ },
+ "fr0789": {
+  "file": "fr0789.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0789/00.wav"
+  ]
+ },
+ "fr0769": {
+  "file": "fr0769.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.74,
+  "pieces": [
+   ".audio-pieces/fr0769/00.wav"
+  ]
+ },
+ "fr0790": {
+  "file": "fr0790.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.76,
+  "pieces": [
+   ".audio-pieces/fr0790/00.wav"
+  ]
+ },
+ "fr0791": {
+  "file": "fr0791.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0791/00.wav"
+  ]
+ },
+ "fr0792": {
+  "file": "fr0792.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.91,
+  "pieces": [
+   ".audio-pieces/fr0792/00.wav"
+  ]
+ },
+ "fr0793": {
+  "file": "fr0793.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.93,
+  "pieces": [
+   ".audio-pieces/fr0793/00.wav"
+  ]
+ },
+ "fr0794": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le dos",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0794.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.58,
+  "pieces": [
+   ".audio-pieces/fr0794/00.wav"
+  ]
+ },
+ "fr0785": {
+  "file": "fr0785.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.91,
+  "pieces": [
+   ".audio-pieces/fr0785/00.wav"
+  ]
+ },
+ "fr0795": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la dent",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0795.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.6,
+  "pieces": [
+   ".audio-pieces/fr0795/00.wav"
+  ]
+ },
+ "fr0796": {
+  "file": "fr0796.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.74,
+  "pieces": [
+   ".audio-pieces/fr0796/00.wav"
+  ]
+ },
+ "fr0797": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la jambe",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0797.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.75,
+  "pieces": [
+   ".audio-pieces/fr0797/00.wav"
+  ]
+ },
+ "fr0798": {
+  "file": "fr0798.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.99,
+  "pieces": [
+   ".audio-pieces/fr0798/00.wav"
+  ]
+ },
+ "fr0771": {
+  "file": "fr0771.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0771/00.wav"
+  ]
+ },
+ "fr0799": {
+  "file": "fr0799.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0799/00.wav"
+  ]
+ },
+ "fr0800": {
+  "file": "fr0800.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.13,
+  "pieces": [
+   ".audio-pieces/fr0800/00.wav"
+  ]
+ },
+ "fr0801": {
+  "file": "fr0801.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr0801/00.wav"
+  ]
+ },
+ "fr0802": {
+  "file": "fr0802.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0802/00.wav"
+  ]
+ },
+ "fr0803": {
+  "file": "fr0803.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.65,
+  "pieces": [
+   ".audio-pieces/fr0803/00.wav"
+  ]
+ },
+ "fr0804": {
+  "file": "fr0804.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.89,
+  "pieces": [
+   ".audio-pieces/fr0804/00.wav"
+  ]
+ },
+ "fr0805": {
+  "file": "fr0805.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.98,
+  "pieces": [
+   ".audio-pieces/fr0805/00.wav"
+  ]
+ },
+ "fr0807": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "triste",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0807.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0807/00.wav"
+  ]
+ },
+ "fr0806": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "content, contente",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0806.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.45,
+  "pieces": [
+   ".audio-pieces/fr0806/00.wav"
+  ]
+ },
+ "fr0808": {
+  "file": "fr0808.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0808/00.wav"
+  ]
+ },
+ "fr0809": {
+  "file": "fr0809.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0809/00.wav"
+  ]
+ },
+ "fr0810": {
+  "file": "fr0810.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0810/00.wav"
+  ]
+ },
+ "fr0811": {
+  "file": "fr0811.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0811/00.wav"
+  ]
+ },
+ "fr0813": {
+  "file": "fr0813.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.34,
+  "pieces": [
+   ".audio-pieces/fr0813/00.wav"
+  ]
+ },
+ "fr0812": {
+  "file": "fr0812.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr0812/00.wav"
+  ]
+ },
+ "fr0814": {
+  "file": "fr0814.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0814/00.wav"
+  ]
+ },
+ "fr0816": {
+  "file": "fr0816.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.38,
+  "pieces": [
+   ".audio-pieces/fr0816/00.wav"
+  ]
+ },
+ "fr0815": {
+  "file": "fr0815.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.61,
+  "pieces": [
+   ".audio-pieces/fr0815/00.wav"
+  ]
+ },
+ "fr0817": {
+  "file": "fr0817.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.18,
+  "pieces": [
+   ".audio-pieces/fr0817/00.wav"
+  ]
+ },
+ "fr0818": {
+  "file": "fr0818.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.64,
+  "pieces": [
+   ".audio-pieces/fr0818/00.wav"
+  ]
+ },
+ "fr0820": {
+  "file": "fr0820.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.54,
+  "pieces": [
+   ".audio-pieces/fr0820/00.wav"
+  ]
+ },
+ "fr1047": {
+  "file": "fr1047.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr1047/00.wav"
+  ]
+ },
+ "fr0822": {
+  "file": "fr0822.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.43,
+  "pieces": [
+   ".audio-pieces/fr0822/00.wav"
+  ]
+ },
+ "fr0824": {
+  "file": "fr0824.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.48,
+  "pieces": [
+   ".audio-pieces/fr0824/00.wav"
+  ]
+ },
+ "fr0823": {
+  "file": "fr0823.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.55,
+  "pieces": [
+   ".audio-pieces/fr0823/00.wav"
+  ]
+ },
+ "fr0821": {
+  "file": "fr0821.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.18,
+  "pieces": [
+   ".audio-pieces/fr0821/00.wav"
+  ]
+ },
+ "fr0828": {
+  "file": "fr0828.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.6,
+  "pieces": [
+   ".audio-pieces/fr0828/00.wav"
+  ]
+ },
+ "fr0831": {
+  "file": "fr0831.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.88,
+  "pieces": [
+   ".audio-pieces/fr0831/00.wav"
+  ]
+ },
+ "fr0832": {
+  "file": "fr0832.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 1.48,
+  "pieces": [
+   ".audio-pieces/fr0832/00.wav"
+  ]
+ },
+ "fr0833": {
+  "file": "fr0833.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.02,
+  "pieces": [
+   ".audio-pieces/fr0833/00.wav"
+  ]
+ },
+ "fr0829": {
+  "file": "fr0829.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.03,
+  "pieces": [
+   ".audio-pieces/fr0829/00.wav"
+  ]
+ },
+ "fr0835": {
+  "file": "fr0835.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.33,
+  "pieces": [
+   ".audio-pieces/fr0835/00.wav"
+  ]
+ },
+ "fr1048": {
+  "asked": [
+   {
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr1048.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 5.03,
+  "pieces": [
+   ".audio-pieces/fr1048/00.wav"
+  ]
+ },
+ "fr0834": {
+  "file": "fr0834.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0834/00.wav"
+  ]
+ },
+ "fr0830": {
+  "file": "fr0830.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.56,
+  "pieces": [
+   ".audio-pieces/fr0830/00.wav"
+  ]
+ },
+ "fr0837": {
+  "file": "fr0837.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.78,
+  "pieces": [
+   ".audio-pieces/fr0837/00.wav"
+  ]
+ },
+ "fr0839": {
+  "file": "fr0839.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.45,
+  "pieces": [
+   ".audio-pieces/fr0839/00.wav"
+  ]
+ },
+ "fr0838": {
+  "file": "fr0838.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 4.21,
+  "pieces": [
+   ".audio-pieces/fr0838/00.wav"
+  ]
+ },
+ "fr0825": {
+  "file": "fr0825.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.55,
+  "pieces": [
+   ".audio-pieces/fr0825/00.wav"
+  ]
+ },
+ "fr0842": {
+  "file": "fr0842.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.15,
+  "pieces": [
+   ".audio-pieces/fr0842/00.wav"
+  ]
+ },
+ "fr0819": {
+  "file": "fr0819.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.29,
+  "pieces": [
+   ".audio-pieces/fr0819/00.wav"
+  ]
+ },
+ "fr0843": {
+  "file": "fr0843.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.54,
+  "pieces": [
+   ".audio-pieces/fr0843/00.wav"
+  ]
+ },
+ "fr0841": {
+  "file": "fr0841.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.01,
+  "pieces": [
+   ".audio-pieces/fr0841/00.wav"
+  ]
+ },
+ "fr0844": {
+  "file": "fr0844.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.09,
+  "pieces": [
+   ".audio-pieces/fr0844/00.wav"
+  ]
+ },
+ "fr0845": {
+  "file": "fr0845.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.96,
+  "pieces": [
+   ".audio-pieces/fr0845/00.wav"
+  ]
+ },
+ "fr0846": {
+  "file": "fr0846.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0846/00.wav"
+  ]
+ },
+ "fr0836": {
+  "file": "fr0836.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 4.48,
+  "pieces": [
+   ".audio-pieces/fr0836/00.wav"
+  ]
+ },
+ "fr0847": {
+  "file": "fr0847.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.55,
+  "pieces": [
+   ".audio-pieces/fr0847/00.wav"
+  ]
+ },
+ "fr0849": {
+  "file": "fr0849.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.21,
+  "pieces": [
+   ".audio-pieces/fr0849/00.wav"
+  ]
+ },
+ "fr0840": {
+  "file": "fr0840.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 3.95,
+  "pieces": [
+   ".audio-pieces/fr0840/00.wav"
+  ]
+ },
+ "fr0850": {
+  "file": "fr0850.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.86,
+  "pieces": [
+   ".audio-pieces/fr0850/00.wav"
+  ]
+ },
+ "fr0852": {
+  "file": "fr0852.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0852/00.wav"
+  ]
+ },
+ "fr0848": {
+  "file": "fr0848.mp3",
+  "voices": [
+   "fr-CH-FabriceNeural"
+  ],
+  "seconds": 2.54,
+  "pieces": [
+   ".audio-pieces/fr0848/00.wav"
+  ]
+ },
+ "fr0851": {
+  "file": "fr0851.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.18,
+  "pieces": [
+   ".audio-pieces/fr0851/00.wav"
+  ]
+ },
+ "fr0853": {
+  "file": "fr0853.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0853/00.wav"
+  ]
+ },
+ "fr0854": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "la date",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0854.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.78,
+  "pieces": [
+   ".audio-pieces/fr0854/00.wav"
+  ]
+ },
+ "fr0857": {
+  "file": "fr0857.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0857/00.wav"
+  ]
+ },
+ "fr0855": {
+  "file": "fr0855.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.16,
+  "pieces": [
+   ".audio-pieces/fr0855/00.wav"
+  ]
+ },
+ "fr1049": {
+  "file": "fr1049.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.26,
+  "pieces": [
+   ".audio-pieces/fr1049/00.wav"
+  ]
+ },
+ "fr0859": {
+  "file": "fr0859.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.09,
+  "pieces": [
+   ".audio-pieces/fr0859/00.wav"
+  ]
+ },
+ "fr0858": {
+  "file": "fr0858.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0858/00.wav"
+  ]
+ },
+ "fr0860": {
+  "file": "fr0860.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.03,
+  "pieces": [
+   ".audio-pieces/fr0860/00.wav"
+  ]
+ },
+ "fr0861": {
+  "file": "fr0861.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.93,
+  "pieces": [
+   ".audio-pieces/fr0861/00.wav"
+  ]
+ },
+ "fr0862": {
+  "file": "fr0862.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.96,
+  "pieces": [
+   ".audio-pieces/fr0862/00.wav"
+  ]
+ },
+ "fr0863": {
+  "file": "fr0863.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.93,
+  "pieces": [
+   ".audio-pieces/fr0863/00.wav"
+  ]
+ },
+ "fr0864": {
+  "file": "fr0864.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0864/00.wav"
+  ]
+ },
+ "fr0866": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "remplir",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0866.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0866/00.wav"
+  ]
+ },
+ "fr0865": {
+  "file": "fr0865.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.76,
+  "pieces": [
+   ".audio-pieces/fr0865/00.wav"
+  ]
+ },
+ "fr0867": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "ouvert, ouverte",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0867.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0867/00.wav"
+  ]
+ },
+ "fr0868": {
+  "file": "fr0868.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.67,
+  "pieces": [
+   ".audio-pieces/fr0868/00.wav"
+  ]
+ },
+ "fr0869": {
+  "file": "fr0869.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0869/00.wav"
+  ]
+ },
+ "fr0870": {
+  "file": "fr0870.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.2,
+  "pieces": [
+   ".audio-pieces/fr0870/00.wav"
+  ]
+ },
+ "fr0871": {
+  "file": "fr0871.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.32,
+  "pieces": [
+   ".audio-pieces/fr0871/00.wav"
+  ]
+ },
+ "fr0874": {
+  "file": "fr0874.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0874/00.wav"
+  ]
+ },
+ "fr0872": {
+  "file": "fr0872.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.45,
+  "pieces": [
+   ".audio-pieces/fr0872/00.wav"
+  ]
+ },
+ "fr1050": {
+  "file": "fr1050.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.01,
+  "pieces": [
+   ".audio-pieces/fr1050/00.wav"
+  ]
+ },
+ "fr0873": {
+  "file": "fr0873.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0873/00.wav"
+  ]
+ },
+ "fr0875": {
+  "file": "fr0875.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.76,
+  "pieces": [
+   ".audio-pieces/fr0875/00.wav"
+  ]
+ },
+ "fr0877": {
+  "file": "fr0877.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0877/00.wav"
+  ]
+ },
+ "fr0876": {
+  "file": "fr0876.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0876/00.wav"
+  ]
+ },
+ "fr0878": {
+  "file": "fr0878.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.94,
+  "pieces": [
+   ".audio-pieces/fr0878/00.wav"
+  ]
+ },
+ "fr0880": {
+  "file": "fr0880.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.72,
+  "pieces": [
+   ".audio-pieces/fr0880/00.wav"
+  ]
+ },
+ "fr0882": {
+  "file": "fr0882.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.15,
+  "pieces": [
+   ".audio-pieces/fr0882/00.wav"
+  ]
+ },
+ "fr0883": {
+  "file": "fr0883.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.9,
+  "pieces": [
+   ".audio-pieces/fr0883/00.wav"
+  ]
+ },
+ "fr0884": {
+  "file": "fr0884.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.46,
+  "pieces": [
+   ".audio-pieces/fr0884/00.wav"
+  ]
+ },
+ "fr0881": {
+  "file": "fr0881.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.58,
+  "pieces": [
+   ".audio-pieces/fr0881/00.wav"
+  ]
+ },
+ "fr0885": {
+  "file": "fr0885.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr0885/00.wav"
+  ]
+ },
+ "fr0879": {
+  "file": "fr0879.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.42,
+  "pieces": [
+   ".audio-pieces/fr0879/00.wav"
+  ]
+ },
+ "fr0886": {
+  "file": "fr0886.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.9,
+  "pieces": [
+   ".audio-pieces/fr0886/00.wav"
+  ]
+ },
+ "fr0887": {
+  "file": "fr0887.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 0.95,
+  "pieces": [
+   ".audio-pieces/fr0887/00.wav"
+  ]
+ },
+ "fr0888": {
+  "file": "fr0888.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.0,
+  "pieces": [
+   ".audio-pieces/fr0888/00.wav"
+  ]
+ },
+ "fr0890": {
+  "file": "fr0890.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.02,
+  "pieces": [
+   ".audio-pieces/fr0890/00.wav"
+  ]
+ },
+ "fr0889": {
+  "file": "fr0889.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 2.04,
+  "pieces": [
+   ".audio-pieces/fr0889/00.wav"
+  ]
+ },
+ "fr0892": {
+  "file": "fr0892.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.47,
+  "pieces": [
+   ".audio-pieces/fr0892/00.wav"
+  ]
+ },
+ "fr0896": {
+  "file": "fr0896.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.7,
+  "pieces": [
+   ".audio-pieces/fr0896/00.wav"
+  ]
+ },
+ "fr0894": {
+  "file": "fr0894.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.35,
+  "pieces": [
+   ".audio-pieces/fr0894/00.wav"
+  ]
+ },
+ "fr0898": {
+  "file": "fr0898.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.69,
+  "pieces": [
+   ".audio-pieces/fr0898/00.wav"
+  ]
+ },
+ "fr0900": {
+  "file": "fr0900.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.74,
+  "pieces": [
+   ".audio-pieces/fr0900/00.wav"
+  ]
+ },
+ "fr0902": {
+  "file": "fr0902.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.61,
+  "pieces": [
+   ".audio-pieces/fr0902/00.wav"
+  ]
+ },
+ "fr0903": {
+  "file": "fr0903.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.72,
+  "pieces": [
+   ".audio-pieces/fr0903/00.wav"
+  ]
+ },
+ "fr0891": {
+  "file": "fr0891.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.48,
+  "pieces": [
+   ".audio-pieces/fr0891/00.wav"
+  ]
+ },
+ "fr0893": {
+  "file": "fr0893.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.29,
+  "pieces": [
+   ".audio-pieces/fr0893/00.wav"
+  ]
+ },
+ "fr0895": {
+  "file": "fr0895.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.36,
+  "pieces": [
+   ".audio-pieces/fr0895/00.wav"
+  ]
+ },
+ "fr0897": {
+  "file": "fr0897.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.65,
+  "pieces": [
+   ".audio-pieces/fr0897/00.wav"
+  ]
+ },
+ "fr0904": {
+  "file": "fr0904.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.32,
+  "pieces": [
+   ".audio-pieces/fr0904/00.wav"
+  ]
+ },
+ "fr0901": {
+  "file": "fr0901.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.52,
+  "pieces": [
+   ".audio-pieces/fr0901/00.wav"
+  ]
+ },
+ "fr0899": {
+  "file": "fr0899.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.47,
+  "pieces": [
+   ".audio-pieces/fr0899/00.wav"
+  ]
+ },
+ "fr0905": {
+  "file": "fr0905.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.19,
+  "pieces": [
+   ".audio-pieces/fr0905/00.wav"
+  ]
+ },
+ "fr0907": {
+  "file": "fr0907.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.6,
+  "pieces": [
+   ".audio-pieces/fr0907/00.wav"
+  ]
+ },
+ "fr0906": {
+  "file": "fr0906.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.0,
+  "pieces": [
+   ".audio-pieces/fr0906/00.wav"
+  ]
+ },
+ "fr0908": {
+  "file": "fr0908.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.76,
+  "pieces": [
+   ".audio-pieces/fr0908/00.wav"
+  ]
+ },
+ "fr0910": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "aimer",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0910.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.48,
+  "pieces": [
+   ".audio-pieces/fr0910/00.wav"
+  ]
+ },
+ "fr0911": {
+  "file": "fr0911.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.66,
+  "pieces": [
+   ".audio-pieces/fr0911/00.wav"
+  ]
+ },
+ "fr0912": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "détester",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0912.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0912/00.wav"
+  ]
+ },
+ "fr0913": {
+  "file": "fr0913.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0913/00.wav"
+  ]
+ },
+ "fr0915": {
+  "file": "fr0915.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.14,
+  "pieces": [
+   ".audio-pieces/fr0915/00.wav"
+  ]
+ },
+ "fr0916": {
+  "file": "fr0916.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0916/00.wav"
+  ]
+ },
+ "fr0909": {
+  "file": "fr0909.mp3",
+  "voices": [
+   "fr-BE-CharlineNeural"
+  ],
+  "seconds": 3.13,
+  "pieces": [
+   ".audio-pieces/fr0909/00.wav"
+  ]
+ },
+ "fr0917": {
+  "file": "fr0917.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.63,
+  "pieces": [
+   ".audio-pieces/fr0917/00.wav"
+  ]
+ },
+ "fr0914": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le cricket",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0914.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0914/00.wav"
+  ]
+ },
+ "fr0918": {
+  "file": "fr0918.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0918/00.wav"
+  ]
+ },
+ "fr0919": {
+  "file": "fr0919.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.0,
+  "pieces": [
+   ".audio-pieces/fr0919/00.wav"
+  ]
+ },
+ "fr0920": {
+  "file": "fr0920.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.92,
+  "pieces": [
+   ".audio-pieces/fr0920/00.wav"
+  ]
+ },
+ "fr0922": {
+  "file": "fr0922.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.8,
+  "pieces": [
+   ".audio-pieces/fr0922/00.wav"
+  ]
+ },
+ "fr0921": {
+  "file": "fr0921.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0921/00.wav"
+  ]
+ },
+ "fr0923": {
+  "file": "fr0923.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.14,
+  "pieces": [
+   ".audio-pieces/fr0923/00.wav"
+  ]
+ },
+ "fr0924": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "le week-end",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0924.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0924/00.wav"
+  ]
+ },
+ "fr0925": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'ami, l'amie",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0925.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.31,
+  "pieces": [
+   ".audio-pieces/fr0925/00.wav"
+  ]
+ },
+ "fr0926": {
+  "file": "fr0926.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.81,
+  "pieces": [
+   ".audio-pieces/fr0926/00.wav"
+  ]
+ },
+ "fr0927": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "on",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0927.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.27,
+  "pieces": [
+   ".audio-pieces/fr0927/00.wav"
+  ]
+ },
+ "fr0928": {
+  "file": "fr0928.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0928/00.wav"
+  ]
+ },
+ "fr0929": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "ton, ta, tes",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0929.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.66,
+  "pieces": [
+   ".audio-pieces/fr0929/00.wav"
+  ]
+ },
+ "fr0931": {
+  "file": "fr0931.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.08,
+  "pieces": [
+   ".audio-pieces/fr0931/00.wav"
+  ]
+ },
+ "fr0933": {
+  "file": "fr0933.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.01,
+  "pieces": [
+   ".audio-pieces/fr0933/00.wav"
+  ]
+ },
+ "fr0934": {
+  "file": "fr0934.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.5,
+  "pieces": [
+   ".audio-pieces/fr0934/00.wav"
+  ]
+ },
+ "fr0930": {
+  "file": "fr0930.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.97,
+  "pieces": [
+   ".audio-pieces/fr0930/00.wav"
+  ]
+ },
+ "fr0932": {
+  "file": "fr0932.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.68,
+  "pieces": [
+   ".audio-pieces/fr0932/00.wav"
+  ]
+ },
+ "fr0935": {
+  "file": "fr0935.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.46,
+  "pieces": [
+   ".audio-pieces/fr0935/00.wav"
+  ]
+ },
+ "fr0936": {
+  "file": "fr0936.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.01,
+  "pieces": [
+   ".audio-pieces/fr0936/00.wav"
+  ]
+ },
+ "fr0939": {
+  "file": "fr0939.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 5.32,
+  "pieces": [
+   ".audio-pieces/fr0939/00.wav"
+  ]
+ },
+ "fr0942": {
+  "file": "fr0942.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.79,
+  "pieces": [
+   ".audio-pieces/fr0942/00.wav"
+  ]
+ },
+ "fr0943": {
+  "file": "fr0943.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 4.19,
+  "pieces": [
+   ".audio-pieces/fr0943/00.wav"
+  ]
+ },
+ "fr0938": {
+  "file": "fr0938.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.95,
+  "pieces": [
+   ".audio-pieces/fr0938/00.wav"
+  ]
+ },
+ "fr0941": {
+  "file": "fr0941.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.26,
+  "pieces": [
+   ".audio-pieces/fr0941/00.wav"
+  ]
+ },
+ "fr0940": {
+  "file": "fr0940.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.38,
+  "pieces": [
+   ".audio-pieces/fr0940/00.wav"
+  ]
+ },
+ "fr0937": {
+  "file": "fr0937.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.43,
+  "pieces": [
+   ".audio-pieces/fr0937/00.wav"
+  ]
+ },
+ "fr0944": {
+  "file": "fr0944.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.94,
+  "pieces": [
+   ".audio-pieces/fr0944/00.wav"
+  ]
+ },
+ "fr0945": {
+  "file": "fr0945.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 4.51,
+  "pieces": [
+   ".audio-pieces/fr0945/00.wav"
+  ]
+ },
+ "fr0946": {
+  "file": "fr0946.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.87,
+  "pieces": [
+   ".audio-pieces/fr0946/00.wav"
+  ]
+ },
+ "fr0947": {
+  "file": "fr0947.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.06,
+  "pieces": [
+   ".audio-pieces/fr0947/00.wav"
+  ]
+ },
+ "fr0949": {
+  "file": "fr0949.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.85,
+  "pieces": [
+   ".audio-pieces/fr0949/00.wav"
+  ]
+ },
+ "fr0948": {
+  "file": "fr0948.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.89,
+  "pieces": [
+   ".audio-pieces/fr0948/00.wav"
+  ]
+ },
+ "fr0952": {
+  "file": "fr0952.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 3.83,
+  "pieces": [
+   ".audio-pieces/fr0952/00.wav"
+  ]
+ },
+ "fr0950": {
+  "file": "fr0950.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.69,
+  "pieces": [
+   ".audio-pieces/fr0950/00.wav"
+  ]
+ },
+ "fr0954": {
+  "file": "fr0954.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.83,
+  "pieces": [
+   ".audio-pieces/fr0954/00.wav"
+  ]
+ },
+ "fr0956": {
+  "file": "fr0956.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.2,
+  "pieces": [
+   ".audio-pieces/fr0956/00.wav"
+  ]
+ },
+ "fr0951": {
+  "file": "fr0951.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.32,
+  "pieces": [
+   ".audio-pieces/fr0951/00.wav"
+  ]
+ },
+ "fr0953": {
+  "file": "fr0953.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.19,
+  "pieces": [
+   ".audio-pieces/fr0953/00.wav"
+  ]
+ },
+ "fr0958": {
+  "file": "fr0958.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.87,
+  "pieces": [
+   ".audio-pieces/fr0958/00.wav"
+  ]
+ },
+ "fr0960": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Tu aimes cuisiner ?",
+    "pitch": "+50Hz",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0960.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 1.04,
+  "pieces": [
+   ".audio-pieces/fr0960/00.wav"
+  ]
+ },
+ "fr0963": {
+  "file": "fr0963.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.01,
+  "pieces": [
+   ".audio-pieces/fr0963/00.wav"
+  ]
+ },
+ "fr0957": {
+  "file": "fr0957.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.25,
+  "pieces": [
+   ".audio-pieces/fr0957/00.wav"
+  ]
+ },
+ "fr0964": {
+  "file": "fr0964.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.33,
+  "pieces": [
+   ".audio-pieces/fr0964/00.wav"
+  ]
+ },
+ "fr0962": {
+  "file": "fr0962.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.24,
+  "pieces": [
+   ".audio-pieces/fr0962/00.wav"
+  ]
+ },
+ "fr0965": {
+  "file": "fr0965.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.73,
+  "pieces": [
+   ".audio-pieces/fr0965/00.wav"
+  ]
+ },
+ "fr0966": {
+  "file": "fr0966.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.68,
+  "pieces": [
+   ".audio-pieces/fr0966/00.wav"
+  ]
+ },
+ "fr0967": {
+  "file": "fr0967.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.47,
+  "pieces": [
+   ".audio-pieces/fr0967/00.wav"
+  ]
+ },
+ "fr0959": {
+  "file": "fr0959.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.53,
+  "pieces": [
+   ".audio-pieces/fr0959/00.wav"
+  ]
+ },
+ "fr0969": {
+  "file": "fr0969.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.97,
+  "pieces": [
+   ".audio-pieces/fr0969/00.wav"
+  ]
+ },
+ "fr0968": {
+  "file": "fr0968.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.33,
+  "pieces": [
+   ".audio-pieces/fr0968/00.wav"
+  ]
+ },
+ "fr0970": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "hier",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0970.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.62,
+  "pieces": [
+   ".audio-pieces/fr0970/00.wav"
+  ]
+ },
+ "fr0971": {
+  "file": "fr0971.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.82,
+  "pieces": [
+   ".audio-pieces/fr0971/00.wav"
+  ]
+ },
+ "fr0972": {
+  "file": "fr0972.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.06,
+  "pieces": [
+   ".audio-pieces/fr0972/00.wav"
+  ]
+ },
+ "fr0961": {
+  "file": "fr0961.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.17,
+  "pieces": [
+   ".audio-pieces/fr0961/00.wav"
+  ]
+ },
+ "fr0973": {
+  "file": "fr0973.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0973/00.wav"
+  ]
+ },
+ "fr0974": {
+  "file": "fr0974.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0974/00.wav"
+  ]
+ },
+ "fr0955": {
+  "file": "fr0955.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.48,
+  "pieces": [
+   ".audio-pieces/fr0955/00.wav"
+  ]
+ },
+ "fr0975": {
+  "file": "fr0975.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.83,
+  "pieces": [
+   ".audio-pieces/fr0975/00.wav"
+  ]
+ },
+ "fr0976": {
+  "file": "fr0976.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.72,
+  "pieces": [
+   ".audio-pieces/fr0976/00.wav"
+  ]
+ },
+ "fr0977": {
+  "file": "fr0977.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0977/00.wav"
+  ]
+ },
+ "fr0978": {
+  "file": "fr0978.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.87,
+  "pieces": [
+   ".audio-pieces/fr0978/00.wav"
+  ]
+ },
+ "fr0979": {
+  "file": "fr0979.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.84,
+  "pieces": [
+   ".audio-pieces/fr0979/00.wav"
+  ]
+ },
+ "fr0980": {
+  "file": "fr0980.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.89,
+  "pieces": [
+   ".audio-pieces/fr0980/00.wav"
+  ]
+ },
+ "fr0983": {
+  "file": "fr0983.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.67,
+  "pieces": [
+   ".audio-pieces/fr0983/00.wav"
+  ]
+ },
+ "fr0981": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "l'Aïd",
+    "rate": "-20%"
+   }
+  ],
+  "file": "fr0981.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 0.64,
+  "pieces": [
+   ".audio-pieces/fr0981/00.wav"
+  ]
+ },
+ "fr0982": {
+  "file": "fr0982.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.09,
+  "pieces": [
+   ".audio-pieces/fr0982/00.wav"
+  ]
+ },
+ "fr0984": {
+  "file": "fr0984.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.61,
+  "pieces": [
+   ".audio-pieces/fr0984/00.wav"
+  ]
+ },
+ "fr0987": {
+  "file": "fr0987.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.43,
+  "pieces": [
+   ".audio-pieces/fr0987/00.wav"
+  ]
+ },
+ "fr0986": {
+  "file": "fr0986.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.44,
+  "pieces": [
+   ".audio-pieces/fr0986/00.wav"
+  ]
+ },
+ "fr0985": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Hier, j'ai mangé chez Claire.",
+    "rate": "-10%"
+   }
+  ],
+  "file": "fr0985.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.23,
+  "pieces": [
+   ".audio-pieces/fr0985/00.wav"
+  ]
+ },
+ "fr0989": {
+  "file": "fr0989.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.92,
+  "pieces": [
+   ".audio-pieces/fr0989/00.wav"
+  ]
+ },
+ "fr0990": {
+  "file": "fr0990.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.59,
+  "pieces": [
+   ".audio-pieces/fr0990/00.wav"
+  ]
+ },
+ "fr0988": {
+  "file": "fr0988.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.71,
+  "pieces": [
+   ".audio-pieces/fr0988/00.wav"
+  ]
+ },
+ "fr0991": {
+  "file": "fr0991.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.29,
+  "pieces": [
+   ".audio-pieces/fr0991/00.wav"
+  ]
+ },
+ "fr0994": {
+  "file": "fr0994.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.25,
+  "pieces": [
+   ".audio-pieces/fr0994/00.wav"
+  ]
+ },
+ "fr0992": {
+  "file": "fr0992.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.63,
+  "pieces": [
+   ".audio-pieces/fr0992/00.wav"
+  ]
+ },
+ "fr0993": {
+  "file": "fr0993.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.19,
+  "pieces": [
+   ".audio-pieces/fr0993/00.wav"
+  ]
+ },
+ "fr0998": {
+  "file": "fr0998.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.31,
+  "pieces": [
+   ".audio-pieces/fr0998/00.wav"
+  ]
+ },
+ "fr0996": {
+  "file": "fr0996.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.52,
+  "pieces": [
+   ".audio-pieces/fr0996/00.wav"
+  ]
+ },
+ "fr1002": {
+  "file": "fr1002.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 0.98,
+  "pieces": [
+   ".audio-pieces/fr1002/00.wav"
+  ]
+ },
+ "fr1004": {
+  "file": "fr1004.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.93,
+  "pieces": [
+   ".audio-pieces/fr1004/00.wav"
+  ]
+ },
+ "fr0999": {
+  "file": "fr0999.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.1,
+  "pieces": [
+   ".audio-pieces/fr0999/00.wav"
+  ]
+ },
+ "fr0997": {
+  "file": "fr0997.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 2.1,
+  "pieces": [
+   ".audio-pieces/fr0997/00.wav"
+  ]
+ },
+ "fr1005": {
+  "file": "fr1005.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.96,
+  "pieces": [
+   ".audio-pieces/fr1005/00.wav"
+  ]
+ },
+ "fr1006": {
+  "file": "fr1006.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.12,
+  "pieces": [
+   ".audio-pieces/fr1006/00.wav"
+  ]
+ },
+ "fr0995": {
+  "file": "fr0995.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.76,
+  "pieces": [
+   ".audio-pieces/fr0995/00.wav"
+  ]
+ },
+ "fr1008": {
+  "file": "fr1008.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.26,
+  "pieces": [
+   ".audio-pieces/fr1008/00.wav"
+  ]
+ },
+ "fr1007": {
+  "file": "fr1007.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.76,
+  "pieces": [
+   ".audio-pieces/fr1007/00.wav"
+  ]
+ },
+ "fr1003": {
+  "file": "fr1003.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 3.17,
+  "pieces": [
+   ".audio-pieces/fr1003/00.wav"
+  ]
+ },
+ "fr1009": {
+  "file": "fr1009.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.71,
+  "pieces": [
+   ".audio-pieces/fr1009/00.wav"
+  ]
+ },
+ "fr1011": {
+  "file": "fr1011.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.61,
+  "pieces": [
+   ".audio-pieces/fr1011/00.wav"
+  ]
+ },
+ "fr1012": {
+  "file": "fr1012.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.78,
+  "pieces": [
+   ".audio-pieces/fr1012/00.wav"
+  ]
+ },
+ "fr1000": {
+  "file": "fr1000.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.2,
+  "pieces": [
+   ".audio-pieces/fr1000/00.wav"
+  ]
+ },
+ "fr1010": {
+  "file": "fr1010.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.89,
+  "pieces": [
+   ".audio-pieces/fr1010/00.wav"
+  ]
+ },
+ "fr1014": {
+  "file": "fr1014.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 1.83,
+  "pieces": [
+   ".audio-pieces/fr1014/00.wav"
+  ]
+ },
+ "fr1013": {
+  "file": "fr1013.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 5.17,
+  "pieces": [
+   ".audio-pieces/fr1013/00.wav"
+  ]
+ },
+ "fr1015": {
+  "file": "fr1015.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.09,
+  "pieces": [
+   ".audio-pieces/fr1015/00.wav"
+  ]
+ },
+ "fr1019": {
+  "file": "fr1019.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.27,
+  "pieces": [
+   ".audio-pieces/fr1019/00.wav"
+  ]
+ },
+ "fr1017": {
+  "file": "fr1017.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.08,
+  "pieces": [
+   ".audio-pieces/fr1017/00.wav"
+  ]
+ },
+ "fr1016": {
+  "file": "fr1016.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 3.75,
+  "pieces": [
+   ".audio-pieces/fr1016/00.wav"
+  ]
+ },
+ "fr1018": {
+  "file": "fr1018.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.34,
+  "pieces": [
+   ".audio-pieces/fr1018/00.wav"
+  ]
+ },
+ "fr1020": {
+  "file": "fr1020.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.19,
+  "pieces": [
+   ".audio-pieces/fr1020/00.wav"
+  ]
+ },
+ "fr1021": {
+  "file": "fr1021.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.58,
+  "pieces": [
+   ".audio-pieces/fr1021/00.wav"
+  ]
+ },
+ "fr1022": {
+  "file": "fr1022.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.57,
+  "pieces": [
+   ".audio-pieces/fr1022/00.wav"
+  ]
+ },
+ "fr1023": {
+  "file": "fr1023.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.44,
+  "pieces": [
+   ".audio-pieces/fr1023/00.wav"
+  ]
+ },
+ "fr1025": {
+  "file": "fr1025.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.83,
+  "pieces": [
+   ".audio-pieces/fr1025/00.wav"
+  ]
+ },
+ "fr1024": {
+  "file": "fr1024.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 6.19,
+  "pieces": [
+   ".audio-pieces/fr1024/00.wav"
+  ]
+ },
+ "fr1028": {
+  "file": "fr1028.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 5.21,
+  "pieces": [
+   ".audio-pieces/fr1028/00.wav"
+  ]
+ },
+ "fr1030": {
+  "file": "fr1030.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 1.74,
+  "pieces": [
+   ".audio-pieces/fr1030/00.wav"
+  ]
+ },
+ "fr1027": {
+  "file": "fr1027.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.45,
+  "pieces": [
+   ".audio-pieces/fr1027/00.wav"
+  ]
+ },
+ "fr1029": {
+  "file": "fr1029.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.66,
+  "pieces": [
+   ".audio-pieces/fr1029/00.wav"
+  ]
+ },
+ "fr1031": {
+  "file": "fr1031.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.41,
+  "pieces": [
+   ".audio-pieces/fr1031/00.wav"
+  ]
+ },
+ "fr1034": {
+  "file": "fr1034.mp3",
+  "voices": [
+   "fr-BE-GerardNeural"
+  ],
+  "seconds": 2.19,
+  "pieces": [
+   ".audio-pieces/fr1034/00.wav"
+  ]
+ },
+ "fr1032": {
+  "file": "fr1032.mp3",
+  "voices": [
+   "fr-FR-EloiseNeural"
+  ],
+  "seconds": 2.26,
+  "pieces": [
+   ".audio-pieces/fr1032/00.wav"
+  ]
+ },
+ "fr1037": {
+  "file": "fr1037.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 1.49,
+  "pieces": [
+   ".audio-pieces/fr1037/00.wav"
+  ]
+ },
+ "fr1036": {
+  "file": "fr1036.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.74,
+  "pieces": [
+   ".audio-pieces/fr1036/00.wav"
+  ]
+ },
+ "fr1035": {
+  "file": "fr1035.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 4.2,
+  "pieces": [
+   ".audio-pieces/fr1035/00.wav"
+  ]
+ },
+ "fr1001": {
+  "file": "fr1001.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 5.01,
+  "pieces": [
+   ".audio-pieces/fr1001/00.wav"
+  ]
+ },
+ "fr1038": {
+  "file": "fr1038.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.87,
+  "pieces": [
+   ".audio-pieces/fr1038/00.wav"
+  ]
+ },
+ "fr1039": {
+  "file": "fr1039.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.61,
+  "pieces": [
+   ".audio-pieces/fr1039/00.wav"
+  ]
+ },
+ "fr1040": {
+  "file": "fr1040.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 4.16,
+  "pieces": [
+   ".audio-pieces/fr1040/00.wav"
+  ]
+ },
+ "fr1041": {
+  "file": "fr1041.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.31,
+  "pieces": [
+   ".audio-pieces/fr1041/00.wav"
+  ]
+ },
+ "fr1026": {
+  "file": "fr1026.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 1.85,
+  "pieces": [
+   ".audio-pieces/fr1026/00.wav"
+  ]
+ },
+ "fr1042": {
+  "file": "fr1042.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.27,
+  "pieces": [
+   ".audio-pieces/fr1042/00.wav"
+  ]
+ },
+ "fr1043": {
+  "file": "fr1043.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 3.21,
+  "pieces": [
+   ".audio-pieces/fr1043/00.wav"
+  ]
+ },
+ "fr1045": {
+  "file": "fr1045.mp3",
+  "voices": [
+   "fr-FR-DeniseNeural"
+  ],
+  "seconds": 2.85,
+  "pieces": [
+   ".audio-pieces/fr1045/00.wav"
+  ]
+ },
+ "fr1044": {
+  "file": "fr1044.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 2.68,
+  "pieces": [
+   ".audio-pieces/fr1044/00.wav"
+  ]
+ },
+ "fr1046": {
+  "file": "fr1046.mp3",
+  "voices": [
+   "fr-FR-HenriNeural"
+  ],
+  "seconds": 3.29,
+  "pieces": [
+   ".audio-pieces/fr1046/00.wav"
+  ]
+ },
+ "fr1033": {
+  "file": "fr1033.mp3",
+  "voices": [
+   "fr-CH-ArianeNeural"
+  ],
+  "seconds": 4.07,
+  "pieces": [
+   ".audio-pieces/fr1033/00.wav"
+  ]
+ }
+}
