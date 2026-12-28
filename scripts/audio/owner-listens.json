@@ -1,0 +1,83 @@
+{
+ "what": "No software check could confirm these clips. Nobody has listened to them yet: they wait for the owner's ear. A new recording needs a new line.",
+ "clips": {
+  "fr0009": {
+   "text": "I",
+   "sha": "0f7a19c186f32d96",
+   "heardBySoftware": "Merci.",
+   "evidence": "best of 81: Y -3.4, I -3.9, E -3.9; against Y: clip -0.5, its own recording -3.2; against E: clip +0.0, its own recording -0.8 TOO NEAR; against Salut: clip +0.1, its own recording -5.8; against Merci: clip +0.2, its own recording -7.0; 0.11 s, rendered again 0.11 s"
+  },
+  "fr0021": {
+   "text": "U",
+   "sha": "3f94d7ab006a4abf",
+   "heardBySoftware": "Merci.",
+   "evidence": "best of 83: U -2.6, E -3.0, Y -3.1; against E: clip +0.4, its own recording -0.9 TOO NEAR; against Y: clip +0.5, its own recording -2.4; against H: clip +0.8, its own recording -4.3; against Merci: clip +2.8, its own recording -8.8; 0.15 s, rendered again 0.15 s"
+  },
+  "fr0073": {
+   "text": "U",
+   "sha": "3f94d7ab006a4abf",
+   "heardBySoftware": "Merci.",
+   "evidence": "best of 83: U -2.6, E -3.0, Y -3.1; against E: clip +0.5, its own recording -0.9 TOO NEAR; against Y: clip +0.5, its own recording -2.5; against Au revoir: clip +0.8, its own recording -8.1; against Merci: clip +2.8, its own recording -8.9; 0.15 s, rendered again 0.15 s"
+  },
+  "fr0101": {
+   "text": "où",
+   "sha": "06e35f96bc0d9cd5",
+   "heardBySoftware": "Bon.",
+   "evidence": "best of 82: O -2.0, Bon -3.4, au -3.6; against O: clip -2.0, its own recording -2.5 TOO NEAR; against Bon: clip -0.6, its own recording -5.2; against au: clip -0.4, its own recording -1.5 TOO NEAR; 0.13 s, rendered again 0.13 s"
+  },
+  "fr0102": {
+   "text": "de",
+   "sha": "cddd1e28999838e8",
+   "heardBySoftware": "2.",
+   "evidence": "best of 81: 2 -2.6, de -3.1, D -3.3; against 2: clip -0.5, its own recording +0.2 TOO NEAR; against D: clip +0.2, its own recording -2.4; against deux: clip +0.3, its own recording +1.0 TOO NEAR; 0.28 s, rendered again 0.28 s"
+  },
+  "fr0155": {
+   "text": "Je suis pakistanaise. Je suis de Lahore.",
+   "sha": "9ea726c02965cdc0",
+   "heardBySoftware": "Je suis patistanaise. Je suis de Lahore.",
+   "evidence": "best of 4: Je suis patistanaise. Je suis de Lahore -2.4, Je suis pakistanais. Je suis de Lahore -3.6, Je suis pakistanaise. Je suis de Lahore -4.4; against Je suis patistanaise. Je suis de Lahore: clip -2.0, its own recording -1.7 TOO NEAR; against Je suis pakistanais. Je suis de Lahore: clip -0.8, its own recording -2.9; against Je suis palestinienne. Je suis de Lahore: clip +2.7, its own recording -7.0; 3.26 s, rendered again 3.26 s"
+  },
+  "fr0178": {
+   "text": "mes",
+   "sha": "c121dc9255a90968",
+   "heardBySoftware": "Mais...",
+   "evidence": "best of 82: Mais -1.5, M -3.8, mai -4.3; against Mais: clip -3.1, its own recording -3.2 TOO NEAR; against M: clip -0.9, its own recording -4.5; against mai: clip -0.4, its own recording -0.8 TOO NEAR; 0.25 s, rendered again 0.25 s"
+  },
+  "fr0271": {
+   "text": "L'informatique ! Et elle habite à Lyon ?",
+   "sha": "381a7218f8828523",
+   "heardBySoftware": "L'informatique et Habitat Lyon.",
+   "evidence": "best of 4: L'informatique et Habitat Lyon -1.8, L'informatique ! Et habite à Lyon -3.3, L'informatique ! Et elle habite à Lyon -6.8; against L'informatique et Habitat Lyon: clip -5.1, its own recording -7.2; against L'informatique ! Et habite à Lyon: clip -3.5, its own recording -3.7 TOO NEAR; against L'informatique ! Et il habite à Lyon: clip +0.1, its own recording -2.4; 2.96 s, rendered again 2.96 s"
+  },
+  "fr0303": {
+   "text": "moins",
+   "sha": "14a58aa64770670f",
+   "heardBySoftware": "Moi.",
+   "evidence": "best of 81: Moi -1.1, M -2.8, moi -2.9; against Moi: clip -3.7, its own recording -4.2 TOO NEAR; against M: clip -2.0, its own recording -6.3; against moi: clip -1.9, its own recording -2.3 TOO NEAR; 0.30 s, rendered again 0.30 s"
+  },
+  "fr0472": {
+   "text": "Oui. J'habite rue Victor-Hugo, à côté du parc.",
+   "sha": "36edbee5d1fbc1f2",
+   "heardBySoftware": "Oui. J'habite rue Vector Hugo, à côté du parc.",
+   "evidence": "best of 4: Oui. J'habite rue Vector Hugo, à côté du parc -1.5, Oui. J'habite rue Victor-Hugo, à côté du parc -4.5, Oui. J'habite rue du Docteur Hugo, à côté du parc -8.7; against Oui. J'habite rue Vector Hugo, à côté du parc: clip -3.0, its own recording -2.5 TOO NEAR; against Oui. J'habite rue du Docteur Hugo, à côté du parc: clip +4.2, its own recording -6.2; against Oui. J'habite rue Victor-Hugo, à côté du port: clip +5.4, its own recording -1.5; 4.02 s, rendered again 4.02 s"
+  },
+  "fr0511": {
+   "text": "Karim va au travail à vélo.",
+   "sha": "2c73cdca7988a7a7",
+   "heardBySoftware": "Karim va au travail à Vuelo.",
+   "evidence": "best of 4: Karim va au travail à vélo -10.9, Karim va au travail à Vuelo -11.3, Karim va au travail à Viau -11.7; against Karim va au travail à Vuelo: clip +0.4, its own recording -0.4 TOO NEAR; against Karim va au travail à Viau: clip +0.8, its own recording -0.7 TOO NEAR; against Karim va au travail à pied: clip +2.5, its own recording -8.0; 1.58 s, rendered again 1.58 s"
+  },
+  "fr0788": {
+   "text": "Karim va au travail à vélo.",
+   "sha": "60b757fa6e761858",
+   "heardBySoftware": "Karim va au travail à Vuelo.",
+   "evidence": "best of 4: Karim va au travail à vélo -11.3, Karim va au travail à Vuelo -11.5, Karim va au travail à Viau -11.6; against Karim va au travail à Vuelo: clip +0.2, its own recording -0.4 TOO NEAR; against Karim va au travail à Viau: clip +0.3, its own recording -1.0 TOO NEAR; against Karim va au travail à pied: clip +2.1, its own recording -8.0; 1.58 s, rendered again 1.58 s"
+  },
+  "fr0927": {
+   "text": "on",
+   "sha": "93546c9cafa58d36",
+   "heardBySoftware": "Sous.",
+   "evidence": "best of 84: O -2.3, au -3.5, H -3.7; against O: clip -2.2, its own recording -2.8 TOO NEAR; against au: clip -1.0, its own recording -1.7 TOO NEAR; against H: clip -0.8, its own recording -5.6; against Sous: clip +2.5, its own recording -4.5; 0.13 s, rendered again 0.13 s"
+  }
+ }
+}

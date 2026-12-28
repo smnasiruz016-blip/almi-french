@@ -4,6 +4,7 @@ import { HeroAccountLine } from "@/components/HeroAccountLine";
 import { SignupCta, TrialText } from "@/components/TrialText";
 import { SITE_URL } from "@/lib/site";
 import { CEFR_LEVELS, CEFR_LABEL } from "@/lib/french/cefr";
+import { COURSE_IN, COURSE_LINE, ONLY_A1 } from "@/lib/teach/inside";
 
 export const metadata: Metadata = {
   // Homepage self-brands; absolute opts out of the layout's "%s · AlmiFrench" template.
@@ -155,6 +156,19 @@ export default function HomePage() {
           ))}
         </div>
       </section>
+
+      {COURSE_IN && (
+        <section className="border-t border-almi-bg-peach px-6 py-12" data-testid="course">
+          <div className="mx-auto max-w-3xl rounded-3xl border border-almi-bg-peach bg-almi-paper p-6 sm:p-8">
+            <h2 className="font-display text-2xl font-semibold text-almi-ink">New to French? Start from the beginning.</h2>
+            <p className="mt-3 text-base text-almi-text">{COURSE_LINE}. A short placement test shows you where to start.</p>
+            <p className="mt-2 text-sm text-almi-text-muted">{ONLY_A1}</p>
+            <Link href="/learn" className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full border border-almi-coral/60 px-6 py-2.5 text-sm font-semibold text-almi-ink hover:bg-almi-coral/10">
+              Open the course
+            </Link>
+          </div>
+        </section>
+      )}
 
       {/* Philosophy */}
       <section className="border-t border-almi-bg-peach bg-almi-paper px-6 py-16">
