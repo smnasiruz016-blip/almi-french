@@ -30,6 +30,8 @@ export const metadata: Metadata = {
 };
 
 const SERVICE_PUBLIC = "https://www.service-public.fr/particuliers/vosdroits/F11926";
+const HAUTE_VIENNE = "https://www.haute-vienne.gouv.fr/Demarches/Naturalisation/FAQ2/Point-d-attention-sur-les-pieces-a-produire";
+const CONSULATE = "https://vn.diplomatie.gouv.fr/fr/rehaussement-du-niveau-de-langue-pour-lacces-la-nationalite-francaise-par-le-mariage";
 const LEGIFRANCE = "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051900519";
 
 const FAQ = [
@@ -39,7 +41,7 @@ const FAQ = [
   },
   {
     q: "Does DELF B1 still count for naturalisation?",
-    a: "Not for applications filed from 2026. DELF B2, DALF C1–C2, or a TEF/TCF attestation at B2 is now required. Complete applications filed by 31 December 2025 remain under the earlier B1 regime; a file that was still incomplete on that date may fall under the new rule, so check it with the authority handling it.",
+    a: "Not for applications filed from 2026. DELF B2, DALF C1–C2, or a TEF/TCF attestation at B2 is now required. A naturalisation application filed before 1 January 2026 is still judged on B1. A declaration by marriage counts from the day its file is complete: if it was completed only in 2026, B2 is needed. Check an older file with the authority handling it.",
   },
   {
     q: "Did the DELF/DALF or TEF/TCF exams change?",
@@ -128,9 +130,14 @@ export default function CitizenshipFrenchLevelPage() {
             that date.
           </p>
           <p>
-            Complete applications filed by <strong>31 December 2025</strong>{" "}remain under the earlier B1
-            language regime. A file that was still incomplete on that date may fall under the new rule. If you applied earlier, check your file&apos;s status with the authority
-            handling it.
+            A naturalisation application filed <strong>before 1 January 2026</strong>{" "}is still judged on B1. A
+            declaration by marriage counts from the day its file is <strong>complete</strong>: a file sent in 2025 but
+            completed in 2026 needs B2. If you applied earlier, check your file with the authority handling it.
+          </p>
+          <p className="text-xs text-almi-text-muted">
+            Sources, read on 2 January 2027:{" "}
+            <a href={HAUTE_VIENNE} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">Prefecture of Haute-Vienne</a>{" "}and{" "}
+            <a href={CONSULATE} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">French consular service in Vietnam</a>.
           </p>
         </Card>
 
