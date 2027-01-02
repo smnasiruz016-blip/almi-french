@@ -20,7 +20,7 @@ export const revalidate = false;
 const URL = `${SITE_URL}/french-level-for-citizenship-2026`;
 const TITLE = "France Raised the French Level for Citizenship — B1 to B2 (2026)";
 const DESCRIPTION =
-  "For French nationality applications filed from 1 January 2026, the required French level rose from B1 to B2 (oral and written, no compensation between skills), and a new civic exam was added for naturalisation — Décret n° 2025-648. What changed, who it affects, and which proof now counts.";
+  "For French nationality applications filed from 1 January 2026, the required French level rose from B1 to B2 (oral and written), and a new civic exam was added for naturalisation — Décret n° 2025-648. What changed, who it affects, and which proof now counts.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -30,6 +30,8 @@ export const metadata: Metadata = {
 };
 
 const SERVICE_PUBLIC = "https://www.service-public.fr/particuliers/vosdroits/F11926";
+const HAUTE_VIENNE = "https://www.haute-vienne.gouv.fr/Demarches/Naturalisation/FAQ2/Point-d-attention-sur-les-pieces-a-produire";
+const CONSULATE = "https://vn.diplomatie.gouv.fr/fr/rehaussement-du-niveau-de-langue-pour-lacces-la-nationalite-francaise-par-le-mariage";
 const LEGIFRANCE = "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051900519";
 
 const FAQ = [
@@ -39,11 +41,11 @@ const FAQ = [
   },
   {
     q: "Does DELF B1 still count for naturalisation?",
-    a: "Not for applications filed from 2026. DELF B2, DALF C1–C2, or a TEF/TCF attestation at B2 is now required. Complete applications filed by 31 December 2025 remain under the earlier B1 regime.",
+    a: "Not for applications filed from 2026. DELF B2, DALF C1–C2, or a TEF/TCF attestation at B2 is now required. A naturalisation application filed before 1 January 2026 is still judged on B1. A declaration by marriage counts from the day its file is complete: if it was completed only in 2026, B2 is needed. Check an older file with the authority handling it.",
   },
   {
     q: "Did the DELF/DALF or TEF/TCF exams change?",
-    a: "No. This is an acceptance-policy change — which level counts for nationality — not a change to any exam. The exams' formats, scales and pass marks are unchanged.",
+    a: "The two tests made for residence and nationality did, in 2025: TEF IRN has a new format since 1 April 2025 (1 h 30 in all), and TCF IRN has longer listening and reading parts (25 questions each, 1 h 35 in all) and measures up to B2 since 12 May 2025. The rule of 1 January 2026 itself is about which level counts.",
   },
 ];
 
@@ -105,8 +107,7 @@ export default function CitizenshipFrenchLevelPage() {
               by marriage rose from <strong>B1 to B2</strong> on the CEFR scale.
             </li>
             <li>
-              B2 is required in <strong>both oral and written French, with no compensation between
-              skills</strong> — a strong result in one skill cannot offset a weaker one.
+              B2 is required in <strong>both oral and written French</strong>.
             </li>
             <li>
               A new <strong>civic exam</strong>{" "}was added for naturalisation and reintegration, covering knowledge of French
@@ -129,9 +130,14 @@ export default function CitizenshipFrenchLevelPage() {
             that date.
           </p>
           <p>
-            Complete applications filed by <strong>31 December 2025</strong>{" "}remain under the earlier B1
-            language regime. If you applied earlier, check your file&apos;s status with the authority
-            handling it.
+            A naturalisation application filed <strong>before 1 January 2026</strong>{" "}is still judged on B1. A
+            declaration by marriage counts from the day its file is <strong>complete</strong>: a file sent in 2025 but
+            completed in 2026 needs B2. If you applied earlier, check your file with the authority handling it.
+          </p>
+          <p className="text-xs text-almi-text-muted">
+            Sources, read on 2 January 2027:{" "}
+            <a href={HAUTE_VIENNE} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">Prefecture of Haute-Vienne</a>{" "}and{" "}
+            <a href={CONSULATE} target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">French consular service in Vietnam</a>.
           </p>
         </Card>
 
@@ -180,10 +186,14 @@ export default function CitizenshipFrenchLevelPage() {
           </p>
         </Card>
 
-        <Card title="The exams themselves haven't changed">
+        <Card title="The nationality tests changed in 2025">
           <p>
-            DELF, DALF, TEF and TCF formats, scales and pass marks are unchanged. This is an
-            acceptance-policy change — which level counts for nationality — not a change to any exam.
+            The rule of 1 January 2026 is about which level counts. But the two tests made for residence and
+            nationality got a new format before it: <strong>TEF IRN</strong> since 1 April 2025 (1 h 30 in all)
+            and <strong>TCF IRN</strong> since 12 May 2025 (listening and reading of 25 questions each, 1 h 35
+            in all). Both now measure up to B2, so prepare with material made for the new format. Sources:{" "}
+            <a href="https://www.lefrancaisdesaffaires.fr/en/tef-irn-changes-on-april-1-2025/" target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">CCI Paris, TEF IRN</a>{" "}and{" "}
+            <a href="https://www.france-education-international.fr/actualites/nouveautes-tcf-irn" target="_blank" rel="noopener noreferrer" className="font-semibold text-almi-coral-text underline">France Éducation international, TCF IRN</a>{" "}(checked on 2 January 2027).
           </p>
         </Card>
 

@@ -780,7 +780,7 @@
   },
   "fr0056": {
    "pass": true,
-   "sha": "3a3ba46d77a98870",
+   "sha": "dd6f6210cb033845",
    "seconds": 2.22,
    "lengthOk": true,
    "lines": [
@@ -794,8 +794,8 @@
   },
   "fr0057": {
    "pass": true,
-   "sha": "354fbe25b029ae38",
-   "seconds": 2.23,
+   "sha": "0863efafc2af5788",
+   "seconds": 2.24,
    "lengthOk": true,
    "lines": [
     {
@@ -864,13 +864,13 @@
   },
   "fr0062": {
    "pass": true,
-   "sha": "4a62249391139595",
-   "seconds": 2.83,
+   "sha": "8650c32dd56faab3",
+   "seconds": 2.73,
    "lengthOk": true,
    "lines": [
     {
      "text": "Oui ! Merci, Ayesha.",
-     "heard": "Oui. Merci, Ayesha.",
+     "heard": "Oui. Merci Ayesha.",
      "pass": true,
      "model": "small@6"
     }
@@ -1809,13 +1809,13 @@
   },
   "fr0129": {
    "pass": true,
-   "sha": "04aa4fbbb9f20c52",
-   "seconds": 3.95,
+   "sha": "05fe768efefc4540",
+   "seconds": 3.9,
    "lengthOk": true,
    "lines": [
     {
      "text": "Bonsoir, madame. Je m'appelle Ayesha Khan.",
-     "heard": "Bonsoir, madame. Je m'appelle Ayesha Khan.",
+     "heard": "Bonsoir, Madame. Je m'appelle Ayesha Khan.",
      "pass": true,
      "model": "small@6"
     }
@@ -1823,15 +1823,15 @@
   },
   "fr0130": {
    "pass": true,
-   "sha": "ea0a20acc129fe1d",
-   "seconds": 3.02,
+   "sha": "3fac24e3f48a1d80",
+   "seconds": 2.92,
    "lengthOk": true,
    "lines": [
     {
      "text": "Enchantée, Ayesha. Vous êtes d'où ?",
-     "heard": "Enchanté, Ayesha. Vous êtes d'où?",
+     "heard": "Enchanté, Ayesha. Vous êtes d'où ?",
      "pass": true,
-     "model": "medium"
+     "model": "medium@6"
     }
    ]
   },
@@ -1963,7 +1963,7 @@
   },
   "fr0140": {
    "pass": true,
-   "sha": "a8b567eed3174195",
+   "sha": "61c94fea6750fecb",
    "seconds": 2.4,
    "lengthOk": true,
    "lines": [
@@ -2159,8 +2159,8 @@
   },
   "fr0154": {
    "pass": true,
-   "sha": "59bbe5e513feefbe",
-   "seconds": 2.23,
+   "sha": "6c79dbfd4d9e35df",
+   "seconds": 2.17,
    "lengthOk": true,
    "lines": [
     {
@@ -2181,8 +2181,7 @@
      "text": "Je suis pakistanaise. Je suis de Lahore.",
      "heard": "Je suis patistanaise. Je suis de Lahore.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 4: Je suis patistanaise. Je suis de Lahore -2.4, Je suis pakistanais. Je suis de Lahore -3.6, Je suis pakistanaise. Je suis de Lahore -4.4; against Je suis patistanaise. Je suis de Lahore: clip -2.0, its own recording -1.7 TOO NEAR; against Je suis pakistanais. Je suis de Lahore: clip -0.8, its own recording -2.9; against Je suis palestinienne. Je suis de Lahore: clip +2.7, its own recording -7.0; 3.26 s, rendered again 3.26 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -3005,15 +3004,15 @@
   },
   "fr0214": {
    "pass": true,
-   "sha": "4c2e16289a535a08",
-   "seconds": 3.0,
+   "sha": "7ed0825d4d1faedd",
+   "seconds": 2.98,
    "lengthOk": true,
    "lines": [
     {
      "text": "Bonjour ! Vous êtes le frère d'Ayesha ?",
-     "heard": "Bonjour. Vous êtes le frère d'Ayesha ?",
+     "heard": "Bonjour ! Vous êtes le frère d'Ayesha ?",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -3103,8 +3102,8 @@
   },
   "fr0221": {
    "pass": true,
-   "sha": "4d8b7ab419babeb4",
-   "seconds": 3.61,
+   "sha": "54e91aefd3e69858",
+   "seconds": 3.55,
    "lengthOk": true,
    "lines": [
     {
@@ -3753,15 +3752,15 @@
   },
   "fr0267": {
    "pass": true,
-   "sha": "bdd75be1cdae2eb6",
-   "seconds": 3.94,
+   "sha": "3db28df14ae28803",
+   "seconds": 3.91,
    "lengthOk": true,
    "lines": [
     {
      "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?",
      "heard": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille.",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
@@ -3817,8 +3816,7 @@
      "text": "L'informatique ! Et elle habite à Lyon ?",
      "heard": "L'informatique et Habitat Lyon.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 4: L'informatique et Habitat Lyon -1.8, L'informatique ! Et habite à Lyon -3.3, L'informatique ! Et elle habite à Lyon -6.8; against L'informatique et Habitat Lyon: clip -5.1, its own recording -7.2; against L'informatique ! Et habite à Lyon: clip -3.5, its own recording -3.7 TOO NEAR; against L'informatique ! Et il habite à Lyon: clip +0.1, its own recording -2.4; 2.96 s, rendered again 2.96 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -3950,8 +3948,8 @@
   },
   "fr0281": {
    "pass": true,
-   "sha": "8ec29390f3cb837c",
-   "seconds": 4.02,
+   "sha": "81ed6299bcc14641",
+   "seconds": 4.06,
    "lengthOk": true,
    "lines": [
     {
@@ -4805,8 +4803,8 @@
   },
   "fr0342": {
    "pass": true,
-   "sha": "f17de10f9233c246",
-   "seconds": 1.99,
+   "sha": "1f27d11bc2b22233",
+   "seconds": 2.0,
    "lengthOk": true,
    "lines": [
     {
@@ -5673,8 +5671,8 @@
   },
   "fr0404": {
    "pass": true,
-   "sha": "e19e8a1ed4618d41",
-   "seconds": 2.69,
+   "sha": "9367fbd6b55de37e",
+   "seconds": 2.74,
    "lengthOk": true,
    "lines": [
     {
@@ -6637,8 +6635,7 @@
      "text": "Oui. J'habite rue Victor-Hugo, à côté du parc.",
      "heard": "Oui. J'habite rue Vector Hugo, à côté du parc.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 4: Oui. J'habite rue Vector Hugo, à côté du parc -1.5, Oui. J'habite rue Victor-Hugo, à côté du parc -4.5, Oui. J'habite rue du Docteur Hugo, à côté du parc -8.7; against Oui. J'habite rue Vector Hugo, à côté du parc: clip -3.0, its own recording -2.5 TOO NEAR; against Oui. J'habite rue du Docteur Hugo, à côté du parc: clip +4.2, its own recording -6.2; against Oui. J'habite rue Victor-Hugo, à côté du port: clip +5.4, its own recording -1.5; 4.02 s, rendered again 4.02 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -6686,7 +6683,7 @@
   },
   "fr0476": {
    "pass": true,
-   "sha": "514759994c8317e4",
+   "sha": "63604f4f2cdbddac",
    "seconds": 3.41,
    "lengthOk": true,
    "lines": [
@@ -7188,8 +7185,7 @@
      "text": "Karim va au travail à vélo.",
      "heard": "Karim va au travail à Vuelo.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 4: Karim va au travail à vélo -10.9, Karim va au travail à Vuelo -11.3, Karim va au travail à Viau -11.7; against Karim va au travail à Vuelo: clip +0.4, its own recording -0.4 TOO NEAR; against Karim va au travail à Viau: clip +0.8, its own recording -0.7 TOO NEAR; against Karim va au travail à pied: clip +2.5, its own recording -8.0; 1.58 s, rendered again 1.58 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -7553,8 +7549,7 @@
      "text": "Karim va au travail à vélo.",
      "heard": "Karim va au travail à Vuelo.",
      "pass": false,
-     "model": "large-v3",
-     "evidence": "best of 4: Karim va au travail à vélo -11.3, Karim va au travail à Vuelo -11.5, Karim va au travail à Viau -11.6; against Karim va au travail à Vuelo: clip +0.2, its own recording -0.4 TOO NEAR; against Karim va au travail à Viau: clip +0.3, its own recording -1.0 TOO NEAR; against Karim va au travail à pied: clip +2.1, its own recording -8.0; 1.58 s, rendered again 1.58 s"
+     "model": "large-v3"
     }
    ]
   },
@@ -9106,8 +9101,8 @@
   },
   "fr0648": {
    "pass": true,
-   "sha": "74583a6ce53027c2",
-   "seconds": 4.6,
+   "sha": "83c019602bef76d3",
+   "seconds": 4.61,
    "lengthOk": true,
    "lines": [
     {
@@ -10788,8 +10783,8 @@
   },
   "fr0768": {
    "pass": true,
-   "sha": "db512692c725c1e9",
-   "seconds": 2.06,
+   "sha": "14206a2fd76e656d",
+   "seconds": 2.04,
    "lengthOk": true,
    "lines": [
     {
@@ -11394,15 +11389,15 @@
   },
   "fr0814": {
    "pass": true,
-   "sha": "ad06490b4be735c4",
-   "seconds": 1.19,
+   "sha": "a2bc0e924e42e864",
+   "seconds": 1.2,
    "lengthOk": true,
    "lines": [
     {
      "text": "Ayesha est fatiguée.",
-     "heard": "Ayesha est fatiguée.",
+     "heard": "Aicha est fatiguée.",
      "pass": true,
-     "model": "medium"
+     "model": "small@6"
     }
    ]
   },
@@ -11576,13 +11571,13 @@
   },
   "fr1048": {
    "pass": true,
-   "sha": "4a77bdd04fcd0099",
-   "seconds": 5.03,
+   "sha": "73f4c106521d6168",
+   "seconds": 5.02,
    "lengthOk": true,
    "lines": [
     {
      "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-     "heard": "Je m'appelle Ayesha Khan. K H A N",
+     "heard": "Je m'appelle Ayesha Khan. K-H-A-N",
      "pass": true,
      "model": "large-v3#"
     }
@@ -12682,13 +12677,13 @@
   },
   "fr0905": {
    "pass": true,
-   "sha": "824ee36490f0fe94",
-   "seconds": 4.19,
+   "sha": "582c731a1fab5b50",
+   "seconds": 4.15,
    "lengthOk": true,
    "lines": [
     {
      "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-     "heard": "Je m'appelle Ayesha Khan. K-H-A-N.",
+     "heard": "Je m'appelle Ayesha Khan. K-H-A-N",
      "pass": true,
      "model": "medium"
     }
@@ -13931,13 +13926,13 @@
   },
   "fr0994": {
    "pass": true,
-   "sha": "c09ecec8c6c6c95c",
-   "seconds": 4.25,
+   "sha": "1bf02340ed1dbc96",
+   "seconds": 4.13,
    "lengthOk": true,
    "lines": [
     {
      "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?",
-     "heard": "Bonjour, Ayesha. Qu'est-ce que vous avez fait le week-end dernier ?",
+     "heard": "Bonjour Ayesha. Qu'est-ce que vous avez fait le week-end dernier ?",
      "pass": true,
      "model": "small@6"
     }
@@ -14155,15 +14150,15 @@
   },
   "fr1010": {
    "pass": true,
-   "sha": "024e443f9643e5d4",
-   "seconds": 2.89,
+   "sha": "ea67a0aa03385e6c",
+   "seconds": 2.87,
    "lengthOk": true,
    "lines": [
     {
      "text": "Et Ayesha ? Elle est allée à la fête aussi ?",
-     "heard": "Et Ayesha, elle est allée à la fête aussi ?",
+     "heard": "Et Ayesha. Elle est allée à la fête aussi ?",
      "pass": true,
-     "model": "medium@6"
+     "model": "small@6"
     }
    ]
   },
@@ -14351,8 +14346,8 @@
   },
   "fr1024": {
    "pass": true,
-   "sha": "58fbd421ce88dc14",
-   "seconds": 6.19,
+   "sha": "b9e7838a0d71edf0",
+   "seconds": 6.08,
    "lengthOk": true,
    "lines": [
     {
@@ -14463,8 +14458,8 @@
   },
   "fr1032": {
    "pass": true,
-   "sha": "5d2ec47fe57b5358",
-   "seconds": 2.26,
+   "sha": "94e9d917d362ab70",
+   "seconds": 2.27,
    "lengthOk": true,
    "lines": [
     {
@@ -14547,8 +14542,8 @@
   },
   "fr1038": {
    "pass": true,
-   "sha": "7484c6e9ab188f3d",
-   "seconds": 3.87,
+   "sha": "27e64aa0e6921d4f",
+   "seconds": 3.9,
    "lengthOk": true,
    "lines": [
     {

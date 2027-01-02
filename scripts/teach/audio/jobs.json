@@ -137,7 +137,8 @@
     {
      "voice": "fr-FR-HenriNeural",
      "text": "N",
-     "rate": "-20%"
+     "rate": "-20%",
+     "say": "ène."
     }
    ]
   },
@@ -550,7 +551,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Bonsoir ! Ayesha ?"
+     "text": "Bonsoir ! Ayesha ?",
+     "say": "Bonsoir ! Aïcha ?"
     }
    ]
   },
@@ -559,7 +561,8 @@
    "lines": [
     {
      "voice": "fr-CH-ArianeNeural",
-     "text": "Oui. Ayesha Khan."
+     "text": "Oui. Ayesha Khan.",
+     "say": "Oui. Aïcha Khan."
     }
    ]
   },
@@ -604,7 +607,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Oui ! Merci, Ayesha."
+     "text": "Oui ! Merci, Ayesha.",
+     "say": "Oui ! Merci, Aïcha."
     }
    ]
   },
@@ -1244,7 +1248,8 @@
    "lines": [
     {
      "voice": "fr-CH-ArianeNeural",
-     "text": "Bonsoir, madame. Je m'appelle Ayesha Khan."
+     "text": "Bonsoir, madame. Je m'appelle Ayesha Khan.",
+     "say": "Bonsoir, madame. Je m'appelle Aïcha Khan."
     }
    ]
   },
@@ -1253,7 +1258,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Enchantée, Ayesha. Vous êtes d'où ?"
+     "text": "Enchantée, Ayesha. Vous êtes d'où ?",
+     "say": "Enchantée, Aïcha. Vous êtes d'où ?"
     }
    ]
   },
@@ -1343,7 +1349,8 @@
    "lines": [
     {
      "voice": "fr-BE-GerardNeural",
-     "text": "Bonjour ! Vous êtes Ayesha ?"
+     "text": "Bonjour ! Vous êtes Ayesha ?",
+     "say": "Bonjour ! Vous êtes Aïcha ?"
     }
    ]
   },
@@ -1469,7 +1476,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Bonjour, je m'appelle Ayesha Khan."
+     "text": "Bonjour, je m'appelle Ayesha Khan.",
+     "say": "Bonjour, je m'appelle Aïcha Khan."
     }
    ]
   },
@@ -2047,7 +2055,8 @@
     {
      "voice": "fr-FR-EloiseNeural",
      "text": "Bonjour ! Vous êtes le frère d'Ayesha ?",
-     "pitch": "+50Hz"
+     "pitch": "+50Hz",
+     "say": "Bonjour ! Vous êtes le frère d'Aïcha ?"
     }
    ]
   },
@@ -2113,7 +2122,8 @@
    "lines": [
     {
      "voice": "fr-FR-HenriNeural",
-     "text": "Oui, j'ai un frère et deux sœurs : Hamza, Ayesha et Sara."
+     "text": "Oui, j'ai un frère et deux sœurs : Hamza, Ayesha et Sara.",
+     "say": "Oui, j'ai un frère et deux sœurs : Hamza, Aïcha et Sara."
     }
    ]
   },
@@ -2555,7 +2565,8 @@
    "lines": [
     {
      "voice": "fr-BE-GerardNeural",
-     "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?"
+     "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?",
+     "say": "Bilal, qu'est-ce qu'elle fait, Aïcha ? Elle travaille ?"
     }
    ]
   },
@@ -2682,7 +2693,8 @@
    "lines": [
     {
      "voice": "fr-CH-ArianeNeural",
-     "text": "Ayesha Khan. K, H, A, N."
+     "text": "Ayesha Khan. K, H, A, N.",
+     "say": "Aïcha Khan. K, H, A, N."
     }
    ]
   },
@@ -3254,7 +3266,8 @@
     {
      "voice": "fr-FR-EloiseNeural",
      "text": "Ayesha, tu te lèves à quelle heure ?",
-     "pitch": "+50Hz"
+     "pitch": "+50Hz",
+     "say": "Aïcha, tu te lèves à quelle heure ?"
     }
    ]
   },
@@ -3852,7 +3865,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Ayesha, votre anniversaire, c'est quel jour ?"
+     "text": "Ayesha, votre anniversaire, c'est quel jour ?",
+     "say": "Aïcha, votre anniversaire, c'est quel jour ?"
     }
    ]
   },
@@ -4524,7 +4538,8 @@
    "lines": [
     {
      "voice": "fr-FR-HenriNeural",
-     "text": "Non. L'hôpital est près de l'université d'Ayesha."
+     "text": "Non. L'hôpital est près de l'université d'Ayesha.",
+     "say": "Non. L'hôpital est près de l'université d'Aïcha."
     }
    ]
   },
@@ -6133,7 +6148,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Oui, avec du sucre, merci. Ayesha, vous voulez manger ?"
+     "text": "Oui, avec du sucre, merci. Ayesha, vous voulez manger ?",
+     "say": "Oui, avec du sucre, merci. Aïcha, vous voulez manger ?"
     }
    ]
   },
@@ -7259,7 +7275,8 @@
     {
      "voice": "fr-FR-EloiseNeural",
      "text": "Ayesha, tu habites chez Bilal ?",
-     "pitch": "+50Hz"
+     "pitch": "+50Hz",
+     "say": "Aïcha, tu habites chez Bilal ?"
     }
    ]
   },
@@ -7672,7 +7689,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Ayesha est fatiguée."
+     "text": "Ayesha est fatiguée.",
+     "say": "Aïcha est fatiguée."
     }
    ]
   },
@@ -7790,7 +7808,8 @@
     {
      "voice": "fr-CH-ArianeNeural",
      "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-     "rate": "-10%"
+     "rate": "-10%",
+     "say": "Je m'appelle Aïcha Khan. K, H, A, N."
     }
    ]
   },
@@ -8522,7 +8541,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Je m'appelle Ayesha Khan. K, H, A, N."
+     "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
+     "say": "Je m'appelle Aïcha Khan. K, H, A, N."
     }
    ]
   },
@@ -9366,7 +9386,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?"
+     "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?",
+     "say": "Bonjour, Aïcha ! Qu'est-ce que vous avez fait le week-end dernier ?"
     }
    ]
   },
@@ -9510,7 +9531,8 @@
    "lines": [
     {
      "voice": "fr-BE-GerardNeural",
-     "text": "Et Ayesha ? Elle est allée à la fête aussi ?"
+     "text": "Et Ayesha ? Elle est allée à la fête aussi ?",
+     "say": "Et Aïcha ? Elle est allée à la fête aussi ?"
     }
    ]
   },
@@ -9636,7 +9658,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Bonjour, Ayesha ! Bonjour, Bilal ! Bonjour, Karim !"
+     "text": "Bonjour, Ayesha ! Bonjour, Bilal ! Bonjour, Karim !",
+     "say": "Bonjour, Aïcha ! Bonjour, Bilal ! Bonjour, Karim !"
     }
    ]
   },
@@ -9710,7 +9733,8 @@
     {
      "voice": "fr-FR-EloiseNeural",
      "text": "Ayesha, qu'est-ce que tu as fait cette semaine ?",
-     "pitch": "+50Hz"
+     "pitch": "+50Hz",
+     "say": "Aïcha, qu'est-ce que tu as fait cette semaine ?"
     }
    ]
   },
@@ -9764,7 +9788,8 @@
    "lines": [
     {
      "voice": "fr-FR-DeniseNeural",
-     "text": "Je m'appelle Ayesha. Je suis pakistanaise et j'habite à Lyon."
+     "text": "Je m'appelle Ayesha. Je suis pakistanaise et j'habite à Lyon.",
+     "say": "Je m'appelle Aïcha ! Je suis pakistanaise et j'habite à Lyon."
     }
    ]
   },

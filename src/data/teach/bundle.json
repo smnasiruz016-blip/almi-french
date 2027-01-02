@@ -1,6 +1,6 @@
 {
  "packVersion": "2026-12-26.1",
- "importedAt": "2026-12-28",
+ "importedAt": "2027-01-02",
  "examLevels": {},
  "placementPolicy": {
   "levels": [
@@ -31279,7 +31279,7 @@
   "fr0057": {
    "file": "fr0057.mp3",
    "text": "Oui. Ayesha Khan.",
-   "seconds": 2.23,
+   "seconds": 2.24,
    "earCheck": "PASS"
   },
   "fr0058": {
@@ -31309,7 +31309,7 @@
   "fr0062": {
    "file": "fr0062.mp3",
    "text": "Oui ! Merci, Ayesha.",
-   "seconds": 2.83,
+   "seconds": 2.73,
    "earCheck": "PASS"
   },
   "fr0063": {
@@ -31711,13 +31711,13 @@
   "fr0129": {
    "file": "fr0129.mp3",
    "text": "Bonsoir, madame. Je m'appelle Ayesha Khan.",
-   "seconds": 3.95,
+   "seconds": 3.9,
    "earCheck": "PASS"
   },
   "fr0130": {
    "file": "fr0130.mp3",
    "text": "Enchantée, Ayesha. Vous êtes d'où ?",
-   "seconds": 3.02,
+   "seconds": 2.92,
    "earCheck": "PASS"
   },
   "fr0131": {
@@ -31861,7 +31861,7 @@
   "fr0154": {
    "file": "fr0154.mp3",
    "text": "Bonjour, je m'appelle Ayesha Khan.",
-   "seconds": 2.23,
+   "seconds": 2.17,
    "earCheck": "PASS"
   },
   "fr0155": {
@@ -32221,7 +32221,7 @@
   "fr0214": {
    "file": "fr0214.mp3",
    "text": "Bonjour ! Vous êtes le frère d'Ayesha ?",
-   "seconds": 3,
+   "seconds": 2.98,
    "earCheck": "PASS"
   },
   "fr0215": {
@@ -32263,7 +32263,7 @@
   "fr0221": {
    "file": "fr0221.mp3",
    "text": "Oui, j'ai un frère et deux sœurs : Hamza, Ayesha et Sara.",
-   "seconds": 3.61,
+   "seconds": 3.55,
    "earCheck": "PASS"
   },
   "fr0222": {
@@ -32539,7 +32539,7 @@
   "fr0267": {
    "file": "fr0267.mp3",
    "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?",
-   "seconds": 3.94,
+   "seconds": 3.91,
    "earCheck": "PASS"
   },
   "fr0268": {
@@ -32623,7 +32623,7 @@
   "fr0281": {
    "file": "fr0281.mp3",
    "text": "Ayesha Khan. K, H, A, N.",
-   "seconds": 4.02,
+   "seconds": 4.06,
    "earCheck": "PASS"
   },
   "fr0282": {
@@ -32989,7 +32989,7 @@
   "fr0342": {
    "file": "fr0342.mp3",
    "text": "Ayesha, tu te lèves à quelle heure ?",
-   "seconds": 1.99,
+   "seconds": 2,
    "earCheck": "PASS"
   },
   "fr0343": {
@@ -33361,7 +33361,7 @@
   "fr0404": {
    "file": "fr0404.mp3",
    "text": "Ayesha, votre anniversaire, c'est quel jour ?",
-   "seconds": 2.69,
+   "seconds": 2.74,
    "earCheck": "PASS"
   },
   "fr0405": {
@@ -34825,7 +34825,7 @@
   "fr0648": {
    "file": "fr0648.mp3",
    "text": "Oui, avec du sucre, merci. Ayesha, vous voulez manger ?",
-   "seconds": 4.6,
+   "seconds": 4.61,
    "earCheck": "PASS"
   },
   "fr0649": {
@@ -35545,7 +35545,7 @@
   "fr0768": {
    "file": "fr0768.mp3",
    "text": "Ayesha, tu habites chez Bilal ?",
-   "seconds": 2.06,
+   "seconds": 2.04,
    "earCheck": "PASS"
   },
   "fr0769": {
@@ -35803,7 +35803,7 @@
   "fr0814": {
    "file": "fr0814.mp3",
    "text": "Ayesha est fatiguée.",
-   "seconds": 1.19,
+   "seconds": 1.2,
    "earCheck": "PASS"
   },
   "fr0815": {
@@ -35881,7 +35881,7 @@
   "fr1048": {
    "file": "fr1048.mp3",
    "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-   "seconds": 5.03,
+   "seconds": 5.02,
    "earCheck": "PASS"
   },
   "fr0828": {
@@ -36355,7 +36355,7 @@
   "fr0905": {
    "file": "fr0905.mp3",
    "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-   "seconds": 4.19,
+   "seconds": 4.15,
    "earCheck": "PASS"
   },
   "fr0906": {
@@ -36889,7 +36889,7 @@
   "fr0994": {
    "file": "fr0994.mp3",
    "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?",
-   "seconds": 4.25,
+   "seconds": 4.13,
    "earCheck": "PASS"
   },
   "fr0995": {
@@ -36985,7 +36985,7 @@
   "fr1010": {
    "file": "fr1010.mp3",
    "text": "Et Ayesha ? Elle est allée à la fête aussi ?",
-   "seconds": 2.89,
+   "seconds": 2.87,
    "earCheck": "PASS"
   },
   "fr1011": {
@@ -37069,7 +37069,7 @@
   "fr1024": {
    "file": "fr1024.mp3",
    "text": "Bonjour, Ayesha ! Bonjour, Bilal ! Bonjour, Karim !",
-   "seconds": 6.19,
+   "seconds": 6.08,
    "earCheck": "PASS"
   },
   "fr1025": {
@@ -37117,7 +37117,7 @@
   "fr1032": {
    "file": "fr1032.mp3",
    "text": "Ayesha, qu'est-ce que tu as fait cette semaine ?",
-   "seconds": 2.26,
+   "seconds": 2.27,
    "earCheck": "PASS"
   },
   "fr1033": {
@@ -37153,7 +37153,7 @@
   "fr1038": {
    "file": "fr1038.mp3",
    "text": "Je m'appelle Ayesha. Je suis pakistanaise et j'habite à Lyon.",
-   "seconds": 3.87,
+   "seconds": 3.9,
    "earCheck": "PASS"
   },
   "fr1039": {

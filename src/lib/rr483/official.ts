@@ -13,7 +13,7 @@
  */
 
 export const SPECS_FILE = "FRENCH_official_specs_2026-12.md";
-export const CHECKED_ON = "2026-12-18";
+export const CHECKED_ON = "2027-01-02";
 
 export const SOURCES = {
   "FEI-TCFCA": "https://www.france-education-international.fr/test/tcf-canada?langue=fr",
@@ -27,7 +27,7 @@ export const SOURCES = {
   "CCI-TEFCA-R": "https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-canada/results/",
   "CCI-IRN": "https://www.lefrancaisdesaffaires.fr/en/candidate/test-evaluation-francais/tef-irn/presentation/",
   "CCI-IRN-CHG": "https://www.lefrancaisdesaffaires.fr/en/tef-irn-changes-on-april-1-2025/",
-  "IRCC-EQ": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements/test-equivalency-charts.html",
+  "IRCC-EQ": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/atlantic-immigration/language-testing.html",
   "IRCC-EE": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-test.html",
   "SP-TITRE": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34501?lang=fr",
   "SP-NAT": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11926?lang=en",
@@ -271,9 +271,9 @@ export const IRCC_TEF_ANCIEN: NclcRow[] = [
   { nclc: 4, ce: [121, 150], ee: [181, 225], co: [145, 180], eo: [181, 225] },
 ];
 export const ANCIEN_SCORE_NOTE =
-  "Express Entry: IRCC asks TEF candidates to enter only the \"Équivalence ancien score\" values printed on the TEF certificate, whatever the test date. Entering the /699 scores may give a wrong NCLC.";
+  "Express Entry: IRCC asks TEF candidates to enter only the \"Équivalence ancien score\" values printed on the TEF certificate, whatever the test date. Do not enter the /699 scores: IRCC says its system does not support them and an application with wrong scores can be refused.";
 export const TEF_2019_2023_UNCONFIRMED =
-  "A third IRCC chart exists for TEF tests sat from 1 October 2019 to 10 December 2023. AlmiFrench has not confirmed its values, so it does not show them.";
+  "A third IRCC chart exists for TEF tests sat from 1 October 2019 to 10 December 2023. It is not shown here; read it in the IRCC charts linked below.";
 export const NCLC_ESTIMATE_LABEL = "AlmiFrench estimate, not an official score";
 
 // ───────────────────────── exam-day facts and France 2026 ─────────────────────────

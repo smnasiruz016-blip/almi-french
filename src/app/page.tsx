@@ -5,6 +5,7 @@ import { SignupCta, TrialText } from "@/components/TrialText";
 import { SITE_URL } from "@/lib/site";
 import { CEFR_LEVELS, CEFR_LABEL } from "@/lib/french/cefr";
 import { COURSE_ABOUT, COURSE_IN, COURSE_LINE, COURSE_TITLE, ONLY_A1 } from "@/lib/teach/inside";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata: Metadata = {
   // Homepage self-brands; absolute opts out of the layout's "%s · AlmiFrench" template.
@@ -38,7 +39,7 @@ const VALUE_PROPS = [
   },
   {
     title: "The right test for your goal",
-    body: "Use the \"which French test do you need?\" guide: TEF/TCF for Canada (IRCC does not accept DELF), B2 for French citizenship (DELF B2, or TCF/TEF at B2), DELF/DALF for a lifetime diploma.",
+    body: "Use the \"which French test do you need?\" guide: TEF/TCF for Canadian permanent residence (IRCC does not accept DELF for it), B2 for French citizenship (DELF B2, or TCF/TEF at B2), DELF/DALF for a lifetime diploma.",
   },
   {
     title: "Giving back with every attempt",
@@ -107,6 +108,9 @@ function TefCardMockup() {
 export default function HomePage() {
   return (
     <main>
+      <div className="mx-auto max-w-6xl px-6 pt-4">
+        <CourseLink />
+      </div>
       {/* Hero */}
       <section className="px-6 pt-16 pb-12">
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
@@ -179,8 +183,8 @@ export default function HomePage() {
             An honest estimate, and the right test for your goal.
           </h2>
           <p className="mt-5 text-base text-almi-text">
-            French isn&apos;t one exam. For Canada it&apos;s TEF Canada or TCF Canada (and IRCC does
-            not accept DELF). For French citizenship it&apos;s B2: DELF B2, or TCF or TEF at B2. For a lifetime diploma it&apos;s
+            French isn&apos;t one exam. For Canadian permanent residence it&apos;s TEF Canada or TCF Canada (IRCC does
+            not accept DELF for it). For French citizenship it&apos;s B2: DELF B2, or TCF or TEF at B2. For a lifetime diploma it&apos;s
             DELF or DALF. Each is scored differently — so AlmiFrench gives you an honest estimate on
             the real scale for your exam, mapped to CEFR (and NCLC for Canada), and points you to the
             test your goal actually needs. Then confirm with the official body.
@@ -228,10 +232,10 @@ export default function HomePage() {
       <section className="border-t border-almi-bg-peach bg-almi-bg-peach/40 px-6 py-16">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center font-display text-3xl font-semibold text-almi-ink">
-            Six levels, every exam
+            Six levels, A1 to C2
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-center text-base text-almi-text-muted">
-            Choose your exam and level and every module runs at that standard.
+            Choose your exam and one of its levels, and every module runs at that standard. DELF covers A1 to B2, DALF C1 and C2.
           </p>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {CEFR_LEVELS.map((v) => (
