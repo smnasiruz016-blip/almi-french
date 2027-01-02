@@ -8,6 +8,7 @@ import { TEST_TOPIC } from "@/lib/rr423/format";
 import { EXAMS, CONTENT, MODULE_NAME, testId, type ModuleKey } from "@/lib/rr423/content";
 import { packUnits } from "@/lib/rr423/packs";
 import { NO_NCLC, ORIGINAL, SCORE_LABEL, TRADEMARKS } from "@/lib/rr423/labels";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Practice tests" };
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -30,6 +31,9 @@ export default async function TestsPage() {
           time of the official format. One point per item; after you submit you see every right answer and why. Listening audio uses recorded voices
           (Canadian French for TCF and TEF Canada, French from France for DELF and DALF).
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
         <p className="mt-2 text-xs text-almi-text-muted">{SCORE_LABEL}. {NO_NCLC}</p>
       </header>
       {EXAMS.map((exam) => (

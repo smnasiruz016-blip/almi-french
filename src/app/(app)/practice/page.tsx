@@ -9,6 +9,7 @@ import { EXAMS, EXAM_FAMILIES, examsByFamily } from "@/lib/french/exams";
 import { LEVELS, LEVEL_LABEL, SKILL_ORDER, SKILL_LABEL, SKILL_SLUG, isObjective } from "@/lib/french/types";
 import { formatFor } from "@/lib/rr483/official";
 import { OfficialFormat } from "@/components/french/OfficialFormat";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Practice" };
 
@@ -30,6 +31,9 @@ export default async function PracticePage({
         are free; Expression écrite &amp; orale get AI feedback (Pro, and one of each in your free 48 hours).
         Estimates only — confirm with the official body.
       </p>
+      <div className="mt-5">
+        <CourseLink />
+      </div>
 
       <div className="mt-4">
         <FreeTimeBanner user={user} />

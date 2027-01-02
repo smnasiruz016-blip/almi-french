@@ -20,9 +20,12 @@ const ROWS: Row[] = [
   },
   {
     goal: "Canada citizenship",
-    exam: "TEF Canada / TCF Canada",
-    fact: "A lower bar: NCLC 4 or higher in speaking and listening, if you are 18 to 54.",
-    sources: [{ label: "IRCC help centre", url: "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=568&top=5" }],
+    exam: "TEF or TCF, DELF B1 or higher, or DALF",
+    fact: "A lower bar: NCLC 4 or higher in speaking and listening, if you are 18 to 54. Here, unlike for PR, IRCC also lists DELF and DALF.",
+    sources: [
+      { label: "IRCC help centre", url: "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=568&top=5" },
+      { label: "IRCC, accepted tests", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/become-canadian-citizen/eligibility/language-proof/step-5.html" },
+    ],
   },
   {
     goal: "Quebec immigration",
@@ -36,7 +39,7 @@ const ROWS: Row[] = [
   {
     goal: "French citizenship / naturalisation",
     exam: "DELF B2 / DALF C1–C2 (since 1 Jan 2026), or TEF/TCF at B2",
-    fact: "B2 — in both oral and written French, with no compensation between skills — is the standard since 1 January 2026, alongside a new civic exam. DELF B1 is for the 10-year resident card; A2 for the multi-year residence permit.",
+    fact: "B2 — in both oral and written French — is the standard since 1 January 2026, alongside a new civic exam. DELF B1 is for the 10-year resident card; A2 for the multi-year residence permit.",
   },
   {
     goal: "Study in France",
@@ -97,7 +100,7 @@ export default function WhichFrenchTestPage() {
               <p className="mt-2 text-sm text-almi-text">{r.fact}</p>
               {r.sources ? (
                 <p className="mt-2 text-xs text-almi-text-muted">
-                  Checked on 25 December 2026:
+                  Checked on 2 January 2027:
                   {r.sources.map((s) => (
                     <a key={s.url} href={s.url} target="_blank" rel="noopener noreferrer" className="ml-2 font-semibold text-almi-coral-text underline">{s.label}</a>
                   ))}
@@ -111,8 +114,8 @@ export default function WhichFrenchTestPage() {
         <div className="mt-10 rounded-2xl border border-almi-bg-peach bg-almi-bg-peach/40 p-6 text-sm text-almi-text">
           <p className="font-semibold text-almi-ink">How the scoring differs</p>
           <ul className="mt-2 list-disc space-y-1 pl-5">
-            <li><strong>TEF</strong> — each skill 0–699 → CEFR + NCLC. No single pass %.</li>
-            <li><strong>TCF</strong> — Listening &amp; Reading 100–699, Speaking &amp; Writing /20 → CEFR + NCLC. No single pass %.</li>
+            <li><strong>TEF</strong> — TEF Canada: each skill 0–699 → CEFR + NCLC. TEF IRN (France): out of 499, levels A1 to B2. No single pass %.</li>
+            <li><strong>TCF</strong> — TCF Canada: Listening &amp; Reading up to 699, Speaking &amp; Writing /20 → CEFR + NCLC. TCF IRN (France) measures up to B2. No single pass %.</li>
             <li><strong>DELF / DALF C1</strong> — each skill /25, total /100; pass = 50/100 <em>and</em> at least 5/25 in every skill (the note éliminatoire).</li>
             <li><strong>DALF C2</strong> — two combined épreuves (oral, written), each /50; pass = 50/100 <em>and</em> at least 10/50 in each.</li>
           </ul>

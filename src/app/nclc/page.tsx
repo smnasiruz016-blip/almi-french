@@ -72,7 +72,7 @@ export default function NclcPage() {
       </section>
 
       <ul className="mt-8 space-y-1 text-xs text-almi-text-muted">
-        <li>Source: <a href={SOURCES["IRCC-EQ"]} target="_blank" rel="noopener noreferrer" className="break-all underline">IRCC test equivalency charts</a> · checked on {CHECKED_ON}.</li>
+        <li>Source: <a href={SOURCES["IRCC-EQ"]} target="_blank" rel="noopener noreferrer" className="break-all underline">IRCC language test charts</a> · checked on {CHECKED_ON}.</li>
         <li>Source: <a href={SOURCES["IRCC-EE"]} target="_blank" rel="noopener noreferrer" className="break-all underline">IRCC Express Entry language test results</a> · checked on {CHECKED_ON}. Results must be less than 2 years old when you create your profile and when you apply.</li>
         <li>Confirm the current tables with IRCC before you rely on them.</li>
       </ul>

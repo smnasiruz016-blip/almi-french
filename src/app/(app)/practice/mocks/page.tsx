@@ -7,6 +7,7 @@ import { PACK, mockName, mockSlug, rowsFor } from "@/lib/rr483/bank";
 import { formatByKey } from "@/lib/rr483/official";
 import { ExamDayFacts } from "@/components/french/ExamDayFacts";
 import { ORIGINAL, TRADEMARKS } from "@/lib/rr423/labels";
+import { CourseLink } from "@/components/CourseLink";
 
 export const metadata = { title: "Full mocks" };
 
@@ -23,6 +24,9 @@ export default async function MocksPage() {
           scored on the exam&apos;s scale (TCF 100–699, TEF 0–699) with an estimated NCLC; writing and speaking use the AI feedback. Every score
           is an AlmiFrench estimate, not an official score.
         </p>
+        <div className="mt-5">
+          <CourseLink />
+        </div>
       </header>
       {PACK.mocks.map((m) => {
         const f = formatByKey(m.exam === "TCF Canada" ? "tcf-canada" : "tef-canada")!;

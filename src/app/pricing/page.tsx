@@ -7,6 +7,7 @@ import { COURSE_IN, COURSE_LINE, ONLY_A1, TALK_LINE } from "@/lib/teach/inside";
 import { PricingCheckoutButton } from "./PricingCheckoutButton";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   title: "Pricing — try free for 48 hours, no card",
   description:
     "AlmiFrench Pro — try free for 48 hours, no card. Then $15/month. Cancel anytime. Honest AI feedback on expression écrite and expression orale, writing and speaking tasks at every level, and per-skill estimates on your exam's own scale.",
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
 
 const FEATURES = [
   "Honest AI feedback on expression écrite and expression orale",
-  "Writing and speaking tasks for every exam and every level, A1–C2",
+  "Writing and speaking tasks for every exam, at the levels that exam has (A1–C2 in all)",
   "Per-skill estimates on your exam's own scale — NCLC for TEF and TCF, /25 per épreuve for DELF and DALF C1, /50 per épreuve for DALF C2 (never a fabricated overall)",
   "Your own order through each level: every new set brings items you have not seen yet",
   "Original material — never copied from the test-makers",
@@ -50,7 +51,7 @@ export default async function PricingPage({
 
         {!billingLive && (
           <p className="mx-auto mt-6 max-w-md rounded-xl border border-almi-bg-peach bg-almi-paper px-4 py-3 text-center text-sm text-almi-text-muted">
-            Billing is in setup. Sign-ups open shortly — leave your email on the homepage to be notified.
+            Billing is in setup. Please come back shortly.
           </p>
         )}
 

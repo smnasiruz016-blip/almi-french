@@ -187,7 +187,8 @@
    {
     "voice": "fr-FR-HenriNeural",
     "text": "N",
-    "rate": "-20%"
+    "rate": "-20%",
+    "say": "ène."
    }
   ],
   "file": "fr0014.mp3",
@@ -663,6 +664,13 @@
   ]
  },
  "fr0056": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Bonsoir ! Ayesha ?",
+    "say": "Bonsoir ! Aïcha ?"
+   }
+  ],
   "file": "fr0056.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
@@ -723,11 +731,18 @@
   ]
  },
  "fr0062": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Oui ! Merci, Ayesha.",
+    "say": "Oui ! Merci, Aïcha."
+   }
+  ],
   "file": "fr0062.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 2.83,
+  "seconds": 2.73,
   "pieces": [
    ".audio-pieces/fr0062/00.wav"
   ]
@@ -743,11 +758,18 @@
   ]
  },
  "fr0057": {
+  "asked": [
+   {
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Oui. Ayesha Khan.",
+    "say": "Oui. Aïcha Khan."
+   }
+  ],
   "file": "fr0057.mp3",
   "voices": [
    "fr-CH-ArianeNeural"
   ],
-  "seconds": 2.23,
+  "seconds": 2.24,
   "pieces": [
    ".audio-pieces/fr0057/00.wav"
   ]
@@ -1504,11 +1526,18 @@
   ]
  },
  "fr0130": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Enchantée, Ayesha. Vous êtes d'où ?",
+    "say": "Enchantée, Aïcha. Vous êtes d'où ?"
+   }
+  ],
   "file": "fr0130.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 3.02,
+  "seconds": 2.92,
   "pieces": [
    ".audio-pieces/fr0130/00.wav"
   ]
@@ -1594,6 +1623,13 @@
   ]
  },
  "fr0140": {
+  "asked": [
+   {
+    "voice": "fr-BE-GerardNeural",
+    "text": "Bonjour ! Vous êtes Ayesha ?",
+    "say": "Bonjour ! Vous êtes Aïcha ?"
+   }
+  ],
   "file": "fr0140.mp3",
   "voices": [
    "fr-BE-GerardNeural"
@@ -1604,11 +1640,18 @@
   ]
  },
  "fr0129": {
+  "asked": [
+   {
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Bonsoir, madame. Je m'appelle Ayesha Khan.",
+    "say": "Bonsoir, madame. Je m'appelle Aïcha Khan."
+   }
+  ],
   "file": "fr0129.mp3",
   "voices": [
    "fr-CH-ArianeNeural"
   ],
-  "seconds": 3.95,
+  "seconds": 3.9,
   "pieces": [
    ".audio-pieces/fr0129/00.wav"
   ]
@@ -1724,11 +1767,18 @@
   ]
  },
  "fr0154": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Bonjour, je m'appelle Ayesha Khan.",
+    "say": "Bonjour, je m'appelle Aïcha Khan."
+   }
+  ],
   "file": "fr0154.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 2.23,
+  "seconds": 2.17,
   "pieces": [
    ".audio-pieces/fr0154/00.wav"
   ]
@@ -2412,11 +2462,19 @@
   ]
  },
  "fr0214": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Bonjour ! Vous êtes le frère d'Ayesha ?",
+    "pitch": "+50Hz",
+    "say": "Bonjour ! Vous êtes le frère d'Aïcha ?"
+   }
+  ],
   "file": "fr0214.mp3",
   "voices": [
    "fr-FR-EloiseNeural"
   ],
-  "seconds": 3.0,
+  "seconds": 2.98,
   "pieces": [
    ".audio-pieces/fr0214/00.wav"
   ]
@@ -2550,11 +2608,18 @@
   ]
  },
  "fr0221": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Oui, j'ai un frère et deux sœurs : Hamza, Ayesha et Sara.",
+    "say": "Oui, j'ai un frère et deux sœurs : Hamza, Aïcha et Sara."
+   }
+  ],
   "file": "fr0221.mp3",
   "voices": [
    "fr-FR-HenriNeural"
   ],
-  "seconds": 3.61,
+  "seconds": 3.55,
   "pieces": [
    ".audio-pieces/fr0221/00.wav"
   ]
@@ -3023,11 +3088,18 @@
   ]
  },
  "fr0267": {
+  "asked": [
+   {
+    "voice": "fr-BE-GerardNeural",
+    "text": "Bilal, qu'est-ce qu'elle fait, Ayesha ? Elle travaille ?",
+    "say": "Bilal, qu'est-ce qu'elle fait, Aïcha ? Elle travaille ?"
+   }
+  ],
   "file": "fr0267.mp3",
   "voices": [
    "fr-BE-GerardNeural"
   ],
-  "seconds": 3.94,
+  "seconds": 3.91,
   "pieces": [
    ".audio-pieces/fr0267/00.wav"
   ]
@@ -3280,11 +3352,18 @@
   ]
  },
  "fr0281": {
+  "asked": [
+   {
+    "voice": "fr-CH-ArianeNeural",
+    "text": "Ayesha Khan. K, H, A, N.",
+    "say": "Aïcha Khan. K, H, A, N."
+   }
+  ],
   "file": "fr0281.mp3",
   "voices": [
    "fr-CH-ArianeNeural"
   ],
-  "seconds": 4.02,
+  "seconds": 4.06,
   "pieces": [
    ".audio-pieces/fr0281/00.wav"
   ]
@@ -3825,11 +3904,19 @@
   ]
  },
  "fr0342": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Ayesha, tu te lèves à quelle heure ?",
+    "pitch": "+50Hz",
+    "say": "Aïcha, tu te lèves à quelle heure ?"
+   }
+  ],
   "file": "fr0342.mp3",
   "voices": [
    "fr-FR-EloiseNeural"
   ],
-  "seconds": 1.99,
+  "seconds": 2.0,
   "pieces": [
    ".audio-pieces/fr0342/00.wav"
   ]
@@ -4516,11 +4603,18 @@
   ]
  },
  "fr0404": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Ayesha, votre anniversaire, c'est quel jour ?",
+    "say": "Aïcha, votre anniversaire, c'est quel jour ?"
+   }
+  ],
   "file": "fr0404.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 2.69,
+  "seconds": 2.74,
   "pieces": [
    ".audio-pieces/fr0404/00.wav"
   ]
@@ -5261,6 +5355,13 @@
   ]
  },
  "fr0476": {
+  "asked": [
+   {
+    "voice": "fr-FR-HenriNeural",
+    "text": "Non. L'hôpital est près de l'université d'Ayesha.",
+    "say": "Non. L'hôpital est près de l'université d'Aïcha."
+   }
+  ],
   "file": "fr0476.mp3",
   "voices": [
    "fr-FR-HenriNeural"
@@ -7090,11 +7191,18 @@
   ]
  },
  "fr0648": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Oui, avec du sucre, merci. Ayesha, vous voulez manger ?",
+    "say": "Oui, avec du sucre, merci. Aïcha, vous voulez manger ?"
+   }
+  ],
   "file": "fr0648.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 4.6,
+  "seconds": 4.61,
   "pieces": [
    ".audio-pieces/fr0648/00.wav"
   ]
@@ -8309,11 +8417,19 @@
   ]
  },
  "fr0768": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Ayesha, tu habites chez Bilal ?",
+    "pitch": "+50Hz",
+    "say": "Aïcha, tu habites chez Bilal ?"
+   }
+  ],
   "file": "fr0768.mp3",
   "voices": [
    "fr-FR-EloiseNeural"
   ],
-  "seconds": 2.06,
+  "seconds": 2.04,
   "pieces": [
    ".audio-pieces/fr0768/00.wav"
   ]
@@ -8824,11 +8940,18 @@
   ]
  },
  "fr0814": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Ayesha est fatiguée.",
+    "say": "Aïcha est fatiguée."
+   }
+  ],
   "file": "fr0814.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 1.19,
+  "seconds": 1.2,
   "pieces": [
    ".audio-pieces/fr0814/00.wav"
   ]
@@ -8998,14 +9121,15 @@
    {
     "voice": "fr-CH-ArianeNeural",
     "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
-    "rate": "-10%"
+    "rate": "-10%",
+    "say": "Je m'appelle Aïcha Khan. K, H, A, N."
    }
   ],
   "file": "fr1048.mp3",
   "voices": [
    "fr-CH-ArianeNeural"
   ],
-  "seconds": 5.03,
+  "seconds": 5.02,
   "pieces": [
    ".audio-pieces/fr1048/00.wav"
   ]
@@ -9772,11 +9896,18 @@
   ]
  },
  "fr0905": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Je m'appelle Ayesha Khan. K, H, A, N.",
+    "say": "Je m'appelle Aïcha Khan. K, H, A, N."
+   }
+  ],
   "file": "fr0905.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 4.19,
+  "seconds": 4.15,
   "pieces": [
    ".audio-pieces/fr0905/00.wav"
   ]
@@ -10720,11 +10851,18 @@
   ]
  },
  "fr0994": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Bonjour, Ayesha ! Qu'est-ce que vous avez fait le week-end dernier ?",
+    "say": "Bonjour, Aïcha ! Qu'est-ce que vous avez fait le week-end dernier ?"
+   }
+  ],
   "file": "fr0994.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 4.25,
+  "seconds": 4.13,
   "pieces": [
    ".audio-pieces/fr0994/00.wav"
   ]
@@ -10910,11 +11048,18 @@
   ]
  },
  "fr1010": {
+  "asked": [
+   {
+    "voice": "fr-BE-GerardNeural",
+    "text": "Et Ayesha ? Elle est allée à la fête aussi ?",
+    "say": "Et Aïcha ? Elle est allée à la fête aussi ?"
+   }
+  ],
   "file": "fr1010.mp3",
   "voices": [
    "fr-BE-GerardNeural"
   ],
-  "seconds": 2.89,
+  "seconds": 2.87,
   "pieces": [
    ".audio-pieces/fr1010/00.wav"
   ]
@@ -11040,11 +11185,18 @@
   ]
  },
  "fr1024": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Bonjour, Ayesha ! Bonjour, Bilal ! Bonjour, Karim !",
+    "say": "Bonjour, Aïcha ! Bonjour, Bilal ! Bonjour, Karim !"
+   }
+  ],
   "file": "fr1024.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 6.19,
+  "seconds": 6.08,
   "pieces": [
    ".audio-pieces/fr1024/00.wav"
   ]
@@ -11110,11 +11262,19 @@
   ]
  },
  "fr1032": {
+  "asked": [
+   {
+    "voice": "fr-FR-EloiseNeural",
+    "text": "Ayesha, qu'est-ce que tu as fait cette semaine ?",
+    "pitch": "+50Hz",
+    "say": "Aïcha, qu'est-ce que tu as fait cette semaine ?"
+   }
+  ],
   "file": "fr1032.mp3",
   "voices": [
    "fr-FR-EloiseNeural"
   ],
-  "seconds": 2.26,
+  "seconds": 2.27,
   "pieces": [
    ".audio-pieces/fr1032/00.wav"
   ]
@@ -11160,11 +11320,18 @@
   ]
  },
  "fr1038": {
+  "asked": [
+   {
+    "voice": "fr-FR-DeniseNeural",
+    "text": "Je m'appelle Ayesha. Je suis pakistanaise et j'habite à Lyon.",
+    "say": "Je m'appelle Aïcha ! Je suis pakistanaise et j'habite à Lyon."
+   }
+  ],
   "file": "fr1038.mp3",
   "voices": [
    "fr-FR-DeniseNeural"
   ],
-  "seconds": 3.87,
+  "seconds": 3.9,
   "pieces": [
    ".audio-pieces/fr1038/00.wav"
   ]
